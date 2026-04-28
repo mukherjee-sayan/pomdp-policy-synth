@@ -1,0 +1,619 @@
+// Exported by storm
+// Original model type: POMDP
+@type: POMDP
+@parameters
+
+@reward_models
+
+@nr_states
+71
+@nr_choices
+191
+@model
+state 0 {13} init
+	action initialize
+		1 : 0.2
+		2 : 0.2
+		3 : 0.2
+		4 : 0.2
+		5 : 0.2
+state 1 {11}
+	action show
+		6 : 0.3
+		7 : 0.15
+		8 : 0.15
+		9 : 0.15
+		10 : 0.15
+		11 : 0.1
+state 2 {11}
+	action show
+		12 : 0.15
+		13 : 0.3
+		14 : 0.15
+		15 : 0.15
+		16 : 0.15
+		17 : 0.1
+state 3 {11}
+	action show
+		18 : 0.15
+		19 : 0.15
+		20 : 0.3
+		21 : 0.15
+		22 : 0.15
+		23 : 0.1
+state 4 {11}
+	action show
+		24 : 0.15
+		25 : 0.15
+		26 : 0.15
+		27 : 0.3
+		28 : 0.15
+		29 : 0.1
+state 5 {11}
+	action show
+		30 : 0.15
+		31 : 0.15
+		32 : 0.15
+		33 : 0.15
+		34 : 0.3
+		35 : 0.1
+state 6 {8}
+	action show
+		6 : 0.3
+		7 : 0.15
+		8 : 0.15
+		9 : 0.15
+		10 : 0.15
+		36 : 0.1
+state 7 {4}
+	action show
+		6 : 0.3
+		7 : 0.15
+		8 : 0.15
+		9 : 0.15
+		10 : 0.15
+		37 : 0.1
+state 8 {9}
+	action show
+		6 : 0.3
+		7 : 0.15
+		8 : 0.15
+		9 : 0.15
+		10 : 0.15
+		38 : 0.1
+state 9 {10}
+	action show
+		6 : 0.3
+		7 : 0.15
+		8 : 0.15
+		9 : 0.15
+		10 : 0.15
+		39 : 0.1
+state 10 {6}
+	action show
+		6 : 0.3
+		7 : 0.15
+		8 : 0.15
+		9 : 0.15
+		10 : 0.15
+		40 : 0.1
+state 11 {14}
+	action guess1
+		41 : 1
+	action guess2
+		42 : 1
+	action guess3
+		42 : 1
+	action guess4
+		42 : 1
+	action guess5
+		42 : 1
+state 12 {8}
+	action show
+		12 : 0.15
+		13 : 0.3
+		14 : 0.15
+		15 : 0.15
+		16 : 0.15
+		43 : 0.1
+state 13 {4}
+	action show
+		12 : 0.15
+		13 : 0.3
+		14 : 0.15
+		15 : 0.15
+		16 : 0.15
+		44 : 0.1
+state 14 {9}
+	action show
+		12 : 0.15
+		13 : 0.3
+		14 : 0.15
+		15 : 0.15
+		16 : 0.15
+		45 : 0.1
+state 15 {10}
+	action show
+		12 : 0.15
+		13 : 0.3
+		14 : 0.15
+		15 : 0.15
+		16 : 0.15
+		46 : 0.1
+state 16 {6}
+	action show
+		12 : 0.15
+		13 : 0.3
+		14 : 0.15
+		15 : 0.15
+		16 : 0.15
+		47 : 0.1
+state 17 {14}
+	action guess1
+		48 : 1
+	action guess2
+		49 : 1
+	action guess3
+		48 : 1
+	action guess4
+		48 : 1
+	action guess5
+		48 : 1
+state 18 {8}
+	action show
+		18 : 0.15
+		19 : 0.15
+		20 : 0.3
+		21 : 0.15
+		22 : 0.15
+		50 : 0.1
+state 19 {4}
+	action show
+		18 : 0.15
+		19 : 0.15
+		20 : 0.3
+		21 : 0.15
+		22 : 0.15
+		51 : 0.1
+state 20 {9}
+	action show
+		18 : 0.15
+		19 : 0.15
+		20 : 0.3
+		21 : 0.15
+		22 : 0.15
+		52 : 0.1
+state 21 {10}
+	action show
+		18 : 0.15
+		19 : 0.15
+		20 : 0.3
+		21 : 0.15
+		22 : 0.15
+		53 : 0.1
+state 22 {6}
+	action show
+		18 : 0.15
+		19 : 0.15
+		20 : 0.3
+		21 : 0.15
+		22 : 0.15
+		54 : 0.1
+state 23 {14}
+	action guess1
+		55 : 1
+	action guess2
+		55 : 1
+	action guess3
+		56 : 1
+	action guess4
+		55 : 1
+	action guess5
+		55 : 1
+state 24 {8}
+	action show
+		24 : 0.15
+		25 : 0.15
+		26 : 0.15
+		27 : 0.3
+		28 : 0.15
+		57 : 0.1
+state 25 {4}
+	action show
+		24 : 0.15
+		25 : 0.15
+		26 : 0.15
+		27 : 0.3
+		28 : 0.15
+		58 : 0.1
+state 26 {9}
+	action show
+		24 : 0.15
+		25 : 0.15
+		26 : 0.15
+		27 : 0.3
+		28 : 0.15
+		59 : 0.1
+state 27 {10}
+	action show
+		24 : 0.15
+		25 : 0.15
+		26 : 0.15
+		27 : 0.3
+		28 : 0.15
+		60 : 0.1
+state 28 {6}
+	action show
+		24 : 0.15
+		25 : 0.15
+		26 : 0.15
+		27 : 0.3
+		28 : 0.15
+		61 : 0.1
+state 29 {14}
+	action guess1
+		62 : 1
+	action guess2
+		62 : 1
+	action guess3
+		62 : 1
+	action guess4
+		63 : 1
+	action guess5
+		62 : 1
+state 30 {8}
+	action show
+		30 : 0.15
+		31 : 0.15
+		32 : 0.15
+		33 : 0.15
+		34 : 0.3
+		64 : 0.1
+state 31 {4}
+	action show
+		30 : 0.15
+		31 : 0.15
+		32 : 0.15
+		33 : 0.15
+		34 : 0.3
+		65 : 0.1
+state 32 {9}
+	action show
+		30 : 0.15
+		31 : 0.15
+		32 : 0.15
+		33 : 0.15
+		34 : 0.3
+		66 : 0.1
+state 33 {10}
+	action show
+		30 : 0.15
+		31 : 0.15
+		32 : 0.15
+		33 : 0.15
+		34 : 0.3
+		67 : 0.1
+state 34 {6}
+	action show
+		30 : 0.15
+		31 : 0.15
+		32 : 0.15
+		33 : 0.15
+		34 : 0.3
+		68 : 0.1
+state 35 {14}
+	action guess1
+		69 : 1
+	action guess2
+		69 : 1
+	action guess3
+		69 : 1
+	action guess4
+		69 : 1
+	action guess5
+		70 : 1
+state 36 {3}
+	action guess1
+		41 : 1
+	action guess2
+		42 : 1
+	action guess3
+		42 : 1
+	action guess4
+		42 : 1
+	action guess5
+		42 : 1
+state 37 {0}
+	action guess1
+		41 : 1
+	action guess2
+		42 : 1
+	action guess3
+		42 : 1
+	action guess4
+		42 : 1
+	action guess5
+		42 : 1
+state 38 {1}
+	action guess1
+		41 : 1
+	action guess2
+		42 : 1
+	action guess3
+		42 : 1
+	action guess4
+		42 : 1
+	action guess5
+		42 : 1
+state 39 {5}
+	action guess1
+		41 : 1
+	action guess2
+		42 : 1
+	action guess3
+		42 : 1
+	action guess4
+		42 : 1
+	action guess5
+		42 : 1
+state 40 {2}
+	action guess1
+		41 : 1
+	action guess2
+		42 : 1
+	action guess3
+		42 : 1
+	action guess4
+		42 : 1
+	action guess5
+		42 : 1
+state 41 {12}
+	action loop
+		41 : 1
+state 42 {7} bad
+	action __NOLABEL__
+		42 : 1
+state 43 {3}
+	action guess1
+		48 : 1
+	action guess2
+		49 : 1
+	action guess3
+		48 : 1
+	action guess4
+		48 : 1
+	action guess5
+		48 : 1
+state 44 {0}
+	action guess1
+		48 : 1
+	action guess2
+		49 : 1
+	action guess3
+		48 : 1
+	action guess4
+		48 : 1
+	action guess5
+		48 : 1
+state 45 {1}
+	action guess1
+		48 : 1
+	action guess2
+		49 : 1
+	action guess3
+		48 : 1
+	action guess4
+		48 : 1
+	action guess5
+		48 : 1
+state 46 {5}
+	action guess1
+		48 : 1
+	action guess2
+		49 : 1
+	action guess3
+		48 : 1
+	action guess4
+		48 : 1
+	action guess5
+		48 : 1
+state 47 {2}
+	action guess1
+		48 : 1
+	action guess2
+		49 : 1
+	action guess3
+		48 : 1
+	action guess4
+		48 : 1
+	action guess5
+		48 : 1
+state 48 {7} bad
+	action __NOLABEL__
+		48 : 1
+state 49 {12}
+	action loop
+		49 : 1
+state 50 {3}
+	action guess1
+		55 : 1
+	action guess2
+		55 : 1
+	action guess3
+		56 : 1
+	action guess4
+		55 : 1
+	action guess5
+		55 : 1
+state 51 {0}
+	action guess1
+		55 : 1
+	action guess2
+		55 : 1
+	action guess3
+		56 : 1
+	action guess4
+		55 : 1
+	action guess5
+		55 : 1
+state 52 {1}
+	action guess1
+		55 : 1
+	action guess2
+		55 : 1
+	action guess3
+		56 : 1
+	action guess4
+		55 : 1
+	action guess5
+		55 : 1
+state 53 {5}
+	action guess1
+		55 : 1
+	action guess2
+		55 : 1
+	action guess3
+		56 : 1
+	action guess4
+		55 : 1
+	action guess5
+		55 : 1
+state 54 {2}
+	action guess1
+		55 : 1
+	action guess2
+		55 : 1
+	action guess3
+		56 : 1
+	action guess4
+		55 : 1
+	action guess5
+		55 : 1
+state 55 {7} bad
+	action __NOLABEL__
+		55 : 1
+state 56 {12}
+	action loop
+		56 : 1
+state 57 {3}
+	action guess1
+		62 : 1
+	action guess2
+		62 : 1
+	action guess3
+		62 : 1
+	action guess4
+		63 : 1
+	action guess5
+		62 : 1
+state 58 {0}
+	action guess1
+		62 : 1
+	action guess2
+		62 : 1
+	action guess3
+		62 : 1
+	action guess4
+		63 : 1
+	action guess5
+		62 : 1
+state 59 {1}
+	action guess1
+		62 : 1
+	action guess2
+		62 : 1
+	action guess3
+		62 : 1
+	action guess4
+		63 : 1
+	action guess5
+		62 : 1
+state 60 {5}
+	action guess1
+		62 : 1
+	action guess2
+		62 : 1
+	action guess3
+		62 : 1
+	action guess4
+		63 : 1
+	action guess5
+		62 : 1
+state 61 {2}
+	action guess1
+		62 : 1
+	action guess2
+		62 : 1
+	action guess3
+		62 : 1
+	action guess4
+		63 : 1
+	action guess5
+		62 : 1
+state 62 {7} bad
+	action __NOLABEL__
+		62 : 1
+state 63 {12}
+	action loop
+		63 : 1
+state 64 {3}
+	action guess1
+		69 : 1
+	action guess2
+		69 : 1
+	action guess3
+		69 : 1
+	action guess4
+		69 : 1
+	action guess5
+		70 : 1
+state 65 {0}
+	action guess1
+		69 : 1
+	action guess2
+		69 : 1
+	action guess3
+		69 : 1
+	action guess4
+		69 : 1
+	action guess5
+		70 : 1
+state 66 {1}
+	action guess1
+		69 : 1
+	action guess2
+		69 : 1
+	action guess3
+		69 : 1
+	action guess4
+		69 : 1
+	action guess5
+		70 : 1
+state 67 {5}
+	action guess1
+		69 : 1
+	action guess2
+		69 : 1
+	action guess3
+		69 : 1
+	action guess4
+		69 : 1
+	action guess5
+		70 : 1
+state 68 {2}
+	action guess1
+		69 : 1
+	action guess2
+		69 : 1
+	action guess3
+		69 : 1
+	action guess4
+		69 : 1
+	action guess5
+		70 : 1
+state 69 {7} bad
+	action __NOLABEL__
+		69 : 1
+state 70 {12}
+	action loop
+		70 : 1

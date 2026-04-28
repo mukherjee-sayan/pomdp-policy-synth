@@ -1,0 +1,780 @@
+// Exported by storm
+// Original model type: POMDP
+@type: POMDP
+@parameters
+
+@reward_models
+
+@nr_states
+154
+@nr_choices
+307
+@model
+state 0 {2} init
+	action place
+		1 : 1
+state 1 {0}
+	action up
+		2 : 1
+	action right
+		3 : 1
+	action down
+		4 : 1
+	action left
+		1 : 1
+state 2 {1} bad
+	action loop
+		2 : 1
+state 3 {0}
+	action up
+		5 : 1
+	action right
+		6 : 1
+	action down
+		7 : 1
+	action left
+		1 : 1
+state 4 {1} bad
+	action loop
+		4 : 1
+state 5 {1} bad
+	action loop
+		5 : 1
+state 6 {0}
+	action up
+		8 : 1
+	action right
+		9 : 1
+	action down
+		10 : 1
+	action left
+		3 : 1
+state 7 {1} bad
+	action loop
+		7 : 1
+state 8 {1} bad
+	action loop
+		8 : 1
+state 9 {0}
+	action up
+		11 : 1
+	action right
+		12 : 1
+	action down
+		13 : 1
+	action left
+		6 : 1
+state 10 {1} bad
+	action loop
+		10 : 1
+state 11 {1} bad
+	action loop
+		11 : 1
+state 12 {0}
+	action up
+		14 : 1
+	action right
+		15 : 1
+	action down
+		16 : 1
+	action left
+		9 : 1
+state 13 {1} bad
+	action loop
+		13 : 1
+state 14 {1} bad
+	action loop
+		14 : 1
+state 15 {0}
+	action up
+		17 : 1
+	action right
+		18 : 1
+	action down
+		19 : 1
+	action left
+		12 : 1
+state 16 {1} bad
+	action loop
+		16 : 1
+state 17 {1} bad
+	action loop
+		17 : 1
+state 18 {0}
+	action up
+		20 : 1
+	action right
+		21 : 1
+	action down
+		22 : 1
+	action left
+		15 : 1
+state 19 {1} bad
+	action loop
+		19 : 1
+state 20 {1} bad
+	action loop
+		20 : 1
+state 21 {0}
+	action up
+		23 : 1
+	action right
+		24 : 1
+	action down
+		25 : 1
+	action left
+		18 : 1
+state 22 {1} bad
+	action loop
+		22 : 1
+state 23 {1} bad
+	action loop
+		23 : 1
+state 24 {0}
+	action up
+		26 : 1
+	action right
+		27 : 1
+	action down
+		28 : 1
+	action left
+		21 : 1
+state 25 {1} bad
+	action loop
+		25 : 1
+state 26 {1} bad
+	action loop
+		26 : 1
+state 27 {0}
+	action up
+		29 : 1
+	action right
+		30 : 1
+	action down
+		31 : 1
+	action left
+		24 : 1
+state 28 {1} bad
+	action loop
+		28 : 1
+state 29 {1} bad
+	action loop
+		29 : 1
+state 30 {0}
+	action up
+		32 : 1
+	action right
+		33 : 1
+	action down
+		34 : 1
+	action left
+		27 : 1
+state 31 {1} bad
+	action loop
+		31 : 1
+state 32 {1} bad
+	action loop
+		32 : 1
+state 33 {0}
+	action up
+		35 : 1
+	action right
+		36 : 1
+	action down
+		37 : 1
+	action left
+		30 : 1
+state 34 {1} bad
+	action loop
+		34 : 1
+state 35 {1} bad
+	action loop
+		35 : 1
+state 36 {0}
+	action up
+		38 : 1
+	action right
+		39 : 1
+	action down
+		40 : 1
+	action left
+		33 : 1
+state 37 {1} bad
+	action loop
+		37 : 1
+state 38 {1} bad
+	action loop
+		38 : 1
+state 39 {0}
+	action up
+		41 : 1
+	action right
+		42 : 1
+	action down
+		43 : 1
+	action left
+		36 : 1
+state 40 {1} bad
+	action loop
+		40 : 1
+state 41 {1} bad
+	action loop
+		41 : 1
+state 42 {0}
+	action up
+		44 : 1
+	action right
+		45 : 1
+	action down
+		46 : 1
+	action left
+		39 : 1
+state 43 {1} bad
+	action loop
+		43 : 1
+state 44 {1} bad
+	action loop
+		44 : 1
+state 45 {0}
+	action up
+		47 : 1
+	action right
+		48 : 1
+	action down
+		49 : 1
+	action left
+		42 : 1
+state 46 {1} bad
+	action loop
+		46 : 1
+state 47 {1} bad
+	action loop
+		47 : 1
+state 48 {0}
+	action up
+		50 : 1
+	action right
+		51 : 1
+	action down
+		52 : 1
+	action left
+		45 : 1
+state 49 {1} bad
+	action loop
+		49 : 1
+state 50 {1} bad
+	action loop
+		50 : 1
+state 51 {0}
+	action up
+		53 : 1
+	action right
+		54 : 1
+	action down
+		55 : 1
+	action left
+		48 : 1
+state 52 {1} bad
+	action loop
+		52 : 1
+state 53 {1} bad
+	action loop
+		53 : 1
+state 54 {0}
+	action up
+		56 : 1
+	action right
+		57 : 1
+	action down
+		58 : 1
+	action left
+		51 : 1
+state 55 {1} bad
+	action loop
+		55 : 1
+state 56 {1} bad
+	action loop
+		56 : 1
+state 57 {0}
+	action up
+		59 : 1
+	action right
+		60 : 1
+	action down
+		61 : 1
+	action left
+		54 : 1
+state 58 {1} bad
+	action loop
+		58 : 1
+state 59 {1} bad
+	action loop
+		59 : 1
+state 60 {0}
+	action up
+		62 : 1
+	action right
+		63 : 1
+	action down
+		64 : 1
+	action left
+		57 : 1
+state 61 {1} bad
+	action loop
+		61 : 1
+state 62 {1} bad
+	action loop
+		62 : 1
+state 63 {0}
+	action up
+		65 : 1
+	action right
+		66 : 1
+	action down
+		67 : 1
+	action left
+		60 : 1
+state 64 {1} bad
+	action loop
+		64 : 1
+state 65 {1} bad
+	action loop
+		65 : 1
+state 66 {0}
+	action up
+		68 : 1
+	action right
+		69 : 1
+	action down
+		70 : 1
+	action left
+		63 : 1
+state 67 {1} bad
+	action loop
+		67 : 1
+state 68 {1} bad
+	action loop
+		68 : 1
+state 69 {0}
+	action up
+		71 : 1
+	action right
+		72 : 1
+	action down
+		73 : 1
+	action left
+		66 : 1
+state 70 {1} bad
+	action loop
+		70 : 1
+state 71 {1} bad
+	action loop
+		71 : 1
+state 72 {0}
+	action up
+		74 : 1
+	action right
+		75 : 1
+	action down
+		76 : 1
+	action left
+		69 : 1
+state 73 {1} bad
+	action loop
+		73 : 1
+state 74 {1} bad
+	action loop
+		74 : 1
+state 75 {0}
+	action up
+		77 : 1
+	action right
+		78 : 1
+	action down
+		79 : 1
+	action left
+		72 : 1
+state 76 {1} bad
+	action loop
+		76 : 1
+state 77 {1} bad
+	action loop
+		77 : 1
+state 78 {0}
+	action up
+		80 : 1
+	action right
+		81 : 1
+	action down
+		82 : 1
+	action left
+		75 : 1
+state 79 {1} bad
+	action loop
+		79 : 1
+state 80 {1} bad
+	action loop
+		80 : 1
+state 81 {0}
+	action up
+		83 : 1
+	action right
+		84 : 1
+	action down
+		85 : 1
+	action left
+		78 : 1
+state 82 {1} bad
+	action loop
+		82 : 1
+state 83 {1} bad
+	action loop
+		83 : 1
+state 84 {0}
+	action up
+		86 : 1
+	action right
+		87 : 1
+	action down
+		88 : 1
+	action left
+		81 : 1
+state 85 {1} bad
+	action loop
+		85 : 1
+state 86 {1} bad
+	action loop
+		86 : 1
+state 87 {0}
+	action up
+		89 : 1
+	action right
+		90 : 1
+	action down
+		91 : 1
+	action left
+		84 : 1
+state 88 {1} bad
+	action loop
+		88 : 1
+state 89 {1} bad
+	action loop
+		89 : 1
+state 90 {0}
+	action up
+		92 : 1
+	action right
+		93 : 1
+	action down
+		94 : 1
+	action left
+		87 : 1
+state 91 {1} bad
+	action loop
+		91 : 1
+state 92 {1} bad
+	action loop
+		92 : 1
+state 93 {0}
+	action up
+		95 : 1
+	action right
+		96 : 1
+	action down
+		97 : 1
+	action left
+		90 : 1
+state 94 {1} bad
+	action loop
+		94 : 1
+state 95 {1} bad
+	action loop
+		95 : 1
+state 96 {0}
+	action up
+		98 : 1
+	action right
+		99 : 1
+	action down
+		100 : 1
+	action left
+		93 : 1
+state 97 {1} bad
+	action loop
+		97 : 1
+state 98 {1} bad
+	action loop
+		98 : 1
+state 99 {0}
+	action up
+		101 : 1
+	action right
+		102 : 1
+	action down
+		103 : 1
+	action left
+		96 : 1
+state 100 {1} bad
+	action loop
+		100 : 1
+state 101 {1} bad
+	action loop
+		101 : 1
+state 102 {0}
+	action up
+		104 : 1
+	action right
+		105 : 1
+	action down
+		106 : 1
+	action left
+		99 : 1
+state 103 {1} bad
+	action loop
+		103 : 1
+state 104 {1} bad
+	action loop
+		104 : 1
+state 105 {0}
+	action up
+		107 : 1
+	action right
+		108 : 1
+	action down
+		109 : 1
+	action left
+		102 : 1
+state 106 {1} bad
+	action loop
+		106 : 1
+state 107 {1} bad
+	action loop
+		107 : 1
+state 108 {0}
+	action up
+		110 : 1
+	action right
+		111 : 1
+	action down
+		112 : 1
+	action left
+		105 : 1
+state 109 {1} bad
+	action loop
+		109 : 1
+state 110 {1} bad
+	action loop
+		110 : 1
+state 111 {0}
+	action up
+		113 : 1
+	action right
+		114 : 1
+	action down
+		115 : 1
+	action left
+		108 : 1
+state 112 {1} bad
+	action loop
+		112 : 1
+state 113 {1} bad
+	action loop
+		113 : 1
+state 114 {0}
+	action up
+		116 : 1
+	action right
+		117 : 1
+	action down
+		118 : 1
+	action left
+		111 : 1
+state 115 {1} bad
+	action loop
+		115 : 1
+state 116 {1} bad
+	action loop
+		116 : 1
+state 117 {0}
+	action up
+		119 : 1
+	action right
+		120 : 1
+	action down
+		121 : 1
+	action left
+		114 : 1
+state 118 {1} bad
+	action loop
+		118 : 1
+state 119 {1} bad
+	action loop
+		119 : 1
+state 120 {0}
+	action up
+		122 : 1
+	action right
+		123 : 1
+	action down
+		124 : 1
+	action left
+		117 : 1
+state 121 {1} bad
+	action loop
+		121 : 1
+state 122 {1} bad
+	action loop
+		122 : 1
+state 123 {0}
+	action up
+		125 : 1
+	action right
+		126 : 1
+	action down
+		127 : 1
+	action left
+		120 : 1
+state 124 {1} bad
+	action loop
+		124 : 1
+state 125 {1} bad
+	action loop
+		125 : 1
+state 126 {0}
+	action up
+		128 : 1
+	action right
+		129 : 1
+	action down
+		130 : 1
+	action left
+		123 : 1
+state 127 {1} bad
+	action loop
+		127 : 1
+state 128 {1} bad
+	action loop
+		128 : 1
+state 129 {0}
+	action up
+		131 : 1
+	action right
+		132 : 1
+	action down
+		133 : 1
+	action left
+		126 : 1
+state 130 {1} bad
+	action loop
+		130 : 1
+state 131 {1} bad
+	action loop
+		131 : 1
+state 132 {0}
+	action up
+		134 : 1
+	action right
+		135 : 1
+	action down
+		136 : 1
+	action left
+		129 : 1
+state 133 {1} bad
+	action loop
+		133 : 1
+state 134 {1} bad
+	action loop
+		134 : 1
+state 135 {0}
+	action up
+		137 : 1
+	action right
+		138 : 1
+	action down
+		139 : 1
+	action left
+		132 : 1
+state 136 {1} bad
+	action loop
+		136 : 1
+state 137 {1} bad
+	action loop
+		137 : 1
+state 138 {0}
+	action up
+		140 : 1
+	action right
+		141 : 1
+	action down
+		142 : 1
+	action left
+		135 : 1
+state 139 {1} bad
+	action loop
+		139 : 1
+state 140 {1} bad
+	action loop
+		140 : 1
+state 141 {0}
+	action up
+		143 : 1
+	action right
+		144 : 1
+	action down
+		145 : 1
+	action left
+		138 : 1
+state 142 {1} bad
+	action loop
+		142 : 1
+state 143 {1} bad
+	action loop
+		143 : 1
+state 144 {0}
+	action up
+		146 : 1
+	action right
+		147 : 1
+	action down
+		148 : 1
+	action left
+		141 : 1
+state 145 {1} bad
+	action loop
+		145 : 1
+state 146 {1} bad
+	action loop
+		146 : 1
+state 147 {0}
+	action up
+		149 : 1
+	action right
+		150 : 1
+	action down
+		151 : 1
+	action left
+		144 : 1
+state 148 {1} bad
+	action loop
+		148 : 1
+state 149 {1} bad
+	action loop
+		149 : 1
+state 150 {0}
+	action up
+		152 : 1
+	action right
+		150 : 1
+	action down
+		153 : 1
+	action left
+		147 : 1
+state 151 {1} bad
+	action loop
+		151 : 1
+state 152 {1} bad
+	action loop
+		152 : 1
+state 153 {3} goal
+	action loop
+		153 : 1

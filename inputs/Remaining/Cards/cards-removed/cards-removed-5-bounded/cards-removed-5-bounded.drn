@@ -1,0 +1,3339 @@
+// Exported by storm
+// Original model type: POMDP
+@type: POMDP
+@parameters
+
+@reward_models
+
+@nr_states
+306
+@nr_choices
+1231
+@model
+state 0 {13} init
+	action initialize
+		1 : 0.2
+		2 : 0.2
+		3 : 0.2
+		4 : 0.2
+		5 : 0.2
+state 1 {12}
+	action show
+		6 : 0.25
+		7 : 0.25
+		8 : 0.25
+		9 : 0.25
+	action guess1
+		10 : 1
+	action guess2
+		11 : 1
+	action guess3
+		11 : 1
+	action guess4
+		11 : 1
+	action guess5
+		11 : 1
+state 2 {12}
+	action show
+		12 : 0.25
+		13 : 0.25
+		14 : 0.25
+		15 : 0.25
+	action guess1
+		16 : 1
+	action guess2
+		17 : 1
+	action guess3
+		16 : 1
+	action guess4
+		16 : 1
+	action guess5
+		16 : 1
+state 3 {12}
+	action show
+		18 : 0.25
+		19 : 0.25
+		20 : 0.25
+		21 : 0.25
+	action guess1
+		22 : 1
+	action guess2
+		22 : 1
+	action guess3
+		23 : 1
+	action guess4
+		22 : 1
+	action guess5
+		22 : 1
+state 4 {12}
+	action show
+		24 : 0.25
+		25 : 0.25
+		26 : 0.25
+		27 : 0.25
+	action guess1
+		28 : 1
+	action guess2
+		28 : 1
+	action guess3
+		28 : 1
+	action guess4
+		29 : 1
+	action guess5
+		28 : 1
+state 5 {12}
+	action show
+		30 : 0.25
+		31 : 0.25
+		32 : 0.25
+		33 : 0.25
+	action guess1
+		34 : 1
+	action guess2
+		34 : 1
+	action guess3
+		34 : 1
+	action guess4
+		34 : 1
+	action guess5
+		35 : 1
+state 6 {0}
+	action show
+		36 : 0.25
+		37 : 0.25
+		38 : 0.25
+		39 : 0.25
+	action guess1
+		40 : 1
+	action guess2
+		41 : 1
+	action guess3
+		41 : 1
+	action guess4
+		41 : 1
+	action guess5
+		41 : 1
+state 7 {1}
+	action show
+		36 : 0.25
+		37 : 0.25
+		38 : 0.25
+		39 : 0.25
+	action guess1
+		40 : 1
+	action guess2
+		41 : 1
+	action guess3
+		41 : 1
+	action guess4
+		41 : 1
+	action guess5
+		41 : 1
+state 8 {9}
+	action show
+		36 : 0.25
+		37 : 0.25
+		38 : 0.25
+		39 : 0.25
+	action guess1
+		40 : 1
+	action guess2
+		41 : 1
+	action guess3
+		41 : 1
+	action guess4
+		41 : 1
+	action guess5
+		41 : 1
+state 9 {3}
+	action show
+		36 : 0.25
+		37 : 0.25
+		38 : 0.25
+		39 : 0.25
+	action guess1
+		40 : 1
+	action guess2
+		41 : 1
+	action guess3
+		41 : 1
+	action guess4
+		41 : 1
+	action guess5
+		41 : 1
+state 10 {2} goal
+	action loop
+		10 : 1
+state 11 {5} bad
+	action loop
+		11 : 1
+state 12 {4}
+	action show
+		42 : 0.25
+		43 : 0.25
+		44 : 0.25
+		45 : 0.25
+	action guess1
+		46 : 1
+	action guess2
+		47 : 1
+	action guess3
+		46 : 1
+	action guess4
+		46 : 1
+	action guess5
+		46 : 1
+state 13 {1}
+	action show
+		42 : 0.25
+		43 : 0.25
+		44 : 0.25
+		45 : 0.25
+	action guess1
+		46 : 1
+	action guess2
+		47 : 1
+	action guess3
+		46 : 1
+	action guess4
+		46 : 1
+	action guess5
+		46 : 1
+state 14 {9}
+	action show
+		42 : 0.25
+		43 : 0.25
+		44 : 0.25
+		45 : 0.25
+	action guess1
+		46 : 1
+	action guess2
+		47 : 1
+	action guess3
+		46 : 1
+	action guess4
+		46 : 1
+	action guess5
+		46 : 1
+state 15 {3}
+	action show
+		42 : 0.25
+		43 : 0.25
+		44 : 0.25
+		45 : 0.25
+	action guess1
+		46 : 1
+	action guess2
+		47 : 1
+	action guess3
+		46 : 1
+	action guess4
+		46 : 1
+	action guess5
+		46 : 1
+state 16 {5} bad
+	action loop
+		16 : 1
+state 17 {2} goal
+	action loop
+		17 : 1
+state 18 {4}
+	action show
+		48 : 0.25
+		49 : 0.25
+		50 : 0.25
+		51 : 0.25
+	action guess1
+		52 : 1
+	action guess2
+		52 : 1
+	action guess3
+		53 : 1
+	action guess4
+		52 : 1
+	action guess5
+		52 : 1
+state 19 {0}
+	action show
+		48 : 0.25
+		49 : 0.25
+		50 : 0.25
+		51 : 0.25
+	action guess1
+		52 : 1
+	action guess2
+		52 : 1
+	action guess3
+		53 : 1
+	action guess4
+		52 : 1
+	action guess5
+		52 : 1
+state 20 {9}
+	action show
+		48 : 0.25
+		49 : 0.25
+		50 : 0.25
+		51 : 0.25
+	action guess1
+		52 : 1
+	action guess2
+		52 : 1
+	action guess3
+		53 : 1
+	action guess4
+		52 : 1
+	action guess5
+		52 : 1
+state 21 {3}
+	action show
+		48 : 0.25
+		49 : 0.25
+		50 : 0.25
+		51 : 0.25
+	action guess1
+		52 : 1
+	action guess2
+		52 : 1
+	action guess3
+		53 : 1
+	action guess4
+		52 : 1
+	action guess5
+		52 : 1
+state 22 {5} bad
+	action loop
+		22 : 1
+state 23 {2} goal
+	action loop
+		23 : 1
+state 24 {4}
+	action show
+		54 : 0.25
+		55 : 0.25
+		56 : 0.25
+		57 : 0.25
+	action guess1
+		58 : 1
+	action guess2
+		58 : 1
+	action guess3
+		58 : 1
+	action guess4
+		59 : 1
+	action guess5
+		58 : 1
+state 25 {0}
+	action show
+		54 : 0.25
+		55 : 0.25
+		56 : 0.25
+		57 : 0.25
+	action guess1
+		58 : 1
+	action guess2
+		58 : 1
+	action guess3
+		58 : 1
+	action guess4
+		59 : 1
+	action guess5
+		58 : 1
+state 26 {1}
+	action show
+		54 : 0.25
+		55 : 0.25
+		56 : 0.25
+		57 : 0.25
+	action guess1
+		58 : 1
+	action guess2
+		58 : 1
+	action guess3
+		58 : 1
+	action guess4
+		59 : 1
+	action guess5
+		58 : 1
+state 27 {3}
+	action show
+		54 : 0.25
+		55 : 0.25
+		56 : 0.25
+		57 : 0.25
+	action guess1
+		58 : 1
+	action guess2
+		58 : 1
+	action guess3
+		58 : 1
+	action guess4
+		59 : 1
+	action guess5
+		58 : 1
+state 28 {5} bad
+	action loop
+		28 : 1
+state 29 {2} goal
+	action loop
+		29 : 1
+state 30 {4}
+	action show
+		60 : 0.25
+		61 : 0.25
+		62 : 0.25
+		63 : 0.25
+	action guess1
+		64 : 1
+	action guess2
+		64 : 1
+	action guess3
+		64 : 1
+	action guess4
+		64 : 1
+	action guess5
+		65 : 1
+state 31 {0}
+	action show
+		60 : 0.25
+		61 : 0.25
+		62 : 0.25
+		63 : 0.25
+	action guess1
+		64 : 1
+	action guess2
+		64 : 1
+	action guess3
+		64 : 1
+	action guess4
+		64 : 1
+	action guess5
+		65 : 1
+state 32 {1}
+	action show
+		60 : 0.25
+		61 : 0.25
+		62 : 0.25
+		63 : 0.25
+	action guess1
+		64 : 1
+	action guess2
+		64 : 1
+	action guess3
+		64 : 1
+	action guess4
+		64 : 1
+	action guess5
+		65 : 1
+state 33 {9}
+	action show
+		60 : 0.25
+		61 : 0.25
+		62 : 0.25
+		63 : 0.25
+	action guess1
+		64 : 1
+	action guess2
+		64 : 1
+	action guess3
+		64 : 1
+	action guess4
+		64 : 1
+	action guess5
+		65 : 1
+state 34 {5} bad
+	action loop
+		34 : 1
+state 35 {2} goal
+	action loop
+		35 : 1
+state 36 {0}
+	action show
+		66 : 0.25
+		67 : 0.25
+		68 : 0.25
+		69 : 0.25
+	action guess1
+		70 : 1
+	action guess2
+		71 : 1
+	action guess3
+		71 : 1
+	action guess4
+		71 : 1
+	action guess5
+		71 : 1
+state 37 {1}
+	action show
+		66 : 0.25
+		67 : 0.25
+		68 : 0.25
+		69 : 0.25
+	action guess1
+		70 : 1
+	action guess2
+		71 : 1
+	action guess3
+		71 : 1
+	action guess4
+		71 : 1
+	action guess5
+		71 : 1
+state 38 {9}
+	action show
+		66 : 0.25
+		67 : 0.25
+		68 : 0.25
+		69 : 0.25
+	action guess1
+		70 : 1
+	action guess2
+		71 : 1
+	action guess3
+		71 : 1
+	action guess4
+		71 : 1
+	action guess5
+		71 : 1
+state 39 {3}
+	action show
+		66 : 0.25
+		67 : 0.25
+		68 : 0.25
+		69 : 0.25
+	action guess1
+		70 : 1
+	action guess2
+		71 : 1
+	action guess3
+		71 : 1
+	action guess4
+		71 : 1
+	action guess5
+		71 : 1
+state 40 {2} goal
+	action loop
+		40 : 1
+state 41 {5} bad
+	action loop
+		41 : 1
+state 42 {4}
+	action show
+		72 : 0.25
+		73 : 0.25
+		74 : 0.25
+		75 : 0.25
+	action guess1
+		76 : 1
+	action guess2
+		77 : 1
+	action guess3
+		76 : 1
+	action guess4
+		76 : 1
+	action guess5
+		76 : 1
+state 43 {1}
+	action show
+		72 : 0.25
+		73 : 0.25
+		74 : 0.25
+		75 : 0.25
+	action guess1
+		76 : 1
+	action guess2
+		77 : 1
+	action guess3
+		76 : 1
+	action guess4
+		76 : 1
+	action guess5
+		76 : 1
+state 44 {9}
+	action show
+		72 : 0.25
+		73 : 0.25
+		74 : 0.25
+		75 : 0.25
+	action guess1
+		76 : 1
+	action guess2
+		77 : 1
+	action guess3
+		76 : 1
+	action guess4
+		76 : 1
+	action guess5
+		76 : 1
+state 45 {3}
+	action show
+		72 : 0.25
+		73 : 0.25
+		74 : 0.25
+		75 : 0.25
+	action guess1
+		76 : 1
+	action guess2
+		77 : 1
+	action guess3
+		76 : 1
+	action guess4
+		76 : 1
+	action guess5
+		76 : 1
+state 46 {5} bad
+	action loop
+		46 : 1
+state 47 {2} goal
+	action loop
+		47 : 1
+state 48 {4}
+	action show
+		78 : 0.25
+		79 : 0.25
+		80 : 0.25
+		81 : 0.25
+	action guess1
+		82 : 1
+	action guess2
+		82 : 1
+	action guess3
+		83 : 1
+	action guess4
+		82 : 1
+	action guess5
+		82 : 1
+state 49 {0}
+	action show
+		78 : 0.25
+		79 : 0.25
+		80 : 0.25
+		81 : 0.25
+	action guess1
+		82 : 1
+	action guess2
+		82 : 1
+	action guess3
+		83 : 1
+	action guess4
+		82 : 1
+	action guess5
+		82 : 1
+state 50 {9}
+	action show
+		78 : 0.25
+		79 : 0.25
+		80 : 0.25
+		81 : 0.25
+	action guess1
+		82 : 1
+	action guess2
+		82 : 1
+	action guess3
+		83 : 1
+	action guess4
+		82 : 1
+	action guess5
+		82 : 1
+state 51 {3}
+	action show
+		78 : 0.25
+		79 : 0.25
+		80 : 0.25
+		81 : 0.25
+	action guess1
+		82 : 1
+	action guess2
+		82 : 1
+	action guess3
+		83 : 1
+	action guess4
+		82 : 1
+	action guess5
+		82 : 1
+state 52 {5} bad
+	action loop
+		52 : 1
+state 53 {2} goal
+	action loop
+		53 : 1
+state 54 {4}
+	action show
+		84 : 0.25
+		85 : 0.25
+		86 : 0.25
+		87 : 0.25
+	action guess1
+		88 : 1
+	action guess2
+		88 : 1
+	action guess3
+		88 : 1
+	action guess4
+		89 : 1
+	action guess5
+		88 : 1
+state 55 {0}
+	action show
+		84 : 0.25
+		85 : 0.25
+		86 : 0.25
+		87 : 0.25
+	action guess1
+		88 : 1
+	action guess2
+		88 : 1
+	action guess3
+		88 : 1
+	action guess4
+		89 : 1
+	action guess5
+		88 : 1
+state 56 {1}
+	action show
+		84 : 0.25
+		85 : 0.25
+		86 : 0.25
+		87 : 0.25
+	action guess1
+		88 : 1
+	action guess2
+		88 : 1
+	action guess3
+		88 : 1
+	action guess4
+		89 : 1
+	action guess5
+		88 : 1
+state 57 {3}
+	action show
+		84 : 0.25
+		85 : 0.25
+		86 : 0.25
+		87 : 0.25
+	action guess1
+		88 : 1
+	action guess2
+		88 : 1
+	action guess3
+		88 : 1
+	action guess4
+		89 : 1
+	action guess5
+		88 : 1
+state 58 {5} bad
+	action loop
+		58 : 1
+state 59 {2} goal
+	action loop
+		59 : 1
+state 60 {4}
+	action show
+		90 : 0.25
+		91 : 0.25
+		92 : 0.25
+		93 : 0.25
+	action guess1
+		94 : 1
+	action guess2
+		94 : 1
+	action guess3
+		94 : 1
+	action guess4
+		94 : 1
+	action guess5
+		95 : 1
+state 61 {0}
+	action show
+		90 : 0.25
+		91 : 0.25
+		92 : 0.25
+		93 : 0.25
+	action guess1
+		94 : 1
+	action guess2
+		94 : 1
+	action guess3
+		94 : 1
+	action guess4
+		94 : 1
+	action guess5
+		95 : 1
+state 62 {1}
+	action show
+		90 : 0.25
+		91 : 0.25
+		92 : 0.25
+		93 : 0.25
+	action guess1
+		94 : 1
+	action guess2
+		94 : 1
+	action guess3
+		94 : 1
+	action guess4
+		94 : 1
+	action guess5
+		95 : 1
+state 63 {9}
+	action show
+		90 : 0.25
+		91 : 0.25
+		92 : 0.25
+		93 : 0.25
+	action guess1
+		94 : 1
+	action guess2
+		94 : 1
+	action guess3
+		94 : 1
+	action guess4
+		94 : 1
+	action guess5
+		95 : 1
+state 64 {5} bad
+	action loop
+		64 : 1
+state 65 {2} goal
+	action loop
+		65 : 1
+state 66 {0}
+	action show
+		96 : 0.25
+		97 : 0.25
+		98 : 0.25
+		99 : 0.25
+	action guess1
+		100 : 1
+	action guess2
+		101 : 1
+	action guess3
+		101 : 1
+	action guess4
+		101 : 1
+	action guess5
+		101 : 1
+state 67 {1}
+	action show
+		96 : 0.25
+		97 : 0.25
+		98 : 0.25
+		99 : 0.25
+	action guess1
+		100 : 1
+	action guess2
+		101 : 1
+	action guess3
+		101 : 1
+	action guess4
+		101 : 1
+	action guess5
+		101 : 1
+state 68 {9}
+	action show
+		96 : 0.25
+		97 : 0.25
+		98 : 0.25
+		99 : 0.25
+	action guess1
+		100 : 1
+	action guess2
+		101 : 1
+	action guess3
+		101 : 1
+	action guess4
+		101 : 1
+	action guess5
+		101 : 1
+state 69 {3}
+	action show
+		96 : 0.25
+		97 : 0.25
+		98 : 0.25
+		99 : 0.25
+	action guess1
+		100 : 1
+	action guess2
+		101 : 1
+	action guess3
+		101 : 1
+	action guess4
+		101 : 1
+	action guess5
+		101 : 1
+state 70 {2} goal
+	action loop
+		70 : 1
+state 71 {5} bad
+	action loop
+		71 : 1
+state 72 {4}
+	action show
+		102 : 0.25
+		103 : 0.25
+		104 : 0.25
+		105 : 0.25
+	action guess1
+		106 : 1
+	action guess2
+		107 : 1
+	action guess3
+		106 : 1
+	action guess4
+		106 : 1
+	action guess5
+		106 : 1
+state 73 {1}
+	action show
+		102 : 0.25
+		103 : 0.25
+		104 : 0.25
+		105 : 0.25
+	action guess1
+		106 : 1
+	action guess2
+		107 : 1
+	action guess3
+		106 : 1
+	action guess4
+		106 : 1
+	action guess5
+		106 : 1
+state 74 {9}
+	action show
+		102 : 0.25
+		103 : 0.25
+		104 : 0.25
+		105 : 0.25
+	action guess1
+		106 : 1
+	action guess2
+		107 : 1
+	action guess3
+		106 : 1
+	action guess4
+		106 : 1
+	action guess5
+		106 : 1
+state 75 {3}
+	action show
+		102 : 0.25
+		103 : 0.25
+		104 : 0.25
+		105 : 0.25
+	action guess1
+		106 : 1
+	action guess2
+		107 : 1
+	action guess3
+		106 : 1
+	action guess4
+		106 : 1
+	action guess5
+		106 : 1
+state 76 {5} bad
+	action loop
+		76 : 1
+state 77 {2} goal
+	action loop
+		77 : 1
+state 78 {4}
+	action show
+		108 : 0.25
+		109 : 0.25
+		110 : 0.25
+		111 : 0.25
+	action guess1
+		112 : 1
+	action guess2
+		112 : 1
+	action guess3
+		113 : 1
+	action guess4
+		112 : 1
+	action guess5
+		112 : 1
+state 79 {0}
+	action show
+		108 : 0.25
+		109 : 0.25
+		110 : 0.25
+		111 : 0.25
+	action guess1
+		112 : 1
+	action guess2
+		112 : 1
+	action guess3
+		113 : 1
+	action guess4
+		112 : 1
+	action guess5
+		112 : 1
+state 80 {9}
+	action show
+		108 : 0.25
+		109 : 0.25
+		110 : 0.25
+		111 : 0.25
+	action guess1
+		112 : 1
+	action guess2
+		112 : 1
+	action guess3
+		113 : 1
+	action guess4
+		112 : 1
+	action guess5
+		112 : 1
+state 81 {3}
+	action show
+		108 : 0.25
+		109 : 0.25
+		110 : 0.25
+		111 : 0.25
+	action guess1
+		112 : 1
+	action guess2
+		112 : 1
+	action guess3
+		113 : 1
+	action guess4
+		112 : 1
+	action guess5
+		112 : 1
+state 82 {5} bad
+	action loop
+		82 : 1
+state 83 {2} goal
+	action loop
+		83 : 1
+state 84 {4}
+	action show
+		114 : 0.25
+		115 : 0.25
+		116 : 0.25
+		117 : 0.25
+	action guess1
+		118 : 1
+	action guess2
+		118 : 1
+	action guess3
+		118 : 1
+	action guess4
+		119 : 1
+	action guess5
+		118 : 1
+state 85 {0}
+	action show
+		114 : 0.25
+		115 : 0.25
+		116 : 0.25
+		117 : 0.25
+	action guess1
+		118 : 1
+	action guess2
+		118 : 1
+	action guess3
+		118 : 1
+	action guess4
+		119 : 1
+	action guess5
+		118 : 1
+state 86 {1}
+	action show
+		114 : 0.25
+		115 : 0.25
+		116 : 0.25
+		117 : 0.25
+	action guess1
+		118 : 1
+	action guess2
+		118 : 1
+	action guess3
+		118 : 1
+	action guess4
+		119 : 1
+	action guess5
+		118 : 1
+state 87 {3}
+	action show
+		114 : 0.25
+		115 : 0.25
+		116 : 0.25
+		117 : 0.25
+	action guess1
+		118 : 1
+	action guess2
+		118 : 1
+	action guess3
+		118 : 1
+	action guess4
+		119 : 1
+	action guess5
+		118 : 1
+state 88 {5} bad
+	action loop
+		88 : 1
+state 89 {2} goal
+	action loop
+		89 : 1
+state 90 {4}
+	action show
+		120 : 0.25
+		121 : 0.25
+		122 : 0.25
+		123 : 0.25
+	action guess1
+		124 : 1
+	action guess2
+		124 : 1
+	action guess3
+		124 : 1
+	action guess4
+		124 : 1
+	action guess5
+		125 : 1
+state 91 {0}
+	action show
+		120 : 0.25
+		121 : 0.25
+		122 : 0.25
+		123 : 0.25
+	action guess1
+		124 : 1
+	action guess2
+		124 : 1
+	action guess3
+		124 : 1
+	action guess4
+		124 : 1
+	action guess5
+		125 : 1
+state 92 {1}
+	action show
+		120 : 0.25
+		121 : 0.25
+		122 : 0.25
+		123 : 0.25
+	action guess1
+		124 : 1
+	action guess2
+		124 : 1
+	action guess3
+		124 : 1
+	action guess4
+		124 : 1
+	action guess5
+		125 : 1
+state 93 {9}
+	action show
+		120 : 0.25
+		121 : 0.25
+		122 : 0.25
+		123 : 0.25
+	action guess1
+		124 : 1
+	action guess2
+		124 : 1
+	action guess3
+		124 : 1
+	action guess4
+		124 : 1
+	action guess5
+		125 : 1
+state 94 {5} bad
+	action loop
+		94 : 1
+state 95 {2} goal
+	action loop
+		95 : 1
+state 96 {0}
+	action show
+		126 : 0.25
+		127 : 0.25
+		128 : 0.25
+		129 : 0.25
+	action guess1
+		130 : 1
+	action guess2
+		131 : 1
+	action guess3
+		131 : 1
+	action guess4
+		131 : 1
+	action guess5
+		131 : 1
+state 97 {1}
+	action show
+		126 : 0.25
+		127 : 0.25
+		128 : 0.25
+		129 : 0.25
+	action guess1
+		130 : 1
+	action guess2
+		131 : 1
+	action guess3
+		131 : 1
+	action guess4
+		131 : 1
+	action guess5
+		131 : 1
+state 98 {9}
+	action show
+		126 : 0.25
+		127 : 0.25
+		128 : 0.25
+		129 : 0.25
+	action guess1
+		130 : 1
+	action guess2
+		131 : 1
+	action guess3
+		131 : 1
+	action guess4
+		131 : 1
+	action guess5
+		131 : 1
+state 99 {3}
+	action show
+		126 : 0.25
+		127 : 0.25
+		128 : 0.25
+		129 : 0.25
+	action guess1
+		130 : 1
+	action guess2
+		131 : 1
+	action guess3
+		131 : 1
+	action guess4
+		131 : 1
+	action guess5
+		131 : 1
+state 100 {2} goal
+	action loop
+		100 : 1
+state 101 {5} bad
+	action loop
+		101 : 1
+state 102 {4}
+	action show
+		132 : 0.25
+		133 : 0.25
+		134 : 0.25
+		135 : 0.25
+	action guess1
+		136 : 1
+	action guess2
+		137 : 1
+	action guess3
+		136 : 1
+	action guess4
+		136 : 1
+	action guess5
+		136 : 1
+state 103 {1}
+	action show
+		132 : 0.25
+		133 : 0.25
+		134 : 0.25
+		135 : 0.25
+	action guess1
+		136 : 1
+	action guess2
+		137 : 1
+	action guess3
+		136 : 1
+	action guess4
+		136 : 1
+	action guess5
+		136 : 1
+state 104 {9}
+	action show
+		132 : 0.25
+		133 : 0.25
+		134 : 0.25
+		135 : 0.25
+	action guess1
+		136 : 1
+	action guess2
+		137 : 1
+	action guess3
+		136 : 1
+	action guess4
+		136 : 1
+	action guess5
+		136 : 1
+state 105 {3}
+	action show
+		132 : 0.25
+		133 : 0.25
+		134 : 0.25
+		135 : 0.25
+	action guess1
+		136 : 1
+	action guess2
+		137 : 1
+	action guess3
+		136 : 1
+	action guess4
+		136 : 1
+	action guess5
+		136 : 1
+state 106 {5} bad
+	action loop
+		106 : 1
+state 107 {2} goal
+	action loop
+		107 : 1
+state 108 {4}
+	action show
+		138 : 0.25
+		139 : 0.25
+		140 : 0.25
+		141 : 0.25
+	action guess1
+		142 : 1
+	action guess2
+		142 : 1
+	action guess3
+		143 : 1
+	action guess4
+		142 : 1
+	action guess5
+		142 : 1
+state 109 {0}
+	action show
+		138 : 0.25
+		139 : 0.25
+		140 : 0.25
+		141 : 0.25
+	action guess1
+		142 : 1
+	action guess2
+		142 : 1
+	action guess3
+		143 : 1
+	action guess4
+		142 : 1
+	action guess5
+		142 : 1
+state 110 {9}
+	action show
+		138 : 0.25
+		139 : 0.25
+		140 : 0.25
+		141 : 0.25
+	action guess1
+		142 : 1
+	action guess2
+		142 : 1
+	action guess3
+		143 : 1
+	action guess4
+		142 : 1
+	action guess5
+		142 : 1
+state 111 {3}
+	action show
+		138 : 0.25
+		139 : 0.25
+		140 : 0.25
+		141 : 0.25
+	action guess1
+		142 : 1
+	action guess2
+		142 : 1
+	action guess3
+		143 : 1
+	action guess4
+		142 : 1
+	action guess5
+		142 : 1
+state 112 {5} bad
+	action loop
+		112 : 1
+state 113 {2} goal
+	action loop
+		113 : 1
+state 114 {4}
+	action show
+		144 : 0.25
+		145 : 0.25
+		146 : 0.25
+		147 : 0.25
+	action guess1
+		148 : 1
+	action guess2
+		148 : 1
+	action guess3
+		148 : 1
+	action guess4
+		149 : 1
+	action guess5
+		148 : 1
+state 115 {0}
+	action show
+		144 : 0.25
+		145 : 0.25
+		146 : 0.25
+		147 : 0.25
+	action guess1
+		148 : 1
+	action guess2
+		148 : 1
+	action guess3
+		148 : 1
+	action guess4
+		149 : 1
+	action guess5
+		148 : 1
+state 116 {1}
+	action show
+		144 : 0.25
+		145 : 0.25
+		146 : 0.25
+		147 : 0.25
+	action guess1
+		148 : 1
+	action guess2
+		148 : 1
+	action guess3
+		148 : 1
+	action guess4
+		149 : 1
+	action guess5
+		148 : 1
+state 117 {3}
+	action show
+		144 : 0.25
+		145 : 0.25
+		146 : 0.25
+		147 : 0.25
+	action guess1
+		148 : 1
+	action guess2
+		148 : 1
+	action guess3
+		148 : 1
+	action guess4
+		149 : 1
+	action guess5
+		148 : 1
+state 118 {5} bad
+	action loop
+		118 : 1
+state 119 {2} goal
+	action loop
+		119 : 1
+state 120 {4}
+	action show
+		150 : 0.25
+		151 : 0.25
+		152 : 0.25
+		153 : 0.25
+	action guess1
+		154 : 1
+	action guess2
+		154 : 1
+	action guess3
+		154 : 1
+	action guess4
+		154 : 1
+	action guess5
+		155 : 1
+state 121 {0}
+	action show
+		150 : 0.25
+		151 : 0.25
+		152 : 0.25
+		153 : 0.25
+	action guess1
+		154 : 1
+	action guess2
+		154 : 1
+	action guess3
+		154 : 1
+	action guess4
+		154 : 1
+	action guess5
+		155 : 1
+state 122 {1}
+	action show
+		150 : 0.25
+		151 : 0.25
+		152 : 0.25
+		153 : 0.25
+	action guess1
+		154 : 1
+	action guess2
+		154 : 1
+	action guess3
+		154 : 1
+	action guess4
+		154 : 1
+	action guess5
+		155 : 1
+state 123 {9}
+	action show
+		150 : 0.25
+		151 : 0.25
+		152 : 0.25
+		153 : 0.25
+	action guess1
+		154 : 1
+	action guess2
+		154 : 1
+	action guess3
+		154 : 1
+	action guess4
+		154 : 1
+	action guess5
+		155 : 1
+state 124 {5} bad
+	action loop
+		124 : 1
+state 125 {2} goal
+	action loop
+		125 : 1
+state 126 {0}
+	action show
+		156 : 0.25
+		157 : 0.25
+		158 : 0.25
+		159 : 0.25
+	action guess1
+		160 : 1
+	action guess2
+		161 : 1
+	action guess3
+		161 : 1
+	action guess4
+		161 : 1
+	action guess5
+		161 : 1
+state 127 {1}
+	action show
+		156 : 0.25
+		157 : 0.25
+		158 : 0.25
+		159 : 0.25
+	action guess1
+		160 : 1
+	action guess2
+		161 : 1
+	action guess3
+		161 : 1
+	action guess4
+		161 : 1
+	action guess5
+		161 : 1
+state 128 {9}
+	action show
+		156 : 0.25
+		157 : 0.25
+		158 : 0.25
+		159 : 0.25
+	action guess1
+		160 : 1
+	action guess2
+		161 : 1
+	action guess3
+		161 : 1
+	action guess4
+		161 : 1
+	action guess5
+		161 : 1
+state 129 {3}
+	action show
+		156 : 0.25
+		157 : 0.25
+		158 : 0.25
+		159 : 0.25
+	action guess1
+		160 : 1
+	action guess2
+		161 : 1
+	action guess3
+		161 : 1
+	action guess4
+		161 : 1
+	action guess5
+		161 : 1
+state 130 {2} goal
+	action loop
+		130 : 1
+state 131 {5} bad
+	action loop
+		131 : 1
+state 132 {4}
+	action show
+		162 : 0.25
+		163 : 0.25
+		164 : 0.25
+		165 : 0.25
+	action guess1
+		166 : 1
+	action guess2
+		167 : 1
+	action guess3
+		166 : 1
+	action guess4
+		166 : 1
+	action guess5
+		166 : 1
+state 133 {1}
+	action show
+		162 : 0.25
+		163 : 0.25
+		164 : 0.25
+		165 : 0.25
+	action guess1
+		166 : 1
+	action guess2
+		167 : 1
+	action guess3
+		166 : 1
+	action guess4
+		166 : 1
+	action guess5
+		166 : 1
+state 134 {9}
+	action show
+		162 : 0.25
+		163 : 0.25
+		164 : 0.25
+		165 : 0.25
+	action guess1
+		166 : 1
+	action guess2
+		167 : 1
+	action guess3
+		166 : 1
+	action guess4
+		166 : 1
+	action guess5
+		166 : 1
+state 135 {3}
+	action show
+		162 : 0.25
+		163 : 0.25
+		164 : 0.25
+		165 : 0.25
+	action guess1
+		166 : 1
+	action guess2
+		167 : 1
+	action guess3
+		166 : 1
+	action guess4
+		166 : 1
+	action guess5
+		166 : 1
+state 136 {5} bad
+	action loop
+		136 : 1
+state 137 {2} goal
+	action loop
+		137 : 1
+state 138 {4}
+	action show
+		168 : 0.25
+		169 : 0.25
+		170 : 0.25
+		171 : 0.25
+	action guess1
+		172 : 1
+	action guess2
+		172 : 1
+	action guess3
+		173 : 1
+	action guess4
+		172 : 1
+	action guess5
+		172 : 1
+state 139 {0}
+	action show
+		168 : 0.25
+		169 : 0.25
+		170 : 0.25
+		171 : 0.25
+	action guess1
+		172 : 1
+	action guess2
+		172 : 1
+	action guess3
+		173 : 1
+	action guess4
+		172 : 1
+	action guess5
+		172 : 1
+state 140 {9}
+	action show
+		168 : 0.25
+		169 : 0.25
+		170 : 0.25
+		171 : 0.25
+	action guess1
+		172 : 1
+	action guess2
+		172 : 1
+	action guess3
+		173 : 1
+	action guess4
+		172 : 1
+	action guess5
+		172 : 1
+state 141 {3}
+	action show
+		168 : 0.25
+		169 : 0.25
+		170 : 0.25
+		171 : 0.25
+	action guess1
+		172 : 1
+	action guess2
+		172 : 1
+	action guess3
+		173 : 1
+	action guess4
+		172 : 1
+	action guess5
+		172 : 1
+state 142 {5} bad
+	action loop
+		142 : 1
+state 143 {2} goal
+	action loop
+		143 : 1
+state 144 {4}
+	action show
+		174 : 0.25
+		175 : 0.25
+		176 : 0.25
+		177 : 0.25
+	action guess1
+		178 : 1
+	action guess2
+		178 : 1
+	action guess3
+		178 : 1
+	action guess4
+		179 : 1
+	action guess5
+		178 : 1
+state 145 {0}
+	action show
+		174 : 0.25
+		175 : 0.25
+		176 : 0.25
+		177 : 0.25
+	action guess1
+		178 : 1
+	action guess2
+		178 : 1
+	action guess3
+		178 : 1
+	action guess4
+		179 : 1
+	action guess5
+		178 : 1
+state 146 {1}
+	action show
+		174 : 0.25
+		175 : 0.25
+		176 : 0.25
+		177 : 0.25
+	action guess1
+		178 : 1
+	action guess2
+		178 : 1
+	action guess3
+		178 : 1
+	action guess4
+		179 : 1
+	action guess5
+		178 : 1
+state 147 {3}
+	action show
+		174 : 0.25
+		175 : 0.25
+		176 : 0.25
+		177 : 0.25
+	action guess1
+		178 : 1
+	action guess2
+		178 : 1
+	action guess3
+		178 : 1
+	action guess4
+		179 : 1
+	action guess5
+		178 : 1
+state 148 {5} bad
+	action loop
+		148 : 1
+state 149 {2} goal
+	action loop
+		149 : 1
+state 150 {4}
+	action show
+		180 : 0.25
+		181 : 0.25
+		182 : 0.25
+		183 : 0.25
+	action guess1
+		184 : 1
+	action guess2
+		184 : 1
+	action guess3
+		184 : 1
+	action guess4
+		184 : 1
+	action guess5
+		185 : 1
+state 151 {0}
+	action show
+		180 : 0.25
+		181 : 0.25
+		182 : 0.25
+		183 : 0.25
+	action guess1
+		184 : 1
+	action guess2
+		184 : 1
+	action guess3
+		184 : 1
+	action guess4
+		184 : 1
+	action guess5
+		185 : 1
+state 152 {1}
+	action show
+		180 : 0.25
+		181 : 0.25
+		182 : 0.25
+		183 : 0.25
+	action guess1
+		184 : 1
+	action guess2
+		184 : 1
+	action guess3
+		184 : 1
+	action guess4
+		184 : 1
+	action guess5
+		185 : 1
+state 153 {9}
+	action show
+		180 : 0.25
+		181 : 0.25
+		182 : 0.25
+		183 : 0.25
+	action guess1
+		184 : 1
+	action guess2
+		184 : 1
+	action guess3
+		184 : 1
+	action guess4
+		184 : 1
+	action guess5
+		185 : 1
+state 154 {5} bad
+	action loop
+		154 : 1
+state 155 {2} goal
+	action loop
+		155 : 1
+state 156 {0}
+	action show
+		186 : 0.25
+		187 : 0.25
+		188 : 0.25
+		189 : 0.25
+	action guess1
+		190 : 1
+	action guess2
+		191 : 1
+	action guess3
+		191 : 1
+	action guess4
+		191 : 1
+	action guess5
+		191 : 1
+state 157 {1}
+	action show
+		186 : 0.25
+		187 : 0.25
+		188 : 0.25
+		189 : 0.25
+	action guess1
+		190 : 1
+	action guess2
+		191 : 1
+	action guess3
+		191 : 1
+	action guess4
+		191 : 1
+	action guess5
+		191 : 1
+state 158 {9}
+	action show
+		186 : 0.25
+		187 : 0.25
+		188 : 0.25
+		189 : 0.25
+	action guess1
+		190 : 1
+	action guess2
+		191 : 1
+	action guess3
+		191 : 1
+	action guess4
+		191 : 1
+	action guess5
+		191 : 1
+state 159 {3}
+	action show
+		186 : 0.25
+		187 : 0.25
+		188 : 0.25
+		189 : 0.25
+	action guess1
+		190 : 1
+	action guess2
+		191 : 1
+	action guess3
+		191 : 1
+	action guess4
+		191 : 1
+	action guess5
+		191 : 1
+state 160 {2} goal
+	action loop
+		160 : 1
+state 161 {5} bad
+	action loop
+		161 : 1
+state 162 {4}
+	action show
+		192 : 0.25
+		193 : 0.25
+		194 : 0.25
+		195 : 0.25
+	action guess1
+		196 : 1
+	action guess2
+		197 : 1
+	action guess3
+		196 : 1
+	action guess4
+		196 : 1
+	action guess5
+		196 : 1
+state 163 {1}
+	action show
+		192 : 0.25
+		193 : 0.25
+		194 : 0.25
+		195 : 0.25
+	action guess1
+		196 : 1
+	action guess2
+		197 : 1
+	action guess3
+		196 : 1
+	action guess4
+		196 : 1
+	action guess5
+		196 : 1
+state 164 {9}
+	action show
+		192 : 0.25
+		193 : 0.25
+		194 : 0.25
+		195 : 0.25
+	action guess1
+		196 : 1
+	action guess2
+		197 : 1
+	action guess3
+		196 : 1
+	action guess4
+		196 : 1
+	action guess5
+		196 : 1
+state 165 {3}
+	action show
+		192 : 0.25
+		193 : 0.25
+		194 : 0.25
+		195 : 0.25
+	action guess1
+		196 : 1
+	action guess2
+		197 : 1
+	action guess3
+		196 : 1
+	action guess4
+		196 : 1
+	action guess5
+		196 : 1
+state 166 {5} bad
+	action loop
+		166 : 1
+state 167 {2} goal
+	action loop
+		167 : 1
+state 168 {4}
+	action show
+		198 : 0.25
+		199 : 0.25
+		200 : 0.25
+		201 : 0.25
+	action guess1
+		202 : 1
+	action guess2
+		202 : 1
+	action guess3
+		203 : 1
+	action guess4
+		202 : 1
+	action guess5
+		202 : 1
+state 169 {0}
+	action show
+		198 : 0.25
+		199 : 0.25
+		200 : 0.25
+		201 : 0.25
+	action guess1
+		202 : 1
+	action guess2
+		202 : 1
+	action guess3
+		203 : 1
+	action guess4
+		202 : 1
+	action guess5
+		202 : 1
+state 170 {9}
+	action show
+		198 : 0.25
+		199 : 0.25
+		200 : 0.25
+		201 : 0.25
+	action guess1
+		202 : 1
+	action guess2
+		202 : 1
+	action guess3
+		203 : 1
+	action guess4
+		202 : 1
+	action guess5
+		202 : 1
+state 171 {3}
+	action show
+		198 : 0.25
+		199 : 0.25
+		200 : 0.25
+		201 : 0.25
+	action guess1
+		202 : 1
+	action guess2
+		202 : 1
+	action guess3
+		203 : 1
+	action guess4
+		202 : 1
+	action guess5
+		202 : 1
+state 172 {5} bad
+	action loop
+		172 : 1
+state 173 {2} goal
+	action loop
+		173 : 1
+state 174 {4}
+	action show
+		204 : 0.25
+		205 : 0.25
+		206 : 0.25
+		207 : 0.25
+	action guess1
+		208 : 1
+	action guess2
+		208 : 1
+	action guess3
+		208 : 1
+	action guess4
+		209 : 1
+	action guess5
+		208 : 1
+state 175 {0}
+	action show
+		204 : 0.25
+		205 : 0.25
+		206 : 0.25
+		207 : 0.25
+	action guess1
+		208 : 1
+	action guess2
+		208 : 1
+	action guess3
+		208 : 1
+	action guess4
+		209 : 1
+	action guess5
+		208 : 1
+state 176 {1}
+	action show
+		204 : 0.25
+		205 : 0.25
+		206 : 0.25
+		207 : 0.25
+	action guess1
+		208 : 1
+	action guess2
+		208 : 1
+	action guess3
+		208 : 1
+	action guess4
+		209 : 1
+	action guess5
+		208 : 1
+state 177 {3}
+	action show
+		204 : 0.25
+		205 : 0.25
+		206 : 0.25
+		207 : 0.25
+	action guess1
+		208 : 1
+	action guess2
+		208 : 1
+	action guess3
+		208 : 1
+	action guess4
+		209 : 1
+	action guess5
+		208 : 1
+state 178 {5} bad
+	action loop
+		178 : 1
+state 179 {2} goal
+	action loop
+		179 : 1
+state 180 {4}
+	action show
+		210 : 0.25
+		211 : 0.25
+		212 : 0.25
+		213 : 0.25
+	action guess1
+		214 : 1
+	action guess2
+		214 : 1
+	action guess3
+		214 : 1
+	action guess4
+		214 : 1
+	action guess5
+		215 : 1
+state 181 {0}
+	action show
+		210 : 0.25
+		211 : 0.25
+		212 : 0.25
+		213 : 0.25
+	action guess1
+		214 : 1
+	action guess2
+		214 : 1
+	action guess3
+		214 : 1
+	action guess4
+		214 : 1
+	action guess5
+		215 : 1
+state 182 {1}
+	action show
+		210 : 0.25
+		211 : 0.25
+		212 : 0.25
+		213 : 0.25
+	action guess1
+		214 : 1
+	action guess2
+		214 : 1
+	action guess3
+		214 : 1
+	action guess4
+		214 : 1
+	action guess5
+		215 : 1
+state 183 {9}
+	action show
+		210 : 0.25
+		211 : 0.25
+		212 : 0.25
+		213 : 0.25
+	action guess1
+		214 : 1
+	action guess2
+		214 : 1
+	action guess3
+		214 : 1
+	action guess4
+		214 : 1
+	action guess5
+		215 : 1
+state 184 {5} bad
+	action loop
+		184 : 1
+state 185 {2} goal
+	action loop
+		185 : 1
+state 186 {0}
+	action show
+		216 : 0.25
+		217 : 0.25
+		218 : 0.25
+		219 : 0.25
+	action guess1
+		220 : 1
+	action guess2
+		221 : 1
+	action guess3
+		221 : 1
+	action guess4
+		221 : 1
+	action guess5
+		221 : 1
+state 187 {1}
+	action show
+		216 : 0.25
+		217 : 0.25
+		218 : 0.25
+		219 : 0.25
+	action guess1
+		220 : 1
+	action guess2
+		221 : 1
+	action guess3
+		221 : 1
+	action guess4
+		221 : 1
+	action guess5
+		221 : 1
+state 188 {9}
+	action show
+		216 : 0.25
+		217 : 0.25
+		218 : 0.25
+		219 : 0.25
+	action guess1
+		220 : 1
+	action guess2
+		221 : 1
+	action guess3
+		221 : 1
+	action guess4
+		221 : 1
+	action guess5
+		221 : 1
+state 189 {3}
+	action show
+		216 : 0.25
+		217 : 0.25
+		218 : 0.25
+		219 : 0.25
+	action guess1
+		220 : 1
+	action guess2
+		221 : 1
+	action guess3
+		221 : 1
+	action guess4
+		221 : 1
+	action guess5
+		221 : 1
+state 190 {2} goal
+	action loop
+		190 : 1
+state 191 {5} bad
+	action loop
+		191 : 1
+state 192 {4}
+	action show
+		222 : 0.25
+		223 : 0.25
+		224 : 0.25
+		225 : 0.25
+	action guess1
+		226 : 1
+	action guess2
+		227 : 1
+	action guess3
+		226 : 1
+	action guess4
+		226 : 1
+	action guess5
+		226 : 1
+state 193 {1}
+	action show
+		222 : 0.25
+		223 : 0.25
+		224 : 0.25
+		225 : 0.25
+	action guess1
+		226 : 1
+	action guess2
+		227 : 1
+	action guess3
+		226 : 1
+	action guess4
+		226 : 1
+	action guess5
+		226 : 1
+state 194 {9}
+	action show
+		222 : 0.25
+		223 : 0.25
+		224 : 0.25
+		225 : 0.25
+	action guess1
+		226 : 1
+	action guess2
+		227 : 1
+	action guess3
+		226 : 1
+	action guess4
+		226 : 1
+	action guess5
+		226 : 1
+state 195 {3}
+	action show
+		222 : 0.25
+		223 : 0.25
+		224 : 0.25
+		225 : 0.25
+	action guess1
+		226 : 1
+	action guess2
+		227 : 1
+	action guess3
+		226 : 1
+	action guess4
+		226 : 1
+	action guess5
+		226 : 1
+state 196 {5} bad
+	action loop
+		196 : 1
+state 197 {2} goal
+	action loop
+		197 : 1
+state 198 {4}
+	action show
+		228 : 0.25
+		229 : 0.25
+		230 : 0.25
+		231 : 0.25
+	action guess1
+		232 : 1
+	action guess2
+		232 : 1
+	action guess3
+		233 : 1
+	action guess4
+		232 : 1
+	action guess5
+		232 : 1
+state 199 {0}
+	action show
+		228 : 0.25
+		229 : 0.25
+		230 : 0.25
+		231 : 0.25
+	action guess1
+		232 : 1
+	action guess2
+		232 : 1
+	action guess3
+		233 : 1
+	action guess4
+		232 : 1
+	action guess5
+		232 : 1
+state 200 {9}
+	action show
+		228 : 0.25
+		229 : 0.25
+		230 : 0.25
+		231 : 0.25
+	action guess1
+		232 : 1
+	action guess2
+		232 : 1
+	action guess3
+		233 : 1
+	action guess4
+		232 : 1
+	action guess5
+		232 : 1
+state 201 {3}
+	action show
+		228 : 0.25
+		229 : 0.25
+		230 : 0.25
+		231 : 0.25
+	action guess1
+		232 : 1
+	action guess2
+		232 : 1
+	action guess3
+		233 : 1
+	action guess4
+		232 : 1
+	action guess5
+		232 : 1
+state 202 {5} bad
+	action loop
+		202 : 1
+state 203 {2} goal
+	action loop
+		203 : 1
+state 204 {4}
+	action show
+		234 : 0.25
+		235 : 0.25
+		236 : 0.25
+		237 : 0.25
+	action guess1
+		238 : 1
+	action guess2
+		238 : 1
+	action guess3
+		238 : 1
+	action guess4
+		239 : 1
+	action guess5
+		238 : 1
+state 205 {0}
+	action show
+		234 : 0.25
+		235 : 0.25
+		236 : 0.25
+		237 : 0.25
+	action guess1
+		238 : 1
+	action guess2
+		238 : 1
+	action guess3
+		238 : 1
+	action guess4
+		239 : 1
+	action guess5
+		238 : 1
+state 206 {1}
+	action show
+		234 : 0.25
+		235 : 0.25
+		236 : 0.25
+		237 : 0.25
+	action guess1
+		238 : 1
+	action guess2
+		238 : 1
+	action guess3
+		238 : 1
+	action guess4
+		239 : 1
+	action guess5
+		238 : 1
+state 207 {3}
+	action show
+		234 : 0.25
+		235 : 0.25
+		236 : 0.25
+		237 : 0.25
+	action guess1
+		238 : 1
+	action guess2
+		238 : 1
+	action guess3
+		238 : 1
+	action guess4
+		239 : 1
+	action guess5
+		238 : 1
+state 208 {5} bad
+	action loop
+		208 : 1
+state 209 {2} goal
+	action loop
+		209 : 1
+state 210 {4}
+	action show
+		240 : 0.25
+		241 : 0.25
+		242 : 0.25
+		243 : 0.25
+	action guess1
+		244 : 1
+	action guess2
+		244 : 1
+	action guess3
+		244 : 1
+	action guess4
+		244 : 1
+	action guess5
+		245 : 1
+state 211 {0}
+	action show
+		240 : 0.25
+		241 : 0.25
+		242 : 0.25
+		243 : 0.25
+	action guess1
+		244 : 1
+	action guess2
+		244 : 1
+	action guess3
+		244 : 1
+	action guess4
+		244 : 1
+	action guess5
+		245 : 1
+state 212 {1}
+	action show
+		240 : 0.25
+		241 : 0.25
+		242 : 0.25
+		243 : 0.25
+	action guess1
+		244 : 1
+	action guess2
+		244 : 1
+	action guess3
+		244 : 1
+	action guess4
+		244 : 1
+	action guess5
+		245 : 1
+state 213 {9}
+	action show
+		240 : 0.25
+		241 : 0.25
+		242 : 0.25
+		243 : 0.25
+	action guess1
+		244 : 1
+	action guess2
+		244 : 1
+	action guess3
+		244 : 1
+	action guess4
+		244 : 1
+	action guess5
+		245 : 1
+state 214 {5} bad
+	action loop
+		214 : 1
+state 215 {2} goal
+	action loop
+		215 : 1
+state 216 {0}
+	action show
+		246 : 0.25
+		247 : 0.25
+		248 : 0.25
+		249 : 0.25
+	action guess1
+		250 : 1
+	action guess2
+		251 : 1
+	action guess3
+		251 : 1
+	action guess4
+		251 : 1
+	action guess5
+		251 : 1
+state 217 {1}
+	action show
+		246 : 0.25
+		247 : 0.25
+		248 : 0.25
+		249 : 0.25
+	action guess1
+		250 : 1
+	action guess2
+		251 : 1
+	action guess3
+		251 : 1
+	action guess4
+		251 : 1
+	action guess5
+		251 : 1
+state 218 {9}
+	action show
+		246 : 0.25
+		247 : 0.25
+		248 : 0.25
+		249 : 0.25
+	action guess1
+		250 : 1
+	action guess2
+		251 : 1
+	action guess3
+		251 : 1
+	action guess4
+		251 : 1
+	action guess5
+		251 : 1
+state 219 {3}
+	action show
+		246 : 0.25
+		247 : 0.25
+		248 : 0.25
+		249 : 0.25
+	action guess1
+		250 : 1
+	action guess2
+		251 : 1
+	action guess3
+		251 : 1
+	action guess4
+		251 : 1
+	action guess5
+		251 : 1
+state 220 {2} goal
+	action loop
+		220 : 1
+state 221 {5} bad
+	action loop
+		221 : 1
+state 222 {4}
+	action show
+		252 : 0.25
+		253 : 0.25
+		254 : 0.25
+		255 : 0.25
+	action guess1
+		256 : 1
+	action guess2
+		257 : 1
+	action guess3
+		256 : 1
+	action guess4
+		256 : 1
+	action guess5
+		256 : 1
+state 223 {1}
+	action show
+		252 : 0.25
+		253 : 0.25
+		254 : 0.25
+		255 : 0.25
+	action guess1
+		256 : 1
+	action guess2
+		257 : 1
+	action guess3
+		256 : 1
+	action guess4
+		256 : 1
+	action guess5
+		256 : 1
+state 224 {9}
+	action show
+		252 : 0.25
+		253 : 0.25
+		254 : 0.25
+		255 : 0.25
+	action guess1
+		256 : 1
+	action guess2
+		257 : 1
+	action guess3
+		256 : 1
+	action guess4
+		256 : 1
+	action guess5
+		256 : 1
+state 225 {3}
+	action show
+		252 : 0.25
+		253 : 0.25
+		254 : 0.25
+		255 : 0.25
+	action guess1
+		256 : 1
+	action guess2
+		257 : 1
+	action guess3
+		256 : 1
+	action guess4
+		256 : 1
+	action guess5
+		256 : 1
+state 226 {5} bad
+	action loop
+		226 : 1
+state 227 {2} goal
+	action loop
+		227 : 1
+state 228 {4}
+	action show
+		258 : 0.25
+		259 : 0.25
+		260 : 0.25
+		261 : 0.25
+	action guess1
+		262 : 1
+	action guess2
+		262 : 1
+	action guess3
+		263 : 1
+	action guess4
+		262 : 1
+	action guess5
+		262 : 1
+state 229 {0}
+	action show
+		258 : 0.25
+		259 : 0.25
+		260 : 0.25
+		261 : 0.25
+	action guess1
+		262 : 1
+	action guess2
+		262 : 1
+	action guess3
+		263 : 1
+	action guess4
+		262 : 1
+	action guess5
+		262 : 1
+state 230 {9}
+	action show
+		258 : 0.25
+		259 : 0.25
+		260 : 0.25
+		261 : 0.25
+	action guess1
+		262 : 1
+	action guess2
+		262 : 1
+	action guess3
+		263 : 1
+	action guess4
+		262 : 1
+	action guess5
+		262 : 1
+state 231 {3}
+	action show
+		258 : 0.25
+		259 : 0.25
+		260 : 0.25
+		261 : 0.25
+	action guess1
+		262 : 1
+	action guess2
+		262 : 1
+	action guess3
+		263 : 1
+	action guess4
+		262 : 1
+	action guess5
+		262 : 1
+state 232 {5} bad
+	action loop
+		232 : 1
+state 233 {2} goal
+	action loop
+		233 : 1
+state 234 {4}
+	action show
+		264 : 0.25
+		265 : 0.25
+		266 : 0.25
+		267 : 0.25
+	action guess1
+		268 : 1
+	action guess2
+		268 : 1
+	action guess3
+		268 : 1
+	action guess4
+		269 : 1
+	action guess5
+		268 : 1
+state 235 {0}
+	action show
+		264 : 0.25
+		265 : 0.25
+		266 : 0.25
+		267 : 0.25
+	action guess1
+		268 : 1
+	action guess2
+		268 : 1
+	action guess3
+		268 : 1
+	action guess4
+		269 : 1
+	action guess5
+		268 : 1
+state 236 {1}
+	action show
+		264 : 0.25
+		265 : 0.25
+		266 : 0.25
+		267 : 0.25
+	action guess1
+		268 : 1
+	action guess2
+		268 : 1
+	action guess3
+		268 : 1
+	action guess4
+		269 : 1
+	action guess5
+		268 : 1
+state 237 {3}
+	action show
+		264 : 0.25
+		265 : 0.25
+		266 : 0.25
+		267 : 0.25
+	action guess1
+		268 : 1
+	action guess2
+		268 : 1
+	action guess3
+		268 : 1
+	action guess4
+		269 : 1
+	action guess5
+		268 : 1
+state 238 {5} bad
+	action loop
+		238 : 1
+state 239 {2} goal
+	action loop
+		239 : 1
+state 240 {4}
+	action show
+		270 : 0.25
+		271 : 0.25
+		272 : 0.25
+		273 : 0.25
+	action guess1
+		274 : 1
+	action guess2
+		274 : 1
+	action guess3
+		274 : 1
+	action guess4
+		274 : 1
+	action guess5
+		275 : 1
+state 241 {0}
+	action show
+		270 : 0.25
+		271 : 0.25
+		272 : 0.25
+		273 : 0.25
+	action guess1
+		274 : 1
+	action guess2
+		274 : 1
+	action guess3
+		274 : 1
+	action guess4
+		274 : 1
+	action guess5
+		275 : 1
+state 242 {1}
+	action show
+		270 : 0.25
+		271 : 0.25
+		272 : 0.25
+		273 : 0.25
+	action guess1
+		274 : 1
+	action guess2
+		274 : 1
+	action guess3
+		274 : 1
+	action guess4
+		274 : 1
+	action guess5
+		275 : 1
+state 243 {9}
+	action show
+		270 : 0.25
+		271 : 0.25
+		272 : 0.25
+		273 : 0.25
+	action guess1
+		274 : 1
+	action guess2
+		274 : 1
+	action guess3
+		274 : 1
+	action guess4
+		274 : 1
+	action guess5
+		275 : 1
+state 244 {5} bad
+	action loop
+		244 : 1
+state 245 {2} goal
+	action loop
+		245 : 1
+state 246 {0}
+	action show
+		276 : 0.25
+		277 : 0.25
+		278 : 0.25
+		279 : 0.25
+	action guess1
+		280 : 1
+	action guess2
+		281 : 1
+	action guess3
+		281 : 1
+	action guess4
+		281 : 1
+	action guess5
+		281 : 1
+state 247 {1}
+	action show
+		276 : 0.25
+		277 : 0.25
+		278 : 0.25
+		279 : 0.25
+	action guess1
+		280 : 1
+	action guess2
+		281 : 1
+	action guess3
+		281 : 1
+	action guess4
+		281 : 1
+	action guess5
+		281 : 1
+state 248 {9}
+	action show
+		276 : 0.25
+		277 : 0.25
+		278 : 0.25
+		279 : 0.25
+	action guess1
+		280 : 1
+	action guess2
+		281 : 1
+	action guess3
+		281 : 1
+	action guess4
+		281 : 1
+	action guess5
+		281 : 1
+state 249 {3}
+	action show
+		276 : 0.25
+		277 : 0.25
+		278 : 0.25
+		279 : 0.25
+	action guess1
+		280 : 1
+	action guess2
+		281 : 1
+	action guess3
+		281 : 1
+	action guess4
+		281 : 1
+	action guess5
+		281 : 1
+state 250 {2} goal
+	action loop
+		250 : 1
+state 251 {5} bad
+	action loop
+		251 : 1
+state 252 {4}
+	action show
+		282 : 0.25
+		283 : 0.25
+		284 : 0.25
+		285 : 0.25
+	action guess1
+		286 : 1
+	action guess2
+		287 : 1
+	action guess3
+		286 : 1
+	action guess4
+		286 : 1
+	action guess5
+		286 : 1
+state 253 {1}
+	action show
+		282 : 0.25
+		283 : 0.25
+		284 : 0.25
+		285 : 0.25
+	action guess1
+		286 : 1
+	action guess2
+		287 : 1
+	action guess3
+		286 : 1
+	action guess4
+		286 : 1
+	action guess5
+		286 : 1
+state 254 {9}
+	action show
+		282 : 0.25
+		283 : 0.25
+		284 : 0.25
+		285 : 0.25
+	action guess1
+		286 : 1
+	action guess2
+		287 : 1
+	action guess3
+		286 : 1
+	action guess4
+		286 : 1
+	action guess5
+		286 : 1
+state 255 {3}
+	action show
+		282 : 0.25
+		283 : 0.25
+		284 : 0.25
+		285 : 0.25
+	action guess1
+		286 : 1
+	action guess2
+		287 : 1
+	action guess3
+		286 : 1
+	action guess4
+		286 : 1
+	action guess5
+		286 : 1
+state 256 {5} bad
+	action loop
+		256 : 1
+state 257 {2} goal
+	action loop
+		257 : 1
+state 258 {4}
+	action show
+		288 : 0.25
+		289 : 0.25
+		290 : 0.25
+		291 : 0.25
+	action guess1
+		292 : 1
+	action guess2
+		292 : 1
+	action guess3
+		293 : 1
+	action guess4
+		292 : 1
+	action guess5
+		292 : 1
+state 259 {0}
+	action show
+		288 : 0.25
+		289 : 0.25
+		290 : 0.25
+		291 : 0.25
+	action guess1
+		292 : 1
+	action guess2
+		292 : 1
+	action guess3
+		293 : 1
+	action guess4
+		292 : 1
+	action guess5
+		292 : 1
+state 260 {9}
+	action show
+		288 : 0.25
+		289 : 0.25
+		290 : 0.25
+		291 : 0.25
+	action guess1
+		292 : 1
+	action guess2
+		292 : 1
+	action guess3
+		293 : 1
+	action guess4
+		292 : 1
+	action guess5
+		292 : 1
+state 261 {3}
+	action show
+		288 : 0.25
+		289 : 0.25
+		290 : 0.25
+		291 : 0.25
+	action guess1
+		292 : 1
+	action guess2
+		292 : 1
+	action guess3
+		293 : 1
+	action guess4
+		292 : 1
+	action guess5
+		292 : 1
+state 262 {5} bad
+	action loop
+		262 : 1
+state 263 {2} goal
+	action loop
+		263 : 1
+state 264 {4}
+	action show
+		294 : 0.25
+		295 : 0.25
+		296 : 0.25
+		297 : 0.25
+	action guess1
+		298 : 1
+	action guess2
+		298 : 1
+	action guess3
+		298 : 1
+	action guess4
+		299 : 1
+	action guess5
+		298 : 1
+state 265 {0}
+	action show
+		294 : 0.25
+		295 : 0.25
+		296 : 0.25
+		297 : 0.25
+	action guess1
+		298 : 1
+	action guess2
+		298 : 1
+	action guess3
+		298 : 1
+	action guess4
+		299 : 1
+	action guess5
+		298 : 1
+state 266 {1}
+	action show
+		294 : 0.25
+		295 : 0.25
+		296 : 0.25
+		297 : 0.25
+	action guess1
+		298 : 1
+	action guess2
+		298 : 1
+	action guess3
+		298 : 1
+	action guess4
+		299 : 1
+	action guess5
+		298 : 1
+state 267 {3}
+	action show
+		294 : 0.25
+		295 : 0.25
+		296 : 0.25
+		297 : 0.25
+	action guess1
+		298 : 1
+	action guess2
+		298 : 1
+	action guess3
+		298 : 1
+	action guess4
+		299 : 1
+	action guess5
+		298 : 1
+state 268 {5} bad
+	action loop
+		268 : 1
+state 269 {2} goal
+	action loop
+		269 : 1
+state 270 {4}
+	action show
+		300 : 0.25
+		301 : 0.25
+		302 : 0.25
+		303 : 0.25
+	action guess1
+		304 : 1
+	action guess2
+		304 : 1
+	action guess3
+		304 : 1
+	action guess4
+		304 : 1
+	action guess5
+		305 : 1
+state 271 {0}
+	action show
+		300 : 0.25
+		301 : 0.25
+		302 : 0.25
+		303 : 0.25
+	action guess1
+		304 : 1
+	action guess2
+		304 : 1
+	action guess3
+		304 : 1
+	action guess4
+		304 : 1
+	action guess5
+		305 : 1
+state 272 {1}
+	action show
+		300 : 0.25
+		301 : 0.25
+		302 : 0.25
+		303 : 0.25
+	action guess1
+		304 : 1
+	action guess2
+		304 : 1
+	action guess3
+		304 : 1
+	action guess4
+		304 : 1
+	action guess5
+		305 : 1
+state 273 {9}
+	action show
+		300 : 0.25
+		301 : 0.25
+		302 : 0.25
+		303 : 0.25
+	action guess1
+		304 : 1
+	action guess2
+		304 : 1
+	action guess3
+		304 : 1
+	action guess4
+		304 : 1
+	action guess5
+		305 : 1
+state 274 {5} bad
+	action loop
+		274 : 1
+state 275 {2} goal
+	action loop
+		275 : 1
+state 276 {7} bad
+	action loop
+		276 : 1
+state 277 {10} bad
+	action loop
+		277 : 1
+state 278 {6} bad
+	action loop
+		278 : 1
+state 279 {11} bad
+	action loop
+		279 : 1
+state 280 {2} goal
+	action loop
+		280 : 1
+state 281 {5} bad
+	action loop
+		281 : 1
+state 282 {8} bad
+	action loop
+		282 : 1
+state 283 {10} bad
+	action loop
+		283 : 1
+state 284 {6} bad
+	action loop
+		284 : 1
+state 285 {11} bad
+	action loop
+		285 : 1
+state 286 {5} bad
+	action loop
+		286 : 1
+state 287 {2} goal
+	action loop
+		287 : 1
+state 288 {8} bad
+	action loop
+		288 : 1
+state 289 {7} bad
+	action loop
+		289 : 1
+state 290 {6} bad
+	action loop
+		290 : 1
+state 291 {11} bad
+	action loop
+		291 : 1
+state 292 {5} bad
+	action loop
+		292 : 1
+state 293 {2} goal
+	action loop
+		293 : 1
+state 294 {8} bad
+	action loop
+		294 : 1
+state 295 {7} bad
+	action loop
+		295 : 1
+state 296 {10} bad
+	action loop
+		296 : 1
+state 297 {11} bad
+	action loop
+		297 : 1
+state 298 {5} bad
+	action loop
+		298 : 1
+state 299 {2} goal
+	action loop
+		299 : 1
+state 300 {8} bad
+	action loop
+		300 : 1
+state 301 {7} bad
+	action loop
+		301 : 1
+state 302 {10} bad
+	action loop
+		302 : 1
+state 303 {6} bad
+	action loop
+		303 : 1
+state 304 {5} bad
+	action loop
+		304 : 1
+state 305 {2} goal
+	action loop
+		305 : 1

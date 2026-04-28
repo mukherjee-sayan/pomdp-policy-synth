@@ -1,0 +1,1798 @@
+// Exported by storm
+// Original model type: POMDP
+@type: POMDP
+@parameters
+
+@reward_models
+
+@nr_states
+145
+@nr_choices
+593
+@model
+state 0 {19} init
+	action initialize
+		1 : 0.125
+		2 : 0.125
+		3 : 0.125
+		4 : 0.125
+		5 : 0.125
+		6 : 0.125
+		7 : 0.125
+		8 : 0.125
+state 1 {15}
+	action show
+		9 : 0.1285714286
+		10 : 0.1285714286
+		11 : 0.1285714286
+		12 : 0.1285714286
+		13 : 0.1285714286
+		14 : 0.1285714286
+		15 : 0.1285714286
+		16 : 0.1
+state 2 {15}
+	action show
+		17 : 0.1285714286
+		18 : 0.1285714286
+		19 : 0.1285714286
+		20 : 0.1285714286
+		21 : 0.1285714286
+		22 : 0.1285714286
+		23 : 0.1285714286
+		24 : 0.1
+state 3 {15}
+	action show
+		25 : 0.1285714286
+		26 : 0.1285714286
+		27 : 0.1285714286
+		28 : 0.1285714286
+		29 : 0.1285714286
+		30 : 0.1285714286
+		31 : 0.1285714286
+		32 : 0.1
+state 4 {15}
+	action show
+		33 : 0.1285714286
+		34 : 0.1285714286
+		35 : 0.1285714286
+		36 : 0.1285714286
+		37 : 0.1285714286
+		38 : 0.1285714286
+		39 : 0.1285714286
+		40 : 0.1
+state 5 {15}
+	action show
+		41 : 0.1285714286
+		42 : 0.1285714286
+		43 : 0.1285714286
+		44 : 0.1285714286
+		45 : 0.1285714286
+		46 : 0.1285714286
+		47 : 0.1285714286
+		48 : 0.1
+state 6 {15}
+	action show
+		49 : 0.1285714286
+		50 : 0.1285714286
+		51 : 0.1285714286
+		52 : 0.1285714286
+		53 : 0.1285714286
+		54 : 0.1285714286
+		55 : 0.1285714286
+		56 : 0.1
+state 7 {15}
+	action show
+		57 : 0.1285714286
+		58 : 0.1285714286
+		59 : 0.1285714286
+		60 : 0.1285714286
+		61 : 0.1285714286
+		62 : 0.1285714286
+		63 : 0.1285714286
+		64 : 0.1
+state 8 {15}
+	action show
+		65 : 0.1285714286
+		66 : 0.1285714286
+		67 : 0.1285714286
+		68 : 0.1285714286
+		69 : 0.1285714286
+		70 : 0.1285714286
+		71 : 0.1285714286
+		72 : 0.1
+state 9 {2}
+	action show
+		9 : 0.1285714286
+		10 : 0.1285714286
+		11 : 0.1285714286
+		12 : 0.1285714286
+		13 : 0.1285714286
+		14 : 0.1285714286
+		15 : 0.1285714286
+		73 : 0.1
+state 10 {8}
+	action show
+		9 : 0.1285714286
+		10 : 0.1285714286
+		11 : 0.1285714286
+		12 : 0.1285714286
+		13 : 0.1285714286
+		14 : 0.1285714286
+		15 : 0.1285714286
+		74 : 0.1
+state 11 {9}
+	action show
+		9 : 0.1285714286
+		10 : 0.1285714286
+		11 : 0.1285714286
+		12 : 0.1285714286
+		13 : 0.1285714286
+		14 : 0.1285714286
+		15 : 0.1285714286
+		75 : 0.1
+state 12 {7}
+	action show
+		9 : 0.1285714286
+		10 : 0.1285714286
+		11 : 0.1285714286
+		12 : 0.1285714286
+		13 : 0.1285714286
+		14 : 0.1285714286
+		15 : 0.1285714286
+		76 : 0.1
+state 13 {17}
+	action show
+		9 : 0.1285714286
+		10 : 0.1285714286
+		11 : 0.1285714286
+		12 : 0.1285714286
+		13 : 0.1285714286
+		14 : 0.1285714286
+		15 : 0.1285714286
+		77 : 0.1
+state 14 {0}
+	action show
+		9 : 0.1285714286
+		10 : 0.1285714286
+		11 : 0.1285714286
+		12 : 0.1285714286
+		13 : 0.1285714286
+		14 : 0.1285714286
+		15 : 0.1285714286
+		78 : 0.1
+state 15 {6}
+	action show
+		9 : 0.1285714286
+		10 : 0.1285714286
+		11 : 0.1285714286
+		12 : 0.1285714286
+		13 : 0.1285714286
+		14 : 0.1285714286
+		15 : 0.1285714286
+		79 : 0.1
+state 16 {10}
+	action guess1
+		80 : 1
+	action guess2
+		81 : 1
+	action guess3
+		81 : 1
+	action guess4
+		81 : 1
+	action guess5
+		81 : 1
+	action guess6
+		81 : 1
+	action guess7
+		81 : 1
+	action guess8
+		81 : 1
+state 17 {18}
+	action show
+		17 : 0.1285714286
+		18 : 0.1285714286
+		19 : 0.1285714286
+		20 : 0.1285714286
+		21 : 0.1285714286
+		22 : 0.1285714286
+		23 : 0.1285714286
+		82 : 0.1
+state 18 {8}
+	action show
+		17 : 0.1285714286
+		18 : 0.1285714286
+		19 : 0.1285714286
+		20 : 0.1285714286
+		21 : 0.1285714286
+		22 : 0.1285714286
+		23 : 0.1285714286
+		83 : 0.1
+state 19 {9}
+	action show
+		17 : 0.1285714286
+		18 : 0.1285714286
+		19 : 0.1285714286
+		20 : 0.1285714286
+		21 : 0.1285714286
+		22 : 0.1285714286
+		23 : 0.1285714286
+		84 : 0.1
+state 20 {7}
+	action show
+		17 : 0.1285714286
+		18 : 0.1285714286
+		19 : 0.1285714286
+		20 : 0.1285714286
+		21 : 0.1285714286
+		22 : 0.1285714286
+		23 : 0.1285714286
+		85 : 0.1
+state 21 {17}
+	action show
+		17 : 0.1285714286
+		18 : 0.1285714286
+		19 : 0.1285714286
+		20 : 0.1285714286
+		21 : 0.1285714286
+		22 : 0.1285714286
+		23 : 0.1285714286
+		86 : 0.1
+state 22 {0}
+	action show
+		17 : 0.1285714286
+		18 : 0.1285714286
+		19 : 0.1285714286
+		20 : 0.1285714286
+		21 : 0.1285714286
+		22 : 0.1285714286
+		23 : 0.1285714286
+		87 : 0.1
+state 23 {6}
+	action show
+		17 : 0.1285714286
+		18 : 0.1285714286
+		19 : 0.1285714286
+		20 : 0.1285714286
+		21 : 0.1285714286
+		22 : 0.1285714286
+		23 : 0.1285714286
+		88 : 0.1
+state 24 {10}
+	action guess1
+		89 : 1
+	action guess2
+		90 : 1
+	action guess3
+		89 : 1
+	action guess4
+		89 : 1
+	action guess5
+		89 : 1
+	action guess6
+		89 : 1
+	action guess7
+		89 : 1
+	action guess8
+		89 : 1
+state 25 {18}
+	action show
+		25 : 0.1285714286
+		26 : 0.1285714286
+		27 : 0.1285714286
+		28 : 0.1285714286
+		29 : 0.1285714286
+		30 : 0.1285714286
+		31 : 0.1285714286
+		91 : 0.1
+state 26 {2}
+	action show
+		25 : 0.1285714286
+		26 : 0.1285714286
+		27 : 0.1285714286
+		28 : 0.1285714286
+		29 : 0.1285714286
+		30 : 0.1285714286
+		31 : 0.1285714286
+		92 : 0.1
+state 27 {9}
+	action show
+		25 : 0.1285714286
+		26 : 0.1285714286
+		27 : 0.1285714286
+		28 : 0.1285714286
+		29 : 0.1285714286
+		30 : 0.1285714286
+		31 : 0.1285714286
+		93 : 0.1
+state 28 {7}
+	action show
+		25 : 0.1285714286
+		26 : 0.1285714286
+		27 : 0.1285714286
+		28 : 0.1285714286
+		29 : 0.1285714286
+		30 : 0.1285714286
+		31 : 0.1285714286
+		94 : 0.1
+state 29 {17}
+	action show
+		25 : 0.1285714286
+		26 : 0.1285714286
+		27 : 0.1285714286
+		28 : 0.1285714286
+		29 : 0.1285714286
+		30 : 0.1285714286
+		31 : 0.1285714286
+		95 : 0.1
+state 30 {0}
+	action show
+		25 : 0.1285714286
+		26 : 0.1285714286
+		27 : 0.1285714286
+		28 : 0.1285714286
+		29 : 0.1285714286
+		30 : 0.1285714286
+		31 : 0.1285714286
+		96 : 0.1
+state 31 {6}
+	action show
+		25 : 0.1285714286
+		26 : 0.1285714286
+		27 : 0.1285714286
+		28 : 0.1285714286
+		29 : 0.1285714286
+		30 : 0.1285714286
+		31 : 0.1285714286
+		97 : 0.1
+state 32 {10}
+	action guess1
+		98 : 1
+	action guess2
+		98 : 1
+	action guess3
+		99 : 1
+	action guess4
+		98 : 1
+	action guess5
+		98 : 1
+	action guess6
+		98 : 1
+	action guess7
+		98 : 1
+	action guess8
+		98 : 1
+state 33 {18}
+	action show
+		33 : 0.1285714286
+		34 : 0.1285714286
+		35 : 0.1285714286
+		36 : 0.1285714286
+		37 : 0.1285714286
+		38 : 0.1285714286
+		39 : 0.1285714286
+		100 : 0.1
+state 34 {2}
+	action show
+		33 : 0.1285714286
+		34 : 0.1285714286
+		35 : 0.1285714286
+		36 : 0.1285714286
+		37 : 0.1285714286
+		38 : 0.1285714286
+		39 : 0.1285714286
+		101 : 0.1
+state 35 {8}
+	action show
+		33 : 0.1285714286
+		34 : 0.1285714286
+		35 : 0.1285714286
+		36 : 0.1285714286
+		37 : 0.1285714286
+		38 : 0.1285714286
+		39 : 0.1285714286
+		102 : 0.1
+state 36 {7}
+	action show
+		33 : 0.1285714286
+		34 : 0.1285714286
+		35 : 0.1285714286
+		36 : 0.1285714286
+		37 : 0.1285714286
+		38 : 0.1285714286
+		39 : 0.1285714286
+		103 : 0.1
+state 37 {17}
+	action show
+		33 : 0.1285714286
+		34 : 0.1285714286
+		35 : 0.1285714286
+		36 : 0.1285714286
+		37 : 0.1285714286
+		38 : 0.1285714286
+		39 : 0.1285714286
+		104 : 0.1
+state 38 {0}
+	action show
+		33 : 0.1285714286
+		34 : 0.1285714286
+		35 : 0.1285714286
+		36 : 0.1285714286
+		37 : 0.1285714286
+		38 : 0.1285714286
+		39 : 0.1285714286
+		105 : 0.1
+state 39 {6}
+	action show
+		33 : 0.1285714286
+		34 : 0.1285714286
+		35 : 0.1285714286
+		36 : 0.1285714286
+		37 : 0.1285714286
+		38 : 0.1285714286
+		39 : 0.1285714286
+		106 : 0.1
+state 40 {10}
+	action guess1
+		107 : 1
+	action guess2
+		107 : 1
+	action guess3
+		107 : 1
+	action guess4
+		108 : 1
+	action guess5
+		107 : 1
+	action guess6
+		107 : 1
+	action guess7
+		107 : 1
+	action guess8
+		107 : 1
+state 41 {18}
+	action show
+		41 : 0.1285714286
+		42 : 0.1285714286
+		43 : 0.1285714286
+		44 : 0.1285714286
+		45 : 0.1285714286
+		46 : 0.1285714286
+		47 : 0.1285714286
+		109 : 0.1
+state 42 {2}
+	action show
+		41 : 0.1285714286
+		42 : 0.1285714286
+		43 : 0.1285714286
+		44 : 0.1285714286
+		45 : 0.1285714286
+		46 : 0.1285714286
+		47 : 0.1285714286
+		110 : 0.1
+state 43 {8}
+	action show
+		41 : 0.1285714286
+		42 : 0.1285714286
+		43 : 0.1285714286
+		44 : 0.1285714286
+		45 : 0.1285714286
+		46 : 0.1285714286
+		47 : 0.1285714286
+		111 : 0.1
+state 44 {9}
+	action show
+		41 : 0.1285714286
+		42 : 0.1285714286
+		43 : 0.1285714286
+		44 : 0.1285714286
+		45 : 0.1285714286
+		46 : 0.1285714286
+		47 : 0.1285714286
+		112 : 0.1
+state 45 {17}
+	action show
+		41 : 0.1285714286
+		42 : 0.1285714286
+		43 : 0.1285714286
+		44 : 0.1285714286
+		45 : 0.1285714286
+		46 : 0.1285714286
+		47 : 0.1285714286
+		113 : 0.1
+state 46 {0}
+	action show
+		41 : 0.1285714286
+		42 : 0.1285714286
+		43 : 0.1285714286
+		44 : 0.1285714286
+		45 : 0.1285714286
+		46 : 0.1285714286
+		47 : 0.1285714286
+		114 : 0.1
+state 47 {6}
+	action show
+		41 : 0.1285714286
+		42 : 0.1285714286
+		43 : 0.1285714286
+		44 : 0.1285714286
+		45 : 0.1285714286
+		46 : 0.1285714286
+		47 : 0.1285714286
+		115 : 0.1
+state 48 {10}
+	action guess1
+		116 : 1
+	action guess2
+		116 : 1
+	action guess3
+		116 : 1
+	action guess4
+		116 : 1
+	action guess5
+		117 : 1
+	action guess6
+		116 : 1
+	action guess7
+		116 : 1
+	action guess8
+		116 : 1
+state 49 {18}
+	action show
+		49 : 0.1285714286
+		50 : 0.1285714286
+		51 : 0.1285714286
+		52 : 0.1285714286
+		53 : 0.1285714286
+		54 : 0.1285714286
+		55 : 0.1285714286
+		118 : 0.1
+state 50 {2}
+	action show
+		49 : 0.1285714286
+		50 : 0.1285714286
+		51 : 0.1285714286
+		52 : 0.1285714286
+		53 : 0.1285714286
+		54 : 0.1285714286
+		55 : 0.1285714286
+		119 : 0.1
+state 51 {8}
+	action show
+		49 : 0.1285714286
+		50 : 0.1285714286
+		51 : 0.1285714286
+		52 : 0.1285714286
+		53 : 0.1285714286
+		54 : 0.1285714286
+		55 : 0.1285714286
+		120 : 0.1
+state 52 {9}
+	action show
+		49 : 0.1285714286
+		50 : 0.1285714286
+		51 : 0.1285714286
+		52 : 0.1285714286
+		53 : 0.1285714286
+		54 : 0.1285714286
+		55 : 0.1285714286
+		121 : 0.1
+state 53 {7}
+	action show
+		49 : 0.1285714286
+		50 : 0.1285714286
+		51 : 0.1285714286
+		52 : 0.1285714286
+		53 : 0.1285714286
+		54 : 0.1285714286
+		55 : 0.1285714286
+		122 : 0.1
+state 54 {0}
+	action show
+		49 : 0.1285714286
+		50 : 0.1285714286
+		51 : 0.1285714286
+		52 : 0.1285714286
+		53 : 0.1285714286
+		54 : 0.1285714286
+		55 : 0.1285714286
+		123 : 0.1
+state 55 {6}
+	action show
+		49 : 0.1285714286
+		50 : 0.1285714286
+		51 : 0.1285714286
+		52 : 0.1285714286
+		53 : 0.1285714286
+		54 : 0.1285714286
+		55 : 0.1285714286
+		124 : 0.1
+state 56 {10}
+	action guess1
+		125 : 1
+	action guess2
+		125 : 1
+	action guess3
+		125 : 1
+	action guess4
+		125 : 1
+	action guess5
+		125 : 1
+	action guess6
+		126 : 1
+	action guess7
+		125 : 1
+	action guess8
+		125 : 1
+state 57 {18}
+	action show
+		57 : 0.1285714286
+		58 : 0.1285714286
+		59 : 0.1285714286
+		60 : 0.1285714286
+		61 : 0.1285714286
+		62 : 0.1285714286
+		63 : 0.1285714286
+		127 : 0.1
+state 58 {2}
+	action show
+		57 : 0.1285714286
+		58 : 0.1285714286
+		59 : 0.1285714286
+		60 : 0.1285714286
+		61 : 0.1285714286
+		62 : 0.1285714286
+		63 : 0.1285714286
+		128 : 0.1
+state 59 {8}
+	action show
+		57 : 0.1285714286
+		58 : 0.1285714286
+		59 : 0.1285714286
+		60 : 0.1285714286
+		61 : 0.1285714286
+		62 : 0.1285714286
+		63 : 0.1285714286
+		129 : 0.1
+state 60 {9}
+	action show
+		57 : 0.1285714286
+		58 : 0.1285714286
+		59 : 0.1285714286
+		60 : 0.1285714286
+		61 : 0.1285714286
+		62 : 0.1285714286
+		63 : 0.1285714286
+		130 : 0.1
+state 61 {7}
+	action show
+		57 : 0.1285714286
+		58 : 0.1285714286
+		59 : 0.1285714286
+		60 : 0.1285714286
+		61 : 0.1285714286
+		62 : 0.1285714286
+		63 : 0.1285714286
+		131 : 0.1
+state 62 {17}
+	action show
+		57 : 0.1285714286
+		58 : 0.1285714286
+		59 : 0.1285714286
+		60 : 0.1285714286
+		61 : 0.1285714286
+		62 : 0.1285714286
+		63 : 0.1285714286
+		132 : 0.1
+state 63 {6}
+	action show
+		57 : 0.1285714286
+		58 : 0.1285714286
+		59 : 0.1285714286
+		60 : 0.1285714286
+		61 : 0.1285714286
+		62 : 0.1285714286
+		63 : 0.1285714286
+		133 : 0.1
+state 64 {10}
+	action guess1
+		134 : 1
+	action guess2
+		134 : 1
+	action guess3
+		134 : 1
+	action guess4
+		134 : 1
+	action guess5
+		134 : 1
+	action guess6
+		134 : 1
+	action guess7
+		135 : 1
+	action guess8
+		134 : 1
+state 65 {18}
+	action show
+		65 : 0.1285714286
+		66 : 0.1285714286
+		67 : 0.1285714286
+		68 : 0.1285714286
+		69 : 0.1285714286
+		70 : 0.1285714286
+		71 : 0.1285714286
+		136 : 0.1
+state 66 {2}
+	action show
+		65 : 0.1285714286
+		66 : 0.1285714286
+		67 : 0.1285714286
+		68 : 0.1285714286
+		69 : 0.1285714286
+		70 : 0.1285714286
+		71 : 0.1285714286
+		137 : 0.1
+state 67 {8}
+	action show
+		65 : 0.1285714286
+		66 : 0.1285714286
+		67 : 0.1285714286
+		68 : 0.1285714286
+		69 : 0.1285714286
+		70 : 0.1285714286
+		71 : 0.1285714286
+		138 : 0.1
+state 68 {9}
+	action show
+		65 : 0.1285714286
+		66 : 0.1285714286
+		67 : 0.1285714286
+		68 : 0.1285714286
+		69 : 0.1285714286
+		70 : 0.1285714286
+		71 : 0.1285714286
+		139 : 0.1
+state 69 {7}
+	action show
+		65 : 0.1285714286
+		66 : 0.1285714286
+		67 : 0.1285714286
+		68 : 0.1285714286
+		69 : 0.1285714286
+		70 : 0.1285714286
+		71 : 0.1285714286
+		140 : 0.1
+state 70 {17}
+	action show
+		65 : 0.1285714286
+		66 : 0.1285714286
+		67 : 0.1285714286
+		68 : 0.1285714286
+		69 : 0.1285714286
+		70 : 0.1285714286
+		71 : 0.1285714286
+		141 : 0.1
+state 71 {0}
+	action show
+		65 : 0.1285714286
+		66 : 0.1285714286
+		67 : 0.1285714286
+		68 : 0.1285714286
+		69 : 0.1285714286
+		70 : 0.1285714286
+		71 : 0.1285714286
+		142 : 0.1
+state 72 {10}
+	action guess1
+		143 : 1
+	action guess2
+		143 : 1
+	action guess3
+		143 : 1
+	action guess4
+		143 : 1
+	action guess5
+		143 : 1
+	action guess6
+		143 : 1
+	action guess7
+		143 : 1
+	action guess8
+		144 : 1
+state 73 {20}
+	action guess1
+		80 : 1
+	action guess2
+		81 : 1
+	action guess3
+		81 : 1
+	action guess4
+		81 : 1
+	action guess5
+		81 : 1
+	action guess6
+		81 : 1
+	action guess7
+		81 : 1
+	action guess8
+		81 : 1
+state 74 {5}
+	action guess1
+		80 : 1
+	action guess2
+		81 : 1
+	action guess3
+		81 : 1
+	action guess4
+		81 : 1
+	action guess5
+		81 : 1
+	action guess6
+		81 : 1
+	action guess7
+		81 : 1
+	action guess8
+		81 : 1
+state 75 {12}
+	action guess1
+		80 : 1
+	action guess2
+		81 : 1
+	action guess3
+		81 : 1
+	action guess4
+		81 : 1
+	action guess5
+		81 : 1
+	action guess6
+		81 : 1
+	action guess7
+		81 : 1
+	action guess8
+		81 : 1
+state 76 {11}
+	action guess1
+		80 : 1
+	action guess2
+		81 : 1
+	action guess3
+		81 : 1
+	action guess4
+		81 : 1
+	action guess5
+		81 : 1
+	action guess6
+		81 : 1
+	action guess7
+		81 : 1
+	action guess8
+		81 : 1
+state 77 {3}
+	action guess1
+		80 : 1
+	action guess2
+		81 : 1
+	action guess3
+		81 : 1
+	action guess4
+		81 : 1
+	action guess5
+		81 : 1
+	action guess6
+		81 : 1
+	action guess7
+		81 : 1
+	action guess8
+		81 : 1
+state 78 {14}
+	action guess1
+		80 : 1
+	action guess2
+		81 : 1
+	action guess3
+		81 : 1
+	action guess4
+		81 : 1
+	action guess5
+		81 : 1
+	action guess6
+		81 : 1
+	action guess7
+		81 : 1
+	action guess8
+		81 : 1
+state 79 {16}
+	action guess1
+		80 : 1
+	action guess2
+		81 : 1
+	action guess3
+		81 : 1
+	action guess4
+		81 : 1
+	action guess5
+		81 : 1
+	action guess6
+		81 : 1
+	action guess7
+		81 : 1
+	action guess8
+		81 : 1
+state 80 {4}
+	action loop
+		80 : 1
+state 81 {1} bad
+	action __NOLABEL__
+		81 : 1
+state 82 {13}
+	action guess1
+		89 : 1
+	action guess2
+		90 : 1
+	action guess3
+		89 : 1
+	action guess4
+		89 : 1
+	action guess5
+		89 : 1
+	action guess6
+		89 : 1
+	action guess7
+		89 : 1
+	action guess8
+		89 : 1
+state 83 {5}
+	action guess1
+		89 : 1
+	action guess2
+		90 : 1
+	action guess3
+		89 : 1
+	action guess4
+		89 : 1
+	action guess5
+		89 : 1
+	action guess6
+		89 : 1
+	action guess7
+		89 : 1
+	action guess8
+		89 : 1
+state 84 {12}
+	action guess1
+		89 : 1
+	action guess2
+		90 : 1
+	action guess3
+		89 : 1
+	action guess4
+		89 : 1
+	action guess5
+		89 : 1
+	action guess6
+		89 : 1
+	action guess7
+		89 : 1
+	action guess8
+		89 : 1
+state 85 {11}
+	action guess1
+		89 : 1
+	action guess2
+		90 : 1
+	action guess3
+		89 : 1
+	action guess4
+		89 : 1
+	action guess5
+		89 : 1
+	action guess6
+		89 : 1
+	action guess7
+		89 : 1
+	action guess8
+		89 : 1
+state 86 {3}
+	action guess1
+		89 : 1
+	action guess2
+		90 : 1
+	action guess3
+		89 : 1
+	action guess4
+		89 : 1
+	action guess5
+		89 : 1
+	action guess6
+		89 : 1
+	action guess7
+		89 : 1
+	action guess8
+		89 : 1
+state 87 {14}
+	action guess1
+		89 : 1
+	action guess2
+		90 : 1
+	action guess3
+		89 : 1
+	action guess4
+		89 : 1
+	action guess5
+		89 : 1
+	action guess6
+		89 : 1
+	action guess7
+		89 : 1
+	action guess8
+		89 : 1
+state 88 {16}
+	action guess1
+		89 : 1
+	action guess2
+		90 : 1
+	action guess3
+		89 : 1
+	action guess4
+		89 : 1
+	action guess5
+		89 : 1
+	action guess6
+		89 : 1
+	action guess7
+		89 : 1
+	action guess8
+		89 : 1
+state 89 {1} bad
+	action __NOLABEL__
+		89 : 1
+state 90 {4}
+	action loop
+		90 : 1
+state 91 {13}
+	action guess1
+		98 : 1
+	action guess2
+		98 : 1
+	action guess3
+		99 : 1
+	action guess4
+		98 : 1
+	action guess5
+		98 : 1
+	action guess6
+		98 : 1
+	action guess7
+		98 : 1
+	action guess8
+		98 : 1
+state 92 {20}
+	action guess1
+		98 : 1
+	action guess2
+		98 : 1
+	action guess3
+		99 : 1
+	action guess4
+		98 : 1
+	action guess5
+		98 : 1
+	action guess6
+		98 : 1
+	action guess7
+		98 : 1
+	action guess8
+		98 : 1
+state 93 {12}
+	action guess1
+		98 : 1
+	action guess2
+		98 : 1
+	action guess3
+		99 : 1
+	action guess4
+		98 : 1
+	action guess5
+		98 : 1
+	action guess6
+		98 : 1
+	action guess7
+		98 : 1
+	action guess8
+		98 : 1
+state 94 {11}
+	action guess1
+		98 : 1
+	action guess2
+		98 : 1
+	action guess3
+		99 : 1
+	action guess4
+		98 : 1
+	action guess5
+		98 : 1
+	action guess6
+		98 : 1
+	action guess7
+		98 : 1
+	action guess8
+		98 : 1
+state 95 {3}
+	action guess1
+		98 : 1
+	action guess2
+		98 : 1
+	action guess3
+		99 : 1
+	action guess4
+		98 : 1
+	action guess5
+		98 : 1
+	action guess6
+		98 : 1
+	action guess7
+		98 : 1
+	action guess8
+		98 : 1
+state 96 {14}
+	action guess1
+		98 : 1
+	action guess2
+		98 : 1
+	action guess3
+		99 : 1
+	action guess4
+		98 : 1
+	action guess5
+		98 : 1
+	action guess6
+		98 : 1
+	action guess7
+		98 : 1
+	action guess8
+		98 : 1
+state 97 {16}
+	action guess1
+		98 : 1
+	action guess2
+		98 : 1
+	action guess3
+		99 : 1
+	action guess4
+		98 : 1
+	action guess5
+		98 : 1
+	action guess6
+		98 : 1
+	action guess7
+		98 : 1
+	action guess8
+		98 : 1
+state 98 {1} bad
+	action __NOLABEL__
+		98 : 1
+state 99 {4}
+	action loop
+		99 : 1
+state 100 {13}
+	action guess1
+		107 : 1
+	action guess2
+		107 : 1
+	action guess3
+		107 : 1
+	action guess4
+		108 : 1
+	action guess5
+		107 : 1
+	action guess6
+		107 : 1
+	action guess7
+		107 : 1
+	action guess8
+		107 : 1
+state 101 {20}
+	action guess1
+		107 : 1
+	action guess2
+		107 : 1
+	action guess3
+		107 : 1
+	action guess4
+		108 : 1
+	action guess5
+		107 : 1
+	action guess6
+		107 : 1
+	action guess7
+		107 : 1
+	action guess8
+		107 : 1
+state 102 {5}
+	action guess1
+		107 : 1
+	action guess2
+		107 : 1
+	action guess3
+		107 : 1
+	action guess4
+		108 : 1
+	action guess5
+		107 : 1
+	action guess6
+		107 : 1
+	action guess7
+		107 : 1
+	action guess8
+		107 : 1
+state 103 {11}
+	action guess1
+		107 : 1
+	action guess2
+		107 : 1
+	action guess3
+		107 : 1
+	action guess4
+		108 : 1
+	action guess5
+		107 : 1
+	action guess6
+		107 : 1
+	action guess7
+		107 : 1
+	action guess8
+		107 : 1
+state 104 {3}
+	action guess1
+		107 : 1
+	action guess2
+		107 : 1
+	action guess3
+		107 : 1
+	action guess4
+		108 : 1
+	action guess5
+		107 : 1
+	action guess6
+		107 : 1
+	action guess7
+		107 : 1
+	action guess8
+		107 : 1
+state 105 {14}
+	action guess1
+		107 : 1
+	action guess2
+		107 : 1
+	action guess3
+		107 : 1
+	action guess4
+		108 : 1
+	action guess5
+		107 : 1
+	action guess6
+		107 : 1
+	action guess7
+		107 : 1
+	action guess8
+		107 : 1
+state 106 {16}
+	action guess1
+		107 : 1
+	action guess2
+		107 : 1
+	action guess3
+		107 : 1
+	action guess4
+		108 : 1
+	action guess5
+		107 : 1
+	action guess6
+		107 : 1
+	action guess7
+		107 : 1
+	action guess8
+		107 : 1
+state 107 {1} bad
+	action __NOLABEL__
+		107 : 1
+state 108 {4}
+	action loop
+		108 : 1
+state 109 {13}
+	action guess1
+		116 : 1
+	action guess2
+		116 : 1
+	action guess3
+		116 : 1
+	action guess4
+		116 : 1
+	action guess5
+		117 : 1
+	action guess6
+		116 : 1
+	action guess7
+		116 : 1
+	action guess8
+		116 : 1
+state 110 {20}
+	action guess1
+		116 : 1
+	action guess2
+		116 : 1
+	action guess3
+		116 : 1
+	action guess4
+		116 : 1
+	action guess5
+		117 : 1
+	action guess6
+		116 : 1
+	action guess7
+		116 : 1
+	action guess8
+		116 : 1
+state 111 {5}
+	action guess1
+		116 : 1
+	action guess2
+		116 : 1
+	action guess3
+		116 : 1
+	action guess4
+		116 : 1
+	action guess5
+		117 : 1
+	action guess6
+		116 : 1
+	action guess7
+		116 : 1
+	action guess8
+		116 : 1
+state 112 {12}
+	action guess1
+		116 : 1
+	action guess2
+		116 : 1
+	action guess3
+		116 : 1
+	action guess4
+		116 : 1
+	action guess5
+		117 : 1
+	action guess6
+		116 : 1
+	action guess7
+		116 : 1
+	action guess8
+		116 : 1
+state 113 {3}
+	action guess1
+		116 : 1
+	action guess2
+		116 : 1
+	action guess3
+		116 : 1
+	action guess4
+		116 : 1
+	action guess5
+		117 : 1
+	action guess6
+		116 : 1
+	action guess7
+		116 : 1
+	action guess8
+		116 : 1
+state 114 {14}
+	action guess1
+		116 : 1
+	action guess2
+		116 : 1
+	action guess3
+		116 : 1
+	action guess4
+		116 : 1
+	action guess5
+		117 : 1
+	action guess6
+		116 : 1
+	action guess7
+		116 : 1
+	action guess8
+		116 : 1
+state 115 {16}
+	action guess1
+		116 : 1
+	action guess2
+		116 : 1
+	action guess3
+		116 : 1
+	action guess4
+		116 : 1
+	action guess5
+		117 : 1
+	action guess6
+		116 : 1
+	action guess7
+		116 : 1
+	action guess8
+		116 : 1
+state 116 {1} bad
+	action __NOLABEL__
+		116 : 1
+state 117 {4}
+	action loop
+		117 : 1
+state 118 {13}
+	action guess1
+		125 : 1
+	action guess2
+		125 : 1
+	action guess3
+		125 : 1
+	action guess4
+		125 : 1
+	action guess5
+		125 : 1
+	action guess6
+		126 : 1
+	action guess7
+		125 : 1
+	action guess8
+		125 : 1
+state 119 {20}
+	action guess1
+		125 : 1
+	action guess2
+		125 : 1
+	action guess3
+		125 : 1
+	action guess4
+		125 : 1
+	action guess5
+		125 : 1
+	action guess6
+		126 : 1
+	action guess7
+		125 : 1
+	action guess8
+		125 : 1
+state 120 {5}
+	action guess1
+		125 : 1
+	action guess2
+		125 : 1
+	action guess3
+		125 : 1
+	action guess4
+		125 : 1
+	action guess5
+		125 : 1
+	action guess6
+		126 : 1
+	action guess7
+		125 : 1
+	action guess8
+		125 : 1
+state 121 {12}
+	action guess1
+		125 : 1
+	action guess2
+		125 : 1
+	action guess3
+		125 : 1
+	action guess4
+		125 : 1
+	action guess5
+		125 : 1
+	action guess6
+		126 : 1
+	action guess7
+		125 : 1
+	action guess8
+		125 : 1
+state 122 {11}
+	action guess1
+		125 : 1
+	action guess2
+		125 : 1
+	action guess3
+		125 : 1
+	action guess4
+		125 : 1
+	action guess5
+		125 : 1
+	action guess6
+		126 : 1
+	action guess7
+		125 : 1
+	action guess8
+		125 : 1
+state 123 {14}
+	action guess1
+		125 : 1
+	action guess2
+		125 : 1
+	action guess3
+		125 : 1
+	action guess4
+		125 : 1
+	action guess5
+		125 : 1
+	action guess6
+		126 : 1
+	action guess7
+		125 : 1
+	action guess8
+		125 : 1
+state 124 {16}
+	action guess1
+		125 : 1
+	action guess2
+		125 : 1
+	action guess3
+		125 : 1
+	action guess4
+		125 : 1
+	action guess5
+		125 : 1
+	action guess6
+		126 : 1
+	action guess7
+		125 : 1
+	action guess8
+		125 : 1
+state 125 {1} bad
+	action __NOLABEL__
+		125 : 1
+state 126 {4}
+	action loop
+		126 : 1
+state 127 {13}
+	action guess1
+		134 : 1
+	action guess2
+		134 : 1
+	action guess3
+		134 : 1
+	action guess4
+		134 : 1
+	action guess5
+		134 : 1
+	action guess6
+		134 : 1
+	action guess7
+		135 : 1
+	action guess8
+		134 : 1
+state 128 {20}
+	action guess1
+		134 : 1
+	action guess2
+		134 : 1
+	action guess3
+		134 : 1
+	action guess4
+		134 : 1
+	action guess5
+		134 : 1
+	action guess6
+		134 : 1
+	action guess7
+		135 : 1
+	action guess8
+		134 : 1
+state 129 {5}
+	action guess1
+		134 : 1
+	action guess2
+		134 : 1
+	action guess3
+		134 : 1
+	action guess4
+		134 : 1
+	action guess5
+		134 : 1
+	action guess6
+		134 : 1
+	action guess7
+		135 : 1
+	action guess8
+		134 : 1
+state 130 {12}
+	action guess1
+		134 : 1
+	action guess2
+		134 : 1
+	action guess3
+		134 : 1
+	action guess4
+		134 : 1
+	action guess5
+		134 : 1
+	action guess6
+		134 : 1
+	action guess7
+		135 : 1
+	action guess8
+		134 : 1
+state 131 {11}
+	action guess1
+		134 : 1
+	action guess2
+		134 : 1
+	action guess3
+		134 : 1
+	action guess4
+		134 : 1
+	action guess5
+		134 : 1
+	action guess6
+		134 : 1
+	action guess7
+		135 : 1
+	action guess8
+		134 : 1
+state 132 {3}
+	action guess1
+		134 : 1
+	action guess2
+		134 : 1
+	action guess3
+		134 : 1
+	action guess4
+		134 : 1
+	action guess5
+		134 : 1
+	action guess6
+		134 : 1
+	action guess7
+		135 : 1
+	action guess8
+		134 : 1
+state 133 {16}
+	action guess1
+		134 : 1
+	action guess2
+		134 : 1
+	action guess3
+		134 : 1
+	action guess4
+		134 : 1
+	action guess5
+		134 : 1
+	action guess6
+		134 : 1
+	action guess7
+		135 : 1
+	action guess8
+		134 : 1
+state 134 {1} bad
+	action __NOLABEL__
+		134 : 1
+state 135 {4}
+	action loop
+		135 : 1
+state 136 {13}
+	action guess1
+		143 : 1
+	action guess2
+		143 : 1
+	action guess3
+		143 : 1
+	action guess4
+		143 : 1
+	action guess5
+		143 : 1
+	action guess6
+		143 : 1
+	action guess7
+		143 : 1
+	action guess8
+		144 : 1
+state 137 {20}
+	action guess1
+		143 : 1
+	action guess2
+		143 : 1
+	action guess3
+		143 : 1
+	action guess4
+		143 : 1
+	action guess5
+		143 : 1
+	action guess6
+		143 : 1
+	action guess7
+		143 : 1
+	action guess8
+		144 : 1
+state 138 {5}
+	action guess1
+		143 : 1
+	action guess2
+		143 : 1
+	action guess3
+		143 : 1
+	action guess4
+		143 : 1
+	action guess5
+		143 : 1
+	action guess6
+		143 : 1
+	action guess7
+		143 : 1
+	action guess8
+		144 : 1
+state 139 {12}
+	action guess1
+		143 : 1
+	action guess2
+		143 : 1
+	action guess3
+		143 : 1
+	action guess4
+		143 : 1
+	action guess5
+		143 : 1
+	action guess6
+		143 : 1
+	action guess7
+		143 : 1
+	action guess8
+		144 : 1
+state 140 {11}
+	action guess1
+		143 : 1
+	action guess2
+		143 : 1
+	action guess3
+		143 : 1
+	action guess4
+		143 : 1
+	action guess5
+		143 : 1
+	action guess6
+		143 : 1
+	action guess7
+		143 : 1
+	action guess8
+		144 : 1
+state 141 {3}
+	action guess1
+		143 : 1
+	action guess2
+		143 : 1
+	action guess3
+		143 : 1
+	action guess4
+		143 : 1
+	action guess5
+		143 : 1
+	action guess6
+		143 : 1
+	action guess7
+		143 : 1
+	action guess8
+		144 : 1
+state 142 {14}
+	action guess1
+		143 : 1
+	action guess2
+		143 : 1
+	action guess3
+		143 : 1
+	action guess4
+		143 : 1
+	action guess5
+		143 : 1
+	action guess6
+		143 : 1
+	action guess7
+		143 : 1
+	action guess8
+		144 : 1
+state 143 {1} bad
+	action __NOLABEL__
+		143 : 1
+state 144 {4}
+	action loop
+		144 : 1

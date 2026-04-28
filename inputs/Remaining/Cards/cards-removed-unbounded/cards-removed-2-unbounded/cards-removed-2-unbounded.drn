@@ -1,0 +1,64 @@
+// Exported by storm
+// Original model type: POMDP
+@type: POMDP
+@parameters
+
+@reward_models
+
+@nr_states
+13
+@nr_choices
+17
+@model
+state 0 {5} init
+	action initialize
+		1 : 0.5
+		2 : 0.5
+state 1 {2}
+	action show
+		3 : 0.9
+		4 : 0.1
+state 2 {2}
+	action show
+		5 : 0.9
+		6 : 0.1
+state 3 {4}
+	action show
+		3 : 0.9
+		7 : 0.1
+state 4 {0}
+	action guess1
+		8 : 1
+	action guess2
+		9 : 1
+state 5 {6}
+	action show
+		5 : 0.9
+		10 : 0.1
+state 6 {0}
+	action guess1
+		11 : 1
+	action guess2
+		12 : 1
+state 7 {1}
+	action guess1
+		8 : 1
+	action guess2
+		9 : 1
+state 8 {7}
+	action loop
+		8 : 1
+state 9 {3} bad
+	action __NOLABEL__
+		9 : 1
+state 10 {8}
+	action guess1
+		11 : 1
+	action guess2
+		12 : 1
+state 11 {3} bad
+	action __NOLABEL__
+		11 : 1
+state 12 {7}
+	action loop
+		12 : 1

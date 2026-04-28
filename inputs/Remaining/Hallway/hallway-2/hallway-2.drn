@@ -1,0 +1,238 @@
+// Exported by storm
+// Original model type: POMDP
+@type: POMDP
+@parameters
+
+@reward_models
+
+@nr_states
+24
+@nr_choices
+90
+@model
+state 0 {1} init
+	action place
+		1 : 0.04347826087
+		2 : 0.04347826087
+		3 : 0.04347826087
+		4 : 0.04347826087
+		5 : 0.04347826087
+		6 : 0.04347826087
+		7 : 0.04347826087
+		8 : 0.04347826087
+		9 : 0.04347826087
+		10 : 0.04347826087
+		11 : 0.04347826087
+		12 : 0.04347826087
+		13 : 0.04347826087
+		14 : 0.04347826087
+		15 : 0.04347826087
+		16 : 0.04347826087
+		17 : 0.04347826087
+		18 : 0.04347826087
+		19 : 0.04347826087
+		20 : 0.04347826087
+		21 : 0.04347826087
+		22 : 0.04347826087
+		23 : 0.04347826087
+state 1 {0}
+	action up
+		1 : 1
+	action right
+		4 : 1
+	action down
+		1 : 1
+	action left
+		1 : 1
+state 2 {0}
+	action up
+		2 : 1
+	action right
+		6 : 1
+	action down
+		2 : 1
+	action left
+		2 : 1
+state 3 {0}
+	action up
+		4 : 1
+	action right
+		8 : 1
+	action down
+		3 : 1
+	action left
+		3 : 1
+state 4 {0}
+	action up
+		5 : 1
+	action right
+		4 : 1
+	action down
+		3 : 1
+	action left
+		1 : 1
+state 5 {0}
+	action up
+		6 : 1
+	action right
+		5 : 1
+	action down
+		4 : 1
+	action left
+		5 : 1
+state 6 {0}
+	action up
+		7 : 1
+	action right
+		6 : 1
+	action down
+		5 : 1
+	action left
+		2 : 1
+state 7 {0}
+	action up
+		7 : 1
+	action right
+		9 : 1
+	action down
+		6 : 1
+	action left
+		7 : 1
+state 8 {0}
+	action up
+		8 : 1
+	action right
+		10 : 1
+	action down
+		8 : 1
+	action left
+		3 : 1
+state 9 {0}
+	action up
+		9 : 1
+	action right
+		14 : 1
+	action down
+		9 : 1
+	action left
+		7 : 1
+state 10 {0}
+	action up
+		11 : 1
+	action right
+		15 : 1
+	action down
+		10 : 1
+	action left
+		8 : 1
+state 11 {0}
+	action up
+		12 : 1
+	action right
+		11 : 1
+	action down
+		10 : 1
+	action left
+		11 : 1
+state 12 {0}
+	action up
+		13 : 1
+	action right
+		12 : 1
+	action down
+		11 : 1
+	action left
+		12 : 1
+state 13 {0}
+	action up
+		14 : 1
+	action right
+		13 : 1
+	action down
+		12 : 1
+	action left
+		13 : 1
+state 14 {0}
+	action up
+		14 : 1
+	action right
+		16 : 1
+	action down
+		13 : 1
+	action left
+		9 : 1
+state 15 {0}
+	action up
+		15 : 1
+	action right
+		17 : 1
+	action down
+		15 : 1
+	action left
+		10 : 1
+state 16 {0}
+	action up
+		16 : 1
+	action right
+		21 : 1
+	action down
+		16 : 1
+	action left
+		14 : 1
+state 17 {0}
+	action up
+		18 : 1
+	action right
+		17 : 1
+	action down
+		17 : 1
+	action left
+		15 : 1
+state 18 {0}
+	action up
+		19 : 1
+	action right
+		22 : 1
+	action down
+		17 : 1
+	action left
+		18 : 1
+state 19 {0}
+	action up
+		20 : 1
+	action right
+		19 : 1
+	action down
+		18 : 1
+	action left
+		19 : 1
+state 20 {0}
+	action up
+		21 : 1
+	action right
+		23 : 1
+	action down
+		19 : 1
+	action left
+		20 : 1
+state 21 {0}
+	action up
+		21 : 1
+	action right
+		21 : 1
+	action down
+		20 : 1
+	action left
+		16 : 1
+state 22 {2} goal
+	action loop
+		22 : 1
+state 23 {0}
+	action up
+		23 : 1
+	action right
+		23 : 1
+	action down
+		23 : 1
+	action left
+		20 : 1

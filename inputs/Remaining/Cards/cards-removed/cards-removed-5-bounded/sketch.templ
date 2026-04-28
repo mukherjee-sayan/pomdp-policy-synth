@@ -1,0 +1,69 @@
+pomdp
+
+observables
+    shown
+endobservables
+
+const int N = 5; // number of cards
+const int B = 2*N; // number of steps 
+
+formula probShown1 = (missing=1) ? 0 : (1/(N-1));
+formula probShown2 = (missing=2) ? 0 : (1/(N-1));
+formula probShown3 = (missing=3) ? 0 : (1/(N-1));
+formula probShown4 = (missing=4) ? 0 : (1/(N-1));
+formula probShown5 = (missing=5) ? 0 : (1/(N-1));
+
+formula goal = (guessed=1); // guessed the missing card
+formula bad = (guessed=2 | counter=B); // guessed the wrong card
+
+observable "goal" = goal;
+observable "bad" = bad;
+observable "start" = missing>0;
+
+
+// modules
+
+module cards
+    missing : [0..N] init 0; // 0 = init, 1... N = card that is missing
+    shown : [0..N] init 0; // 0 = init, 1 ... N = card that is shown
+    guessed : [0..2] init 0; // 0 = init, 1 = guessed correctly, 2 = guessed incorrectly
+    counter : [0..B] init 0; // counter for the number of steps taken
+
+    // randomly displace a card
+    [initialize] missing=0 & shown=0 & guessed=0 ->
+            1/N : (missing'=1) 
+            + 1/N : (missing'=2)
+            + 1/N : (missing'=3)
+            + 1/N : (missing'=4)
+            + 1/N : (missing'=5);
+        
+    
+    // show a card
+    [show] missing>0 & guessed=0 & counter<B->
+          probShown1 : (shown'=1) & (counter'=counter+1)
+        + probShown2 : (shown'=2) & (counter'=counter+1)
+        + probShown3 : (shown'=3) & (counter'=counter+1)
+        + probShown4 : (shown'=4) & (counter'=counter+1)
+        + probShown5 : (shown'=5) & (counter'=counter+1);
+
+    // guess a card
+    [guess1] missing=1 & guessed=0 & counter<B -> (guessed'=1) & (shown'=0); // guessed  correctly
+    [guess1] !(missing=0 | missing=1 | counter=B) & guessed=0 -> (guessed'=2) & (shown'=0); // guessed  incorrectly
+    [guess2] missing=2 & guessed=0 & counter<B -> (guessed'=1) & (shown'=0); // guessed  correctly
+    [guess2] !(missing=0 | missing=2 | counter=B) & guessed=0 -> (guessed'=2) & (shown'=0); // guessed  incorrectly
+    [guess3] missing=3 & guessed=0 & counter<B -> (guessed'=1) & (shown'=0); // guessed  correctly
+    [guess3] !(missing=0 | missing=3 | counter=B) & guessed=0 -> (guessed'=2) & (shown'=0); // guessed  incorrectly
+    [guess4] missing=4 & guessed=0 & counter<B -> (guessed'=1) & (shown'=0); // guessed  correctly
+    [guess4] !(missing=0 | missing=4 | counter=B) & guessed=0 -> (guessed'=2) & (shown'=0); // guessed  incorrectly
+    [guess5] missing=5 & guessed=0 & counter<B -> (guessed'=1) & (shown'=0); // guessed  correctly
+    [guess5] !(missing=0 | missing=5 | counter=B) & guessed=0 -> (guessed'=2) & (shown'=0); // guessed  incorrectly
+
+    // loop
+    [loop] (guessed>0 | counter=B) -> (missing'=missing) & (shown'=shown) & (guessed'=guessed) & (counter'=counter);
+
+endmodule
+
+
+// target
+label "goal" = goal;
+label "bad" = bad;

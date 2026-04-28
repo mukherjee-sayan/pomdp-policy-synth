@@ -1,0 +1,62 @@
+pomdp
+
+observables
+    shown, forced
+endobservables
+
+const int N = 3; // number of cards
+
+const double probForce = 0.1; // probability of forcing to guess the missing card
+
+formula probShown1 = (missing=1) ? 0 : (1/(N-1));
+formula probShown2 = (missing=2) ? 0 : (1/(N-1));
+formula probShown3 = (missing=3) ? 0 : (1/(N-1));
+
+formula goal = (guessed=1); // guessed the missing card
+formula bad = (guessed=2); // guessed the wrong card
+
+observable "goal" = goal;
+observable "bad" = bad;
+observable "start" = missing>0;
+
+
+// modules
+
+module cards
+    missing : [0..N] init 0; // 0 = init, 1... N = card that is missing
+    shown : [0..N] init 0; // 0 = init, 1 ... N = card that is shown
+    guessed : [0..2] init 0; // 0 = init, 1 = guessed correctly, 2 = guessed incorrectly
+    forced : [0..1] init 0; // whether the guess was forced or not
+
+
+    // randomly displace a card
+    [initialize] missing=0 & shown=0 & guessed=0 & forced=0 ->
+            1/N : (missing'=1) 
+            + 1/N : (missing'=2)
+            + 1/N : (missing'=3);
+        
+    
+    // show a card
+    [show] missing>0 & guessed=0 & forced=0 ->
+          probShown1*(1-probForce) : (shown'=1) & (forced'=0)
+        + probShown2*(1-probForce) : (shown'=2) & (forced'=0)
+        + probShown3*(1-probForce) : (shown'=3) & (forced'=0)
+        + probForce : (shown'=shown) & (forced'=1);
+
+    // guess a card
+    [guess1] missing=1 & guessed=0 & forced=1 -> (guessed'=1) & (shown'=0); // guessed  correctly
+    [guess1] !(missing=0 | missing=1) & guessed=0 & forced=1-> (guessed'=2) & (shown'=0); // guessed incorrectly
+    [guess2] missing=2 & guessed=0 & forced=1 -> (guessed'=1) & (shown'=0); // guessed  correctly
+    [guess2] !(missing=0 | missing=2) & guessed=0  & forced=1 -> (guessed'=2) & (shown'=0); // guessed incorrectly
+    [guess3] missing=3 & guessed=0 & forced=1 -> (guessed'=1) & (shown'=0); // guessed  correctly
+    [guess3] !(missing=0 | missing=3) & guessed=0  & forced=1 -> (guessed'=2) & (shown'=0); // guessed incorrectly
+
+    // loop
+    [loop] (guessed>0) -> (missing'=missing) & (shown'=shown) & (guessed'=guessed) & (forced'=forced);
+
+endmodule
+
+
+// target
+// label "goal" = goal;
+label "bad" = bad;

@@ -1,0 +1,155 @@
+// Exported by storm
+// Original model type: POMDP
+@type: POMDP
+@parameters
+
+@reward_models
+
+@nr_states
+25
+@nr_choices
+49
+@model
+state 0 {5} init
+	action initialize
+		1 : 0.3333333333
+		2 : 0.3333333333
+		3 : 0.3333333333
+state 1 {4}
+	action show
+		4 : 0.45
+		5 : 0.45
+		6 : 0.1
+state 2 {4}
+	action show
+		7 : 0.45
+		8 : 0.45
+		9 : 0.1
+state 3 {4}
+	action show
+		10 : 0.45
+		11 : 0.45
+		12 : 0.1
+state 4 {0}
+	action show
+		4 : 0.45
+		5 : 0.45
+		13 : 0.1
+state 5 {7}
+	action show
+		4 : 0.45
+		5 : 0.45
+		14 : 0.1
+state 6 {1}
+	action guess1
+		15 : 1
+	action guess2
+		16 : 1
+	action guess3
+		16 : 1
+state 7 {6}
+	action show
+		7 : 0.45
+		8 : 0.45
+		17 : 0.1
+state 8 {7}
+	action show
+		7 : 0.45
+		8 : 0.45
+		18 : 0.1
+state 9 {1}
+	action guess1
+		19 : 1
+	action guess2
+		20 : 1
+	action guess3
+		19 : 1
+state 10 {6}
+	action show
+		10 : 0.45
+		11 : 0.45
+		21 : 0.1
+state 11 {0}
+	action show
+		10 : 0.45
+		11 : 0.45
+		22 : 0.1
+state 12 {1}
+	action guess1
+		23 : 1
+	action guess2
+		23 : 1
+	action guess3
+		24 : 1
+state 13 {2}
+	action guess1
+		15 : 1
+	action guess2
+		16 : 1
+	action guess3
+		16 : 1
+state 14 {9}
+	action guess1
+		15 : 1
+	action guess2
+		16 : 1
+	action guess3
+		16 : 1
+state 15 {1}
+	action guess1
+		15 : 1
+	action guess2
+		16 : 1
+	action guess3
+		16 : 1
+state 16 {3} bad
+	action __NOLABEL__
+		16 : 1
+state 17 {8}
+	action guess1
+		19 : 1
+	action guess2
+		20 : 1
+	action guess3
+		19 : 1
+state 18 {9}
+	action guess1
+		19 : 1
+	action guess2
+		20 : 1
+	action guess3
+		19 : 1
+state 19 {3} bad
+	action __NOLABEL__
+		19 : 1
+state 20 {1}
+	action guess1
+		19 : 1
+	action guess2
+		20 : 1
+	action guess3
+		19 : 1
+state 21 {8}
+	action guess1
+		23 : 1
+	action guess2
+		23 : 1
+	action guess3
+		24 : 1
+state 22 {2}
+	action guess1
+		23 : 1
+	action guess2
+		23 : 1
+	action guess3
+		24 : 1
+state 23 {3} bad
+	action __NOLABEL__
+		23 : 1
+state 24 {1}
+	action guess1
+		23 : 1
+	action guess2
+		23 : 1
+	action guess3
+		24 : 1

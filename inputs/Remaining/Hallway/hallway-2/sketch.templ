@@ -1,0 +1,110 @@
+pomdp
+
+// 4 |   X X X X X  
+// 3 | X X   X   X X
+// 2 |   X   X   X  
+// 1 | X X   X   X *
+// 0 |   X X X X X  
+// y ________________
+//   x 0 1 2 3 4 5 6
+
+observables
+	clk
+endobservables
+
+// can go in this direction
+formula u = ((x = 1 | x = 3 | x = 5) & (y < 4));
+formula d = ((x = 1 | x = 3 | x = 5) & (y > 0));
+formula r = ((y = 0 | y = 4) & x < 5) | ((y = 1 | y = 3) & (x = 0 | x = 5));
+formula l = ((y = 0 | y = 4) & x > 1) | ((y = 1 | y = 3) & (x = 1 | x = 6));
+
+// target cell
+formula goal = x=6 & y=1;
+
+// updates of coordinates (if possible)
+formula yu = u ? (y+1) : y;
+formula xr = r ? (x+1) : x;
+formula yd = d ? (y-1) : y;
+formula xl = l ? (x-1) : x;
+
+// corresponding observables
+// observable "u" = clk=1 & u;
+// observable "r" = clk=1 & r;
+// observable "d" = clk=1 & d;
+// observable "l" = clk=1 & l;
+observable "goal" = goal;
+
+
+// modules
+
+module clock
+    // 0 - init, 1 - drive
+    clk : [0..1] init 0;
+
+    // random placement
+    [place] clk=0 -> (clk'=1);
+    
+    // drive
+    [up] 	clk=1 & !goal -> true;
+    [right] clk=1 & !goal -> true;
+    [down] 	clk=1 & !goal -> true;
+    [left]  clk=1 & !goal -> true;
+
+    // loop
+    [loop] clk=1 & goal -> true;
+
+
+endmodule
+
+module maze
+
+	x : [0..6] init 0;
+    y : [0..4] init 0;
+	
+	// initialisation
+	[place] true ->
+          1/23 :    (x'=0)&(y'=1)
+        + 1/23 :    (x'=0)&(y'=3)
+        + 1/23 :    (x'=1)&(y'=0)
+        + 1/23 :    (x'=1)&(y'=1)
+        + 1/23 :    (x'=1)&(y'=2)
+        + 1/23 :    (x'=1)&(y'=3)
+        + 1/23 :    (x'=1)&(y'=4)
+        + 1/23 :    (x'=2)&(y'=0)
+        + 1/23 :    (x'=2)&(y'=4)
+        + 1/23 :    (x'=3)&(y'=0)
+        + 1/23 :    (x'=3)&(y'=1)
+        + 1/23 :    (x'=3)&(y'=2)
+        + 1/23 :    (x'=3)&(y'=3)
+        + 1/23 :    (x'=3)&(y'=4)
+        + 1/23 :    (x'=4)&(y'=0)
+        + 1/23 :    (x'=4)&(y'=4)
+        + 1/23 :    (x'=5)&(y'=0)
+        + 1/23 :    (x'=5)&(y'=1)
+        + 1/23 :    (x'=5)&(y'=2)
+        + 1/23 :    (x'=5)&(y'=3)
+        + 1/23 :    (x'=5)&(y'=4)
+        + 1/23 :    (x'=6)&(y'=1)
+        + 1/23 :    (x'=6)&(y'=3);
+
+
+
+	// moving around the maze (all combinations)
+    
+    [up]        true -> 1: (y'=yu);
+    [right]     true -> 1: (x'=xr);
+    [down]      true -> 1: (y'=yd);
+    [left]      true -> 1: (x'=xl);
+
+    [loop] true -> 1: (x'=x) & (y'=y);
+	
+endmodule
+
+// rewards
+
+rewards "steps"
+	clk=1: 1;
+endrewards
+
+// target
+label "goal" = goal;

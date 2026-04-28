@@ -1,0 +1,17 @@
+.venv/*
+
+*.out
+
+!*.cc
+!*.py
+
+config.py
+.DS_Store
+
+/__pycache__
+info.log
+/.vscode
+
+despot/*
+
+storm-pomdp-mealy-machines/*

@@ -1,0 +1,548 @@
+pomdp
+
+    // only the bad is observable which is in [(18, 0), (11, 1), (15, 5), (17, 0), (15, 12), (15, 11), (16, 4), (8, 14), (3, 19), (6, 4), (8, 2), (15, 4), (6, 9), (4, 3), (0, 7), (5, 15), (10, 6), (10, 18), (13, 17), (11, 11), (19, 11), (19, 3), (15, 17), (8, 5), (0, 9), (18, 4), (6, 13), (15, 10), (0, 15), (3, 6), (13, 6), (16, 5), (3, 10), (16, 1), (14, 19), (7, 1), (1, 14), (11, 10), (5, 13), (15, 0)]
+    
+    observables
+        o
+    endobservables
+
+    const double sl=0.1; // probability of staying in same place
+    const double init_prob = 1 / 360; // initial probability of being in any cell
+
+    module grid
+        
+        x : [0..20]; // x coordinate
+        y : [0..20]; // y coordinate
+        o : [0..2]; // observables
+        // 0 - initial observation
+        // 1 - in the grid
+        // 2 - bad
+
+        [INIT] o=0 -> init_prob : (o'=1) & (x'=0) & (y'=0) + 
+			init_prob : (o'=1) & (x'=0) & (y'=1) + 
+			init_prob : (o'=1) & (x'=0) & (y'=2) + 
+			init_prob : (o'=1) & (x'=0) & (y'=3) + 
+			init_prob : (o'=1) & (x'=0) & (y'=4) + 
+			init_prob : (o'=1) & (x'=0) & (y'=5) + 
+			init_prob : (o'=1) & (x'=0) & (y'=6) + 
+			init_prob : (o'=1) & (x'=0) & (y'=8) + 
+			init_prob : (o'=1) & (x'=0) & (y'=10) + 
+			init_prob : (o'=1) & (x'=0) & (y'=11) + 
+			init_prob : (o'=1) & (x'=0) & (y'=12) + 
+			init_prob : (o'=1) & (x'=0) & (y'=13) + 
+			init_prob : (o'=1) & (x'=0) & (y'=14) + 
+			init_prob : (o'=1) & (x'=0) & (y'=16) + 
+			init_prob : (o'=1) & (x'=0) & (y'=17) + 
+			init_prob : (o'=1) & (x'=0) & (y'=18) + 
+			init_prob : (o'=1) & (x'=0) & (y'=19) + 
+			init_prob : (o'=1) & (x'=1) & (y'=0) + 
+			init_prob : (o'=1) & (x'=1) & (y'=1) + 
+			init_prob : (o'=1) & (x'=1) & (y'=2) + 
+			init_prob : (o'=1) & (x'=1) & (y'=3) + 
+			init_prob : (o'=1) & (x'=1) & (y'=4) + 
+			init_prob : (o'=1) & (x'=1) & (y'=5) + 
+			init_prob : (o'=1) & (x'=1) & (y'=6) + 
+			init_prob : (o'=1) & (x'=1) & (y'=7) + 
+			init_prob : (o'=1) & (x'=1) & (y'=8) + 
+			init_prob : (o'=1) & (x'=1) & (y'=9) + 
+			init_prob : (o'=1) & (x'=1) & (y'=10) + 
+			init_prob : (o'=1) & (x'=1) & (y'=11) + 
+			init_prob : (o'=1) & (x'=1) & (y'=12) + 
+			init_prob : (o'=1) & (x'=1) & (y'=13) + 
+			init_prob : (o'=1) & (x'=1) & (y'=15) + 
+			init_prob : (o'=1) & (x'=1) & (y'=16) + 
+			init_prob : (o'=1) & (x'=1) & (y'=17) + 
+			init_prob : (o'=1) & (x'=1) & (y'=18) + 
+			init_prob : (o'=1) & (x'=1) & (y'=19) + 
+			init_prob : (o'=1) & (x'=2) & (y'=0) + 
+			init_prob : (o'=1) & (x'=2) & (y'=1) + 
+			init_prob : (o'=1) & (x'=2) & (y'=2) + 
+			init_prob : (o'=1) & (x'=2) & (y'=3) + 
+			init_prob : (o'=1) & (x'=2) & (y'=4) + 
+			init_prob : (o'=1) & (x'=2) & (y'=5) + 
+			init_prob : (o'=1) & (x'=2) & (y'=6) + 
+			init_prob : (o'=1) & (x'=2) & (y'=7) + 
+			init_prob : (o'=1) & (x'=2) & (y'=8) + 
+			init_prob : (o'=1) & (x'=2) & (y'=9) + 
+			init_prob : (o'=1) & (x'=2) & (y'=10) + 
+			init_prob : (o'=1) & (x'=2) & (y'=11) + 
+			init_prob : (o'=1) & (x'=2) & (y'=12) + 
+			init_prob : (o'=1) & (x'=2) & (y'=13) + 
+			init_prob : (o'=1) & (x'=2) & (y'=14) + 
+			init_prob : (o'=1) & (x'=2) & (y'=15) + 
+			init_prob : (o'=1) & (x'=2) & (y'=16) + 
+			init_prob : (o'=1) & (x'=2) & (y'=17) + 
+			init_prob : (o'=1) & (x'=2) & (y'=18) + 
+			init_prob : (o'=1) & (x'=2) & (y'=19) + 
+			init_prob : (o'=1) & (x'=3) & (y'=0) + 
+			init_prob : (o'=1) & (x'=3) & (y'=1) + 
+			init_prob : (o'=1) & (x'=3) & (y'=2) + 
+			init_prob : (o'=1) & (x'=3) & (y'=3) + 
+			init_prob : (o'=1) & (x'=3) & (y'=4) + 
+			init_prob : (o'=1) & (x'=3) & (y'=5) + 
+			init_prob : (o'=1) & (x'=3) & (y'=7) + 
+			init_prob : (o'=1) & (x'=3) & (y'=8) + 
+			init_prob : (o'=1) & (x'=3) & (y'=9) + 
+			init_prob : (o'=1) & (x'=3) & (y'=11) + 
+			init_prob : (o'=1) & (x'=3) & (y'=12) + 
+			init_prob : (o'=1) & (x'=3) & (y'=13) + 
+			init_prob : (o'=1) & (x'=3) & (y'=14) + 
+			init_prob : (o'=1) & (x'=3) & (y'=15) + 
+			init_prob : (o'=1) & (x'=3) & (y'=16) + 
+			init_prob : (o'=1) & (x'=3) & (y'=17) + 
+			init_prob : (o'=1) & (x'=3) & (y'=18) + 
+			init_prob : (o'=1) & (x'=4) & (y'=0) + 
+			init_prob : (o'=1) & (x'=4) & (y'=1) + 
+			init_prob : (o'=1) & (x'=4) & (y'=2) + 
+			init_prob : (o'=1) & (x'=4) & (y'=4) + 
+			init_prob : (o'=1) & (x'=4) & (y'=5) + 
+			init_prob : (o'=1) & (x'=4) & (y'=6) + 
+			init_prob : (o'=1) & (x'=4) & (y'=7) + 
+			init_prob : (o'=1) & (x'=4) & (y'=8) + 
+			init_prob : (o'=1) & (x'=4) & (y'=9) + 
+			init_prob : (o'=1) & (x'=4) & (y'=10) + 
+			init_prob : (o'=1) & (x'=4) & (y'=11) + 
+			init_prob : (o'=1) & (x'=4) & (y'=12) + 
+			init_prob : (o'=1) & (x'=4) & (y'=13) + 
+			init_prob : (o'=1) & (x'=4) & (y'=14) + 
+			init_prob : (o'=1) & (x'=4) & (y'=15) + 
+			init_prob : (o'=1) & (x'=4) & (y'=16) + 
+			init_prob : (o'=1) & (x'=4) & (y'=17) + 
+			init_prob : (o'=1) & (x'=4) & (y'=18) + 
+			init_prob : (o'=1) & (x'=4) & (y'=19) + 
+			init_prob : (o'=1) & (x'=5) & (y'=0) + 
+			init_prob : (o'=1) & (x'=5) & (y'=1) + 
+			init_prob : (o'=1) & (x'=5) & (y'=2) + 
+			init_prob : (o'=1) & (x'=5) & (y'=3) + 
+			init_prob : (o'=1) & (x'=5) & (y'=4) + 
+			init_prob : (o'=1) & (x'=5) & (y'=5) + 
+			init_prob : (o'=1) & (x'=5) & (y'=6) + 
+			init_prob : (o'=1) & (x'=5) & (y'=7) + 
+			init_prob : (o'=1) & (x'=5) & (y'=8) + 
+			init_prob : (o'=1) & (x'=5) & (y'=9) + 
+			init_prob : (o'=1) & (x'=5) & (y'=10) + 
+			init_prob : (o'=1) & (x'=5) & (y'=11) + 
+			init_prob : (o'=1) & (x'=5) & (y'=12) + 
+			init_prob : (o'=1) & (x'=5) & (y'=14) + 
+			init_prob : (o'=1) & (x'=5) & (y'=16) + 
+			init_prob : (o'=1) & (x'=5) & (y'=17) + 
+			init_prob : (o'=1) & (x'=5) & (y'=18) + 
+			init_prob : (o'=1) & (x'=5) & (y'=19) + 
+			init_prob : (o'=1) & (x'=6) & (y'=0) + 
+			init_prob : (o'=1) & (x'=6) & (y'=1) + 
+			init_prob : (o'=1) & (x'=6) & (y'=2) + 
+			init_prob : (o'=1) & (x'=6) & (y'=3) + 
+			init_prob : (o'=1) & (x'=6) & (y'=5) + 
+			init_prob : (o'=1) & (x'=6) & (y'=6) + 
+			init_prob : (o'=1) & (x'=6) & (y'=7) + 
+			init_prob : (o'=1) & (x'=6) & (y'=8) + 
+			init_prob : (o'=1) & (x'=6) & (y'=10) + 
+			init_prob : (o'=1) & (x'=6) & (y'=11) + 
+			init_prob : (o'=1) & (x'=6) & (y'=12) + 
+			init_prob : (o'=1) & (x'=6) & (y'=14) + 
+			init_prob : (o'=1) & (x'=6) & (y'=15) + 
+			init_prob : (o'=1) & (x'=6) & (y'=16) + 
+			init_prob : (o'=1) & (x'=6) & (y'=17) + 
+			init_prob : (o'=1) & (x'=6) & (y'=18) + 
+			init_prob : (o'=1) & (x'=6) & (y'=19) + 
+			init_prob : (o'=1) & (x'=7) & (y'=0) + 
+			init_prob : (o'=1) & (x'=7) & (y'=2) + 
+			init_prob : (o'=1) & (x'=7) & (y'=3) + 
+			init_prob : (o'=1) & (x'=7) & (y'=4) + 
+			init_prob : (o'=1) & (x'=7) & (y'=5) + 
+			init_prob : (o'=1) & (x'=7) & (y'=6) + 
+			init_prob : (o'=1) & (x'=7) & (y'=7) + 
+			init_prob : (o'=1) & (x'=7) & (y'=8) + 
+			init_prob : (o'=1) & (x'=7) & (y'=9) + 
+			init_prob : (o'=1) & (x'=7) & (y'=10) + 
+			init_prob : (o'=1) & (x'=7) & (y'=11) + 
+			init_prob : (o'=1) & (x'=7) & (y'=12) + 
+			init_prob : (o'=1) & (x'=7) & (y'=13) + 
+			init_prob : (o'=1) & (x'=7) & (y'=14) + 
+			init_prob : (o'=1) & (x'=7) & (y'=15) + 
+			init_prob : (o'=1) & (x'=7) & (y'=16) + 
+			init_prob : (o'=1) & (x'=7) & (y'=17) + 
+			init_prob : (o'=1) & (x'=7) & (y'=18) + 
+			init_prob : (o'=1) & (x'=7) & (y'=19) + 
+			init_prob : (o'=1) & (x'=8) & (y'=0) + 
+			init_prob : (o'=1) & (x'=8) & (y'=1) + 
+			init_prob : (o'=1) & (x'=8) & (y'=3) + 
+			init_prob : (o'=1) & (x'=8) & (y'=4) + 
+			init_prob : (o'=1) & (x'=8) & (y'=6) + 
+			init_prob : (o'=1) & (x'=8) & (y'=7) + 
+			init_prob : (o'=1) & (x'=8) & (y'=8) + 
+			init_prob : (o'=1) & (x'=8) & (y'=9) + 
+			init_prob : (o'=1) & (x'=8) & (y'=10) + 
+			init_prob : (o'=1) & (x'=8) & (y'=11) + 
+			init_prob : (o'=1) & (x'=8) & (y'=12) + 
+			init_prob : (o'=1) & (x'=8) & (y'=13) + 
+			init_prob : (o'=1) & (x'=8) & (y'=15) + 
+			init_prob : (o'=1) & (x'=8) & (y'=16) + 
+			init_prob : (o'=1) & (x'=8) & (y'=17) + 
+			init_prob : (o'=1) & (x'=8) & (y'=18) + 
+			init_prob : (o'=1) & (x'=8) & (y'=19) + 
+			init_prob : (o'=1) & (x'=9) & (y'=0) + 
+			init_prob : (o'=1) & (x'=9) & (y'=1) + 
+			init_prob : (o'=1) & (x'=9) & (y'=2) + 
+			init_prob : (o'=1) & (x'=9) & (y'=3) + 
+			init_prob : (o'=1) & (x'=9) & (y'=4) + 
+			init_prob : (o'=1) & (x'=9) & (y'=5) + 
+			init_prob : (o'=1) & (x'=9) & (y'=6) + 
+			init_prob : (o'=1) & (x'=9) & (y'=7) + 
+			init_prob : (o'=1) & (x'=9) & (y'=8) + 
+			init_prob : (o'=1) & (x'=9) & (y'=9) + 
+			init_prob : (o'=1) & (x'=9) & (y'=10) + 
+			init_prob : (o'=1) & (x'=9) & (y'=11) + 
+			init_prob : (o'=1) & (x'=9) & (y'=12) + 
+			init_prob : (o'=1) & (x'=9) & (y'=13) + 
+			init_prob : (o'=1) & (x'=9) & (y'=14) + 
+			init_prob : (o'=1) & (x'=9) & (y'=15) + 
+			init_prob : (o'=1) & (x'=9) & (y'=16) + 
+			init_prob : (o'=1) & (x'=9) & (y'=17) + 
+			init_prob : (o'=1) & (x'=9) & (y'=18) + 
+			init_prob : (o'=1) & (x'=9) & (y'=19) + 
+			init_prob : (o'=1) & (x'=10) & (y'=0) + 
+			init_prob : (o'=1) & (x'=10) & (y'=1) + 
+			init_prob : (o'=1) & (x'=10) & (y'=2) + 
+			init_prob : (o'=1) & (x'=10) & (y'=3) + 
+			init_prob : (o'=1) & (x'=10) & (y'=4) + 
+			init_prob : (o'=1) & (x'=10) & (y'=5) + 
+			init_prob : (o'=1) & (x'=10) & (y'=7) + 
+			init_prob : (o'=1) & (x'=10) & (y'=8) + 
+			init_prob : (o'=1) & (x'=10) & (y'=9) + 
+			init_prob : (o'=1) & (x'=10) & (y'=10) + 
+			init_prob : (o'=1) & (x'=10) & (y'=11) + 
+			init_prob : (o'=1) & (x'=10) & (y'=12) + 
+			init_prob : (o'=1) & (x'=10) & (y'=13) + 
+			init_prob : (o'=1) & (x'=10) & (y'=14) + 
+			init_prob : (o'=1) & (x'=10) & (y'=15) + 
+			init_prob : (o'=1) & (x'=10) & (y'=16) + 
+			init_prob : (o'=1) & (x'=10) & (y'=17) + 
+			init_prob : (o'=1) & (x'=10) & (y'=19) + 
+			init_prob : (o'=1) & (x'=11) & (y'=0) + 
+			init_prob : (o'=1) & (x'=11) & (y'=2) + 
+			init_prob : (o'=1) & (x'=11) & (y'=3) + 
+			init_prob : (o'=1) & (x'=11) & (y'=4) + 
+			init_prob : (o'=1) & (x'=11) & (y'=5) + 
+			init_prob : (o'=1) & (x'=11) & (y'=6) + 
+			init_prob : (o'=1) & (x'=11) & (y'=7) + 
+			init_prob : (o'=1) & (x'=11) & (y'=8) + 
+			init_prob : (o'=1) & (x'=11) & (y'=9) + 
+			init_prob : (o'=1) & (x'=11) & (y'=12) + 
+			init_prob : (o'=1) & (x'=11) & (y'=13) + 
+			init_prob : (o'=1) & (x'=11) & (y'=14) + 
+			init_prob : (o'=1) & (x'=11) & (y'=15) + 
+			init_prob : (o'=1) & (x'=11) & (y'=16) + 
+			init_prob : (o'=1) & (x'=11) & (y'=17) + 
+			init_prob : (o'=1) & (x'=11) & (y'=18) + 
+			init_prob : (o'=1) & (x'=11) & (y'=19) + 
+			init_prob : (o'=1) & (x'=12) & (y'=0) + 
+			init_prob : (o'=1) & (x'=12) & (y'=1) + 
+			init_prob : (o'=1) & (x'=12) & (y'=2) + 
+			init_prob : (o'=1) & (x'=12) & (y'=3) + 
+			init_prob : (o'=1) & (x'=12) & (y'=4) + 
+			init_prob : (o'=1) & (x'=12) & (y'=5) + 
+			init_prob : (o'=1) & (x'=12) & (y'=6) + 
+			init_prob : (o'=1) & (x'=12) & (y'=7) + 
+			init_prob : (o'=1) & (x'=12) & (y'=8) + 
+			init_prob : (o'=1) & (x'=12) & (y'=9) + 
+			init_prob : (o'=1) & (x'=12) & (y'=10) + 
+			init_prob : (o'=1) & (x'=12) & (y'=11) + 
+			init_prob : (o'=1) & (x'=12) & (y'=12) + 
+			init_prob : (o'=1) & (x'=12) & (y'=13) + 
+			init_prob : (o'=1) & (x'=12) & (y'=14) + 
+			init_prob : (o'=1) & (x'=12) & (y'=15) + 
+			init_prob : (o'=1) & (x'=12) & (y'=16) + 
+			init_prob : (o'=1) & (x'=12) & (y'=17) + 
+			init_prob : (o'=1) & (x'=12) & (y'=18) + 
+			init_prob : (o'=1) & (x'=12) & (y'=19) + 
+			init_prob : (o'=1) & (x'=13) & (y'=0) + 
+			init_prob : (o'=1) & (x'=13) & (y'=1) + 
+			init_prob : (o'=1) & (x'=13) & (y'=2) + 
+			init_prob : (o'=1) & (x'=13) & (y'=3) + 
+			init_prob : (o'=1) & (x'=13) & (y'=4) + 
+			init_prob : (o'=1) & (x'=13) & (y'=5) + 
+			init_prob : (o'=1) & (x'=13) & (y'=7) + 
+			init_prob : (o'=1) & (x'=13) & (y'=8) + 
+			init_prob : (o'=1) & (x'=13) & (y'=9) + 
+			init_prob : (o'=1) & (x'=13) & (y'=10) + 
+			init_prob : (o'=1) & (x'=13) & (y'=11) + 
+			init_prob : (o'=1) & (x'=13) & (y'=12) + 
+			init_prob : (o'=1) & (x'=13) & (y'=13) + 
+			init_prob : (o'=1) & (x'=13) & (y'=14) + 
+			init_prob : (o'=1) & (x'=13) & (y'=15) + 
+			init_prob : (o'=1) & (x'=13) & (y'=16) + 
+			init_prob : (o'=1) & (x'=13) & (y'=18) + 
+			init_prob : (o'=1) & (x'=13) & (y'=19) + 
+			init_prob : (o'=1) & (x'=14) & (y'=0) + 
+			init_prob : (o'=1) & (x'=14) & (y'=1) + 
+			init_prob : (o'=1) & (x'=14) & (y'=2) + 
+			init_prob : (o'=1) & (x'=14) & (y'=3) + 
+			init_prob : (o'=1) & (x'=14) & (y'=4) + 
+			init_prob : (o'=1) & (x'=14) & (y'=5) + 
+			init_prob : (o'=1) & (x'=14) & (y'=6) + 
+			init_prob : (o'=1) & (x'=14) & (y'=7) + 
+			init_prob : (o'=1) & (x'=14) & (y'=8) + 
+			init_prob : (o'=1) & (x'=14) & (y'=9) + 
+			init_prob : (o'=1) & (x'=14) & (y'=10) + 
+			init_prob : (o'=1) & (x'=14) & (y'=11) + 
+			init_prob : (o'=1) & (x'=14) & (y'=12) + 
+			init_prob : (o'=1) & (x'=14) & (y'=13) + 
+			init_prob : (o'=1) & (x'=14) & (y'=14) + 
+			init_prob : (o'=1) & (x'=14) & (y'=15) + 
+			init_prob : (o'=1) & (x'=14) & (y'=16) + 
+			init_prob : (o'=1) & (x'=14) & (y'=17) + 
+			init_prob : (o'=1) & (x'=14) & (y'=18) + 
+			init_prob : (o'=1) & (x'=15) & (y'=1) + 
+			init_prob : (o'=1) & (x'=15) & (y'=2) + 
+			init_prob : (o'=1) & (x'=15) & (y'=3) + 
+			init_prob : (o'=1) & (x'=15) & (y'=6) + 
+			init_prob : (o'=1) & (x'=15) & (y'=7) + 
+			init_prob : (o'=1) & (x'=15) & (y'=8) + 
+			init_prob : (o'=1) & (x'=15) & (y'=9) + 
+			init_prob : (o'=1) & (x'=15) & (y'=13) + 
+			init_prob : (o'=1) & (x'=15) & (y'=14) + 
+			init_prob : (o'=1) & (x'=15) & (y'=15) + 
+			init_prob : (o'=1) & (x'=15) & (y'=16) + 
+			init_prob : (o'=1) & (x'=15) & (y'=18) + 
+			init_prob : (o'=1) & (x'=15) & (y'=19) + 
+			init_prob : (o'=1) & (x'=16) & (y'=0) + 
+			init_prob : (o'=1) & (x'=16) & (y'=2) + 
+			init_prob : (o'=1) & (x'=16) & (y'=3) + 
+			init_prob : (o'=1) & (x'=16) & (y'=6) + 
+			init_prob : (o'=1) & (x'=16) & (y'=7) + 
+			init_prob : (o'=1) & (x'=16) & (y'=8) + 
+			init_prob : (o'=1) & (x'=16) & (y'=9) + 
+			init_prob : (o'=1) & (x'=16) & (y'=10) + 
+			init_prob : (o'=1) & (x'=16) & (y'=11) + 
+			init_prob : (o'=1) & (x'=16) & (y'=12) + 
+			init_prob : (o'=1) & (x'=16) & (y'=13) + 
+			init_prob : (o'=1) & (x'=16) & (y'=14) + 
+			init_prob : (o'=1) & (x'=16) & (y'=15) + 
+			init_prob : (o'=1) & (x'=16) & (y'=16) + 
+			init_prob : (o'=1) & (x'=16) & (y'=17) + 
+			init_prob : (o'=1) & (x'=16) & (y'=18) + 
+			init_prob : (o'=1) & (x'=16) & (y'=19) + 
+			init_prob : (o'=1) & (x'=17) & (y'=1) + 
+			init_prob : (o'=1) & (x'=17) & (y'=2) + 
+			init_prob : (o'=1) & (x'=17) & (y'=3) + 
+			init_prob : (o'=1) & (x'=17) & (y'=4) + 
+			init_prob : (o'=1) & (x'=17) & (y'=5) + 
+			init_prob : (o'=1) & (x'=17) & (y'=6) + 
+			init_prob : (o'=1) & (x'=17) & (y'=7) + 
+			init_prob : (o'=1) & (x'=17) & (y'=8) + 
+			init_prob : (o'=1) & (x'=17) & (y'=9) + 
+			init_prob : (o'=1) & (x'=17) & (y'=10) + 
+			init_prob : (o'=1) & (x'=17) & (y'=11) + 
+			init_prob : (o'=1) & (x'=17) & (y'=12) + 
+			init_prob : (o'=1) & (x'=17) & (y'=13) + 
+			init_prob : (o'=1) & (x'=17) & (y'=14) + 
+			init_prob : (o'=1) & (x'=17) & (y'=15) + 
+			init_prob : (o'=1) & (x'=17) & (y'=16) + 
+			init_prob : (o'=1) & (x'=17) & (y'=17) + 
+			init_prob : (o'=1) & (x'=17) & (y'=18) + 
+			init_prob : (o'=1) & (x'=17) & (y'=19) + 
+			init_prob : (o'=1) & (x'=18) & (y'=1) + 
+			init_prob : (o'=1) & (x'=18) & (y'=2) + 
+			init_prob : (o'=1) & (x'=18) & (y'=3) + 
+			init_prob : (o'=1) & (x'=18) & (y'=5) + 
+			init_prob : (o'=1) & (x'=18) & (y'=6) + 
+			init_prob : (o'=1) & (x'=18) & (y'=7) + 
+			init_prob : (o'=1) & (x'=18) & (y'=8) + 
+			init_prob : (o'=1) & (x'=18) & (y'=9) + 
+			init_prob : (o'=1) & (x'=18) & (y'=10) + 
+			init_prob : (o'=1) & (x'=18) & (y'=11) + 
+			init_prob : (o'=1) & (x'=18) & (y'=12) + 
+			init_prob : (o'=1) & (x'=18) & (y'=13) + 
+			init_prob : (o'=1) & (x'=18) & (y'=14) + 
+			init_prob : (o'=1) & (x'=18) & (y'=15) + 
+			init_prob : (o'=1) & (x'=18) & (y'=16) + 
+			init_prob : (o'=1) & (x'=18) & (y'=17) + 
+			init_prob : (o'=1) & (x'=18) & (y'=18) + 
+			init_prob : (o'=1) & (x'=18) & (y'=19) + 
+			init_prob : (o'=1) & (x'=19) & (y'=0) + 
+			init_prob : (o'=1) & (x'=19) & (y'=1) + 
+			init_prob : (o'=1) & (x'=19) & (y'=2) + 
+			init_prob : (o'=1) & (x'=19) & (y'=4) + 
+			init_prob : (o'=1) & (x'=19) & (y'=5) + 
+			init_prob : (o'=1) & (x'=19) & (y'=6) + 
+			init_prob : (o'=1) & (x'=19) & (y'=7) + 
+			init_prob : (o'=1) & (x'=19) & (y'=8) + 
+			init_prob : (o'=1) & (x'=19) & (y'=9) + 
+			init_prob : (o'=1) & (x'=19) & (y'=10) + 
+			init_prob : (o'=1) & (x'=19) & (y'=12) + 
+			init_prob : (o'=1) & (x'=19) & (y'=13) + 
+			init_prob : (o'=1) & (x'=19) & (y'=14) + 
+			init_prob : (o'=1) & (x'=19) & (y'=15) + 
+			init_prob : (o'=1) & (x'=19) & (y'=16) + 
+			init_prob : (o'=1) & (x'=19) & (y'=17) + 
+			init_prob : (o'=1) & (x'=19) & (y'=18) + 
+			init_prob : (o'=1) & (x'=19) & (y'=19);
+
+		[East] o=1 & o=1 & !(x=17 & y=0) & !(x=10 & y=1) & !(x=14 & y=5) & !(x=16 & y=0) & !(x=14 & y=12) & !(x=14 & y=11) & !(x=15 & y=4) & !(x=7 & y=14) & !(x=2 & y=19) & !(x=5 & y=4) & !(x=7 & y=2) & !(x=14 & y=4) & !(x=5 & y=9) & !(x=3 & y=3) & !(x=4 & y=15) & !(x=9 & y=6) & !(x=9 & y=18) & !(x=12 & y=17) & !(x=10 & y=11) & !(x=18 & y=11) & !(x=18 & y=3) & !(x=14 & y=17) & !(x=7 & y=5) & !(x=17 & y=4) & !(x=5 & y=13) & !(x=14 & y=10) & !(x=2 & y=6) & !(x=12 & y=6) & !(x=15 & y=5) & !(x=2 & y=10) & !(x=15 & y=1) & !(x=13 & y=19) & !(x=6 & y=1) & !(x=0 & y=14) & !(x=10 & y=10) & !(x=4 & y=13) & !(x=14 & y=0) -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=o) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=17 & y=0 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=10 & y=1 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=14 & y=5 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=16 & y=0 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=14 & y=12 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=14 & y=11 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=15 & y=4 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=7 & y=14 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=2 & y=19 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=5 & y=4 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=7 & y=2 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=14 & y=4 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=5 & y=9 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=3 & y=3 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=4 & y=15 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=9 & y=6 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=9 & y=18 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=12 & y=17 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=10 & y=11 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=18 & y=11 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=18 & y=3 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=14 & y=17 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=7 & y=5 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=17 & y=4 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=5 & y=13 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=14 & y=10 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=2 & y=6 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=12 & y=6 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=15 & y=5 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=2 & y=10 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=15 & y=1 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=13 & y=19 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=6 & y=1 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=0 & y=14 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=10 & y=10 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=4 & y=13 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=14 & y=0 -> (1-sl): (x'=min(x+1,19))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+
+		[West] o=1 & o=1 & !(x=19 & y=0) & !(x=12 & y=1) & !(x=16 & y=5) & !(x=18 & y=0) & !(x=16 & y=12) & !(x=16 & y=11) & !(x=17 & y=4) & !(x=9 & y=14) & !(x=4 & y=19) & !(x=7 & y=4) & !(x=9 & y=2) & !(x=16 & y=4) & !(x=7 & y=9) & !(x=5 & y=3) & !(x=1 & y=7) & !(x=6 & y=15) & !(x=11 & y=6) & !(x=11 & y=18) & !(x=14 & y=17) & !(x=12 & y=11) & !(x=16 & y=17) & !(x=9 & y=5) & !(x=1 & y=9) & !(x=19 & y=4) & !(x=7 & y=13) & !(x=16 & y=10) & !(x=1 & y=15) & !(x=4 & y=6) & !(x=14 & y=6) & !(x=17 & y=5) & !(x=4 & y=10) & !(x=17 & y=1) & !(x=15 & y=19) & !(x=8 & y=1) & !(x=2 & y=14) & !(x=12 & y=10) & !(x=6 & y=13) & !(x=16 & y=0) -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=o) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=19 & y=0 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=12 & y=1 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=16 & y=5 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=18 & y=0 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=16 & y=12 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=16 & y=11 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=17 & y=4 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=9 & y=14 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=4 & y=19 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=7 & y=4 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=9 & y=2 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=16 & y=4 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=7 & y=9 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=5 & y=3 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=1 & y=7 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=6 & y=15 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=11 & y=6 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=11 & y=18 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=14 & y=17 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=12 & y=11 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=16 & y=17 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=9 & y=5 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=1 & y=9 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=19 & y=4 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=7 & y=13 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=16 & y=10 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=1 & y=15 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=4 & y=6 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=14 & y=6 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=17 & y=5 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=4 & y=10 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=17 & y=1 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=15 & y=19 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=8 & y=1 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=2 & y=14 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=12 & y=10 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=6 & y=13 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=16 & y=0 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+
+		[North] o=1 & o=1 & !(x=11 & y=0) & !(x=15 & y=4) & !(x=15 & y=11) & !(x=15 & y=10) & !(x=16 & y=3) & !(x=8 & y=13) & !(x=3 & y=18) & !(x=6 & y=3) & !(x=8 & y=1) & !(x=15 & y=3) & !(x=6 & y=8) & !(x=4 & y=2) & !(x=0 & y=6) & !(x=5 & y=14) & !(x=10 & y=5) & !(x=10 & y=17) & !(x=13 & y=16) & !(x=11 & y=10) & !(x=19 & y=10) & !(x=19 & y=2) & !(x=15 & y=16) & !(x=8 & y=4) & !(x=0 & y=8) & !(x=18 & y=3) & !(x=6 & y=12) & !(x=15 & y=9) & !(x=0 & y=14) & !(x=3 & y=5) & !(x=13 & y=5) & !(x=16 & y=4) & !(x=3 & y=9) & !(x=16 & y=0) & !(x=14 & y=18) & !(x=7 & y=0) & !(x=1 & y=13) & !(x=11 & y=9) & !(x=5 & y=12) -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=o) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=11 & y=0 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=15 & y=4 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=15 & y=11 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=15 & y=10 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=16 & y=3 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=8 & y=13 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=3 & y=18 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=6 & y=3 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=8 & y=1 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=15 & y=3 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=6 & y=8 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=4 & y=2 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=0 & y=6 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=5 & y=14 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=10 & y=5 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=10 & y=17 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=13 & y=16 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=11 & y=10 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=19 & y=10 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=19 & y=2 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=15 & y=16 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=8 & y=4 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=0 & y=8 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=18 & y=3 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=6 & y=12 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=15 & y=9 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=0 & y=14 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=3 & y=5 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=13 & y=5 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=16 & y=4 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=3 & y=9 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=16 & y=0 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=14 & y=18 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=7 & y=0 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=1 & y=13 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=11 & y=9 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=5 & y=12 -> (1-sl): (x'=x)&(y'=min(y+1,19))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+
+		[South] o=1 & o=1 & !(x=18 & y=1) & !(x=11 & y=2) & !(x=15 & y=6) & !(x=17 & y=1) & !(x=15 & y=13) & !(x=15 & y=12) & !(x=16 & y=5) & !(x=8 & y=15) & !(x=6 & y=5) & !(x=8 & y=3) & !(x=15 & y=5) & !(x=6 & y=10) & !(x=4 & y=4) & !(x=0 & y=8) & !(x=5 & y=16) & !(x=10 & y=7) & !(x=10 & y=19) & !(x=13 & y=18) & !(x=11 & y=12) & !(x=19 & y=12) & !(x=19 & y=4) & !(x=15 & y=18) & !(x=8 & y=6) & !(x=0 & y=10) & !(x=18 & y=5) & !(x=6 & y=14) & !(x=15 & y=11) & !(x=0 & y=16) & !(x=3 & y=7) & !(x=13 & y=7) & !(x=16 & y=6) & !(x=3 & y=11) & !(x=16 & y=2) & !(x=7 & y=2) & !(x=1 & y=15) & !(x=11 & y=11) & !(x=5 & y=14) & !(x=15 & y=1) -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=o) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=18 & y=1 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=11 & y=2 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=15 & y=6 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=17 & y=1 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=15 & y=13 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=15 & y=12 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=16 & y=5 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=8 & y=15 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=6 & y=5 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=8 & y=3 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=15 & y=5 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=6 & y=10 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=4 & y=4 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=0 & y=8 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=5 & y=16 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=10 & y=7 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=10 & y=19 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=13 & y=18 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=11 & y=12 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=19 & y=12 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=19 & y=4 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=15 & y=18 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=8 & y=6 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=0 & y=10 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=18 & y=5 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=6 & y=14 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=15 & y=11 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=0 & y=16 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=3 & y=7 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=13 & y=7 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=16 & y=6 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=3 & y=11 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=16 & y=2 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=7 & y=2 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=1 & y=15 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=11 & y=11 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=5 & y=14 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=15 & y=1 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+
+
+    // reached bad state
+    [loop] o=2 -> true;
+
+    endmodule
+
+    // target observation
+    label "bad" = o=2;
+    

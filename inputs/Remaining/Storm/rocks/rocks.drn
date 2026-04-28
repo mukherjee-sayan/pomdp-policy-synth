@@ -1,0 +1,3951 @@
+// Exported by storm
+// Original model type: POMDP
+@type: POMDP
+@parameters
+
+@reward_models
+
+@nr_states
+332
+@nr_choices
+1674
+@model
+state 0 {49} init
+	action placement
+		1 : 0.25
+		2 : 0.25
+		3 : 0.25
+		4 : 0.25
+state 1 {30}
+	action r1sense
+		1 : 0.5
+		5 : 0.5
+	action r2sense
+		1 : 0.5
+		6 : 0.5
+	action north
+		1 : 1
+	action south
+		7 : 1
+	action east
+		8 : 1
+	action west
+		1 : 1
+state 2 {30}
+	action r1sense
+		2 : 0.5
+		9 : 0.5
+	action r2sense
+		2 : 0.5
+		10 : 0.5
+	action north
+		2 : 1
+	action south
+		11 : 1
+	action east
+		12 : 1
+	action west
+		2 : 1
+state 3 {30}
+	action r1sense
+		3 : 0.5
+		13 : 0.5
+	action r2sense
+		3 : 0.5
+		14 : 0.5
+	action north
+		3 : 1
+	action south
+		15 : 1
+	action east
+		16 : 1
+	action west
+		3 : 1
+state 4 {30}
+	action r1sense
+		4 : 0.5
+		17 : 0.5
+	action r2sense
+		4 : 0.5
+		18 : 0.5
+	action north
+		4 : 1
+	action south
+		19 : 1
+	action east
+		20 : 1
+	action west
+		4 : 1
+state 5 {16}
+	action r1sense
+		1 : 0.5
+		5 : 0.5
+	action r2sense
+		5 : 0.5
+		21 : 0.5
+	action north
+		1 : 1
+	action south
+		7 : 1
+	action east
+		8 : 1
+	action west
+		1 : 1
+state 6 {8}
+	action r1sense
+		6 : 0.5
+		21 : 0.5
+	action r2sense
+		1 : 0.5
+		6 : 0.5
+	action north
+		1 : 1
+	action south
+		7 : 1
+	action east
+		8 : 1
+	action west
+		1 : 1
+state 7 {3}
+	action r1sense
+		7 : 0.5
+		22 : 0.5
+	action r2sense
+		23 : 1
+	action north
+		1 : 1
+	action south
+		24 : 1
+	action east
+		25 : 1
+	action west
+		7 : 1
+state 8 {3}
+	action r1sense
+		8 : 0.5
+		26 : 0.5
+	action r2sense
+		27 : 1
+	action north
+		8 : 1
+	action south
+		25 : 1
+	action east
+		28 : 1
+	action west
+		1 : 1
+state 9 {16}
+	action r1sense
+		2 : 0.5
+		9 : 0.5
+	action r2sense
+		9 : 0.5
+		29 : 0.5
+	action north
+		2 : 1
+	action south
+		11 : 1
+	action east
+		12 : 1
+	action west
+		2 : 1
+state 10 {8}
+	action r1sense
+		10 : 0.5
+		29 : 0.5
+	action r2sense
+		2 : 0.5
+		10 : 0.5
+	action north
+		2 : 1
+	action south
+		11 : 1
+	action east
+		12 : 1
+	action west
+		2 : 1
+state 11 {3}
+	action r1sense
+		11 : 0.5
+		30 : 0.5
+	action r2sense
+		11 : 1
+	action north
+		2 : 1
+	action south
+		31 : 1
+	action east
+		32 : 1
+	action west
+		11 : 1
+state 12 {3}
+	action r1sense
+		12 : 0.5
+		33 : 0.5
+	action r2sense
+		12 : 1
+	action north
+		12 : 1
+	action south
+		32 : 1
+	action east
+		34 : 1
+	action west
+		2 : 1
+state 13 {16}
+	action r1sense
+		3 : 0.5
+		13 : 0.5
+	action r2sense
+		13 : 0.5
+		35 : 0.5
+	action north
+		3 : 1
+	action south
+		15 : 1
+	action east
+		16 : 1
+	action west
+		3 : 1
+state 14 {8}
+	action r1sense
+		14 : 0.5
+		35 : 0.5
+	action r2sense
+		3 : 0.5
+		14 : 0.5
+	action north
+		3 : 1
+	action south
+		15 : 1
+	action east
+		16 : 1
+	action west
+		3 : 1
+state 15 {3}
+	action r1sense
+		15 : 0.5
+		36 : 0.5
+	action r2sense
+		37 : 1
+	action north
+		3 : 1
+	action south
+		38 : 1
+	action east
+		39 : 1
+	action west
+		15 : 1
+state 16 {3}
+	action r1sense
+		16 : 0.5
+		40 : 0.5
+	action r2sense
+		41 : 1
+	action north
+		16 : 1
+	action south
+		39 : 1
+	action east
+		42 : 1
+	action west
+		3 : 1
+state 17 {16}
+	action r1sense
+		4 : 0.5
+		17 : 0.5
+	action r2sense
+		17 : 0.5
+		43 : 0.5
+	action north
+		4 : 1
+	action south
+		19 : 1
+	action east
+		20 : 1
+	action west
+		4 : 1
+state 18 {8}
+	action r1sense
+		18 : 0.5
+		43 : 0.5
+	action r2sense
+		4 : 0.5
+		18 : 0.5
+	action north
+		4 : 1
+	action south
+		19 : 1
+	action east
+		20 : 1
+	action west
+		4 : 1
+state 19 {3}
+	action r1sense
+		19 : 0.5
+		44 : 0.5
+	action r2sense
+		19 : 1
+	action north
+		4 : 1
+	action south
+		45 : 1
+	action east
+		46 : 1
+	action west
+		19 : 1
+state 20 {3}
+	action r1sense
+		20 : 0.5
+		47 : 0.5
+	action r2sense
+		20 : 1
+	action north
+		20 : 1
+	action south
+		46 : 1
+	action east
+		48 : 1
+	action west
+		4 : 1
+state 21 {32}
+	action r1sense
+		6 : 0.5
+		21 : 0.5
+	action r2sense
+		5 : 0.5
+		21 : 0.5
+	action north
+		1 : 1
+	action south
+		7 : 1
+	action east
+		8 : 1
+	action west
+		1 : 1
+state 22 {23}
+	action r1sense
+		7 : 0.5
+		22 : 0.5
+	action r2sense
+		49 : 1
+	action north
+		1 : 1
+	action south
+		24 : 1
+	action east
+		25 : 1
+	action west
+		7 : 1
+state 23 {6}
+	action r1sense
+		23 : 0.5
+		49 : 0.5
+	action r2sense
+		23 : 1
+	action north
+		1 : 1
+	action south
+		24 : 1
+	action east
+		25 : 1
+	action west
+		7 : 1
+state 24 {9}
+	action r1sense
+		50 : 1
+	action r2sense
+		24 : 0.5
+		51 : 0.5
+	action north
+		7 : 1
+	action south
+		52 : 1
+	action east
+		53 : 1
+	action west
+		24 : 1
+state 25 {13}
+	action r1sense
+		54 : 1
+	action r2sample
+		55 : 1
+	action r2sense
+		56 : 1
+	action north
+		8 : 1
+	action south
+		53 : 1
+	action east
+		57 : 1
+	action west
+		7 : 1
+state 26 {23}
+	action r1sense
+		8 : 0.5
+		26 : 0.5
+	action r2sense
+		58 : 1
+	action north
+		8 : 1
+	action south
+		25 : 1
+	action east
+		28 : 1
+	action west
+		1 : 1
+state 27 {6}
+	action r1sense
+		27 : 0.5
+		58 : 0.5
+	action r2sense
+		27 : 1
+	action north
+		8 : 1
+	action south
+		25 : 1
+	action east
+		28 : 1
+	action west
+		1 : 1
+state 28 {30}
+	action r1sense
+		28 : 0.5
+		59 : 0.5
+	action r2sense
+		28 : 0.5
+		60 : 0.5
+	action north
+		28 : 1
+	action south
+		57 : 1
+	action east
+		61 : 1
+	action west
+		8 : 1
+state 29 {32}
+	action r1sense
+		10 : 0.5
+		29 : 0.5
+	action r2sense
+		9 : 0.5
+		29 : 0.5
+	action north
+		2 : 1
+	action south
+		11 : 1
+	action east
+		12 : 1
+	action west
+		2 : 1
+state 30 {23}
+	action r1sense
+		11 : 0.5
+		30 : 0.5
+	action r2sense
+		30 : 1
+	action north
+		2 : 1
+	action south
+		31 : 1
+	action east
+		32 : 1
+	action west
+		11 : 1
+state 31 {9}
+	action r1sense
+		62 : 1
+	action r2sense
+		31 : 0.5
+		63 : 0.5
+	action north
+		11 : 1
+	action south
+		64 : 1
+	action east
+		65 : 1
+	action west
+		31 : 1
+state 32 {25} bad
+	action north
+		12 : 1
+	action south
+		65 : 1
+	action east
+		66 : 1
+	action west
+		11 : 1
+state 33 {23}
+	action r1sense
+		12 : 0.5
+		33 : 0.5
+	action r2sense
+		33 : 1
+	action north
+		12 : 1
+	action south
+		32 : 1
+	action east
+		34 : 1
+	action west
+		2 : 1
+state 34 {30}
+	action r1sense
+		34 : 0.5
+		67 : 0.5
+	action r2sense
+		34 : 0.5
+		68 : 0.5
+	action north
+		34 : 1
+	action south
+		66 : 1
+	action east
+		69 : 1
+	action west
+		12 : 1
+state 35 {32}
+	action r1sense
+		14 : 0.5
+		35 : 0.5
+	action r2sense
+		13 : 0.5
+		35 : 0.5
+	action north
+		3 : 1
+	action south
+		15 : 1
+	action east
+		16 : 1
+	action west
+		3 : 1
+state 36 {23}
+	action r1sense
+		15 : 0.5
+		36 : 0.5
+	action r2sense
+		70 : 1
+	action north
+		3 : 1
+	action south
+		38 : 1
+	action east
+		39 : 1
+	action west
+		15 : 1
+state 37 {6}
+	action r1sense
+		37 : 0.5
+		70 : 0.5
+	action r2sense
+		37 : 1
+	action north
+		3 : 1
+	action south
+		38 : 1
+	action east
+		39 : 1
+	action west
+		15 : 1
+state 38 {9}
+	action r1sense
+		38 : 1
+	action r2sense
+		38 : 0.5
+		71 : 0.5
+	action north
+		15 : 1
+	action south
+		72 : 1
+	action east
+		73 : 1
+	action west
+		38 : 1
+state 39 {13}
+	action r1sense
+		39 : 1
+	action r2sample
+		74 : 1
+	action r2sense
+		75 : 1
+	action north
+		16 : 1
+	action south
+		73 : 1
+	action east
+		76 : 1
+	action west
+		15 : 1
+state 40 {23}
+	action r1sense
+		16 : 0.5
+		40 : 0.5
+	action r2sense
+		77 : 1
+	action north
+		16 : 1
+	action south
+		39 : 1
+	action east
+		42 : 1
+	action west
+		3 : 1
+state 41 {6}
+	action r1sense
+		41 : 0.5
+		77 : 0.5
+	action r2sense
+		41 : 1
+	action north
+		16 : 1
+	action south
+		39 : 1
+	action east
+		42 : 1
+	action west
+		3 : 1
+state 42 {30}
+	action r1sense
+		42 : 0.5
+		78 : 0.5
+	action r2sense
+		42 : 0.5
+		79 : 0.5
+	action north
+		42 : 1
+	action south
+		76 : 1
+	action east
+		80 : 1
+	action west
+		16 : 1
+state 43 {32}
+	action r1sense
+		18 : 0.5
+		43 : 0.5
+	action r2sense
+		17 : 0.5
+		43 : 0.5
+	action north
+		4 : 1
+	action south
+		19 : 1
+	action east
+		20 : 1
+	action west
+		4 : 1
+state 44 {23}
+	action r1sense
+		19 : 0.5
+		44 : 0.5
+	action r2sense
+		44 : 1
+	action north
+		4 : 1
+	action south
+		45 : 1
+	action east
+		46 : 1
+	action west
+		19 : 1
+state 45 {9}
+	action r1sense
+		45 : 1
+	action r2sense
+		45 : 0.5
+		81 : 0.5
+	action north
+		19 : 1
+	action south
+		82 : 1
+	action east
+		83 : 1
+	action west
+		45 : 1
+state 46 {25} bad
+	action north
+		20 : 1
+	action south
+		83 : 1
+	action east
+		84 : 1
+	action west
+		19 : 1
+state 47 {23}
+	action r1sense
+		20 : 0.5
+		47 : 0.5
+	action r2sense
+		47 : 1
+	action north
+		20 : 1
+	action south
+		46 : 1
+	action east
+		48 : 1
+	action west
+		4 : 1
+state 48 {30}
+	action r1sense
+		48 : 0.5
+		85 : 0.5
+	action r2sense
+		48 : 0.5
+		86 : 0.5
+	action north
+		48 : 1
+	action south
+		84 : 1
+	action east
+		87 : 1
+	action west
+		20 : 1
+state 49 {38}
+	action r1sense
+		23 : 0.5
+		49 : 0.5
+	action r2sense
+		49 : 1
+	action north
+		1 : 1
+	action south
+		24 : 1
+	action east
+		25 : 1
+	action west
+		7 : 1
+state 50 {39}
+	action r1sense
+		50 : 1
+	action r2sense
+		50 : 0.5
+		88 : 0.5
+	action north
+		7 : 1
+	action south
+		52 : 1
+	action east
+		53 : 1
+	action west
+		24 : 1
+state 51 {31}
+	action r1sense
+		88 : 1
+	action r2sense
+		24 : 0.5
+		51 : 0.5
+	action north
+		7 : 1
+	action south
+		52 : 1
+	action east
+		53 : 1
+	action west
+		24 : 1
+state 52 {30}
+	action r1sense
+		52 : 0.5
+		89 : 0.5
+	action r2sense
+		52 : 0.5
+		90 : 0.5
+	action north
+		24 : 1
+	action south
+		52 : 1
+	action east
+		91 : 1
+	action west
+		52 : 1
+state 53 {47}
+	action r1sample
+		92 : 1
+	action r1sense
+		93 : 1
+	action r2sense
+		94 : 1
+	action north
+		25 : 1
+	action south
+		91 : 1
+	action east
+		95 : 1
+	action west
+		24 : 1
+state 54 {34}
+	action r1sense
+		54 : 1
+	action r2sample
+		96 : 1
+	action r2sense
+		97 : 1
+	action north
+		8 : 1
+	action south
+		53 : 1
+	action east
+		57 : 1
+	action west
+		7 : 1
+state 55 {33}
+	action r1sense
+		96 : 1
+	action r2sample
+		25 : 1
+	action north
+		98 : 1
+	action south
+		99 : 1
+	action east
+		100 : 1
+	action west
+		101 : 1
+state 56 {10}
+	action r1sense
+		97 : 1
+	action r2sample
+		102 : 1
+	action r2sense
+		56 : 1
+	action north
+		8 : 1
+	action south
+		53 : 1
+	action east
+		57 : 1
+	action west
+		7 : 1
+state 57 {3}
+	action r1sense
+		57 : 0.5
+		103 : 0.5
+	action r2sense
+		104 : 1
+	action north
+		28 : 1
+	action south
+		95 : 1
+	action east
+		105 : 1
+	action west
+		25 : 1
+state 58 {38}
+	action r1sense
+		27 : 0.5
+		58 : 0.5
+	action r2sense
+		58 : 1
+	action north
+		8 : 1
+	action south
+		25 : 1
+	action east
+		28 : 1
+	action west
+		1 : 1
+state 59 {16}
+	action r1sense
+		28 : 0.5
+		59 : 0.5
+	action r2sense
+		59 : 0.5
+		106 : 0.5
+	action north
+		28 : 1
+	action south
+		57 : 1
+	action east
+		61 : 1
+	action west
+		8 : 1
+state 60 {8}
+	action r1sense
+		60 : 0.5
+		106 : 0.5
+	action r2sense
+		28 : 0.5
+		60 : 0.5
+	action north
+		28 : 1
+	action south
+		57 : 1
+	action east
+		61 : 1
+	action west
+		8 : 1
+state 61 {36}
+	action finish
+		107 : 1
+	action north
+		61 : 1
+	action south
+		105 : 1
+	action east
+		61 : 1
+	action west
+		28 : 1
+state 62 {39}
+	action r1sense
+		62 : 1
+	action r2sense
+		62 : 0.5
+		108 : 0.5
+	action north
+		11 : 1
+	action south
+		64 : 1
+	action east
+		65 : 1
+	action west
+		31 : 1
+state 63 {31}
+	action r1sense
+		108 : 1
+	action r2sense
+		31 : 0.5
+		63 : 0.5
+	action north
+		11 : 1
+	action south
+		64 : 1
+	action east
+		65 : 1
+	action west
+		31 : 1
+state 64 {30}
+	action r1sense
+		64 : 0.5
+		109 : 0.5
+	action r2sense
+		64 : 0.5
+		110 : 0.5
+	action north
+		31 : 1
+	action south
+		64 : 1
+	action east
+		111 : 1
+	action west
+		64 : 1
+state 65 {47}
+	action r1sample
+		112 : 1
+	action r1sense
+		113 : 1
+	action r2sense
+		65 : 1
+	action north
+		32 : 1
+	action south
+		111 : 1
+	action east
+		114 : 1
+	action west
+		31 : 1
+state 66 {3}
+	action r1sense
+		66 : 0.5
+		115 : 0.5
+	action r2sense
+		66 : 1
+	action north
+		34 : 1
+	action south
+		114 : 1
+	action east
+		116 : 1
+	action west
+		32 : 1
+state 67 {16}
+	action r1sense
+		34 : 0.5
+		67 : 0.5
+	action r2sense
+		67 : 0.5
+		117 : 0.5
+	action north
+		34 : 1
+	action south
+		66 : 1
+	action east
+		69 : 1
+	action west
+		12 : 1
+state 68 {8}
+	action r1sense
+		68 : 0.5
+		117 : 0.5
+	action r2sense
+		34 : 0.5
+		68 : 0.5
+	action north
+		34 : 1
+	action south
+		66 : 1
+	action east
+		69 : 1
+	action west
+		12 : 1
+state 69 {36}
+	action finish
+		118 : 1
+	action north
+		69 : 1
+	action south
+		116 : 1
+	action east
+		69 : 1
+	action west
+		34 : 1
+state 70 {38}
+	action r1sense
+		37 : 0.5
+		70 : 0.5
+	action r2sense
+		70 : 1
+	action north
+		3 : 1
+	action south
+		38 : 1
+	action east
+		39 : 1
+	action west
+		15 : 1
+state 71 {31}
+	action r1sense
+		71 : 1
+	action r2sense
+		38 : 0.5
+		71 : 0.5
+	action north
+		15 : 1
+	action south
+		72 : 1
+	action east
+		73 : 1
+	action west
+		38 : 1
+state 72 {30}
+	action r1sense
+		72 : 0.5
+		119 : 0.5
+	action r2sense
+		72 : 0.5
+		120 : 0.5
+	action north
+		38 : 1
+	action south
+		72 : 1
+	action east
+		121 : 1
+	action west
+		72 : 1
+state 73 {42} bad
+	action r2sense
+		122 : 1
+	action north
+		39 : 1
+	action south
+		121 : 1
+	action east
+		123 : 1
+	action west
+		38 : 1
+state 74 {33}
+	action r1sense
+		74 : 1
+	action r2sample
+		39 : 1
+	action north
+		124 : 1
+	action south
+		125 : 1
+	action east
+		126 : 1
+	action west
+		127 : 1
+state 75 {10}
+	action r1sense
+		75 : 1
+	action r2sample
+		128 : 1
+	action r2sense
+		75 : 1
+	action north
+		16 : 1
+	action south
+		73 : 1
+	action east
+		76 : 1
+	action west
+		15 : 1
+state 76 {3}
+	action r1sense
+		76 : 0.5
+		129 : 0.5
+	action r2sense
+		130 : 1
+	action north
+		42 : 1
+	action south
+		123 : 1
+	action east
+		131 : 1
+	action west
+		39 : 1
+state 77 {38}
+	action r1sense
+		41 : 0.5
+		77 : 0.5
+	action r2sense
+		77 : 1
+	action north
+		16 : 1
+	action south
+		39 : 1
+	action east
+		42 : 1
+	action west
+		3 : 1
+state 78 {16}
+	action r1sense
+		42 : 0.5
+		78 : 0.5
+	action r2sense
+		78 : 0.5
+		132 : 0.5
+	action north
+		42 : 1
+	action south
+		76 : 1
+	action east
+		80 : 1
+	action west
+		16 : 1
+state 79 {8}
+	action r1sense
+		79 : 0.5
+		132 : 0.5
+	action r2sense
+		42 : 0.5
+		79 : 0.5
+	action north
+		42 : 1
+	action south
+		76 : 1
+	action east
+		80 : 1
+	action west
+		16 : 1
+state 80 {36}
+	action finish
+		133 : 1
+	action north
+		80 : 1
+	action south
+		131 : 1
+	action east
+		80 : 1
+	action west
+		42 : 1
+state 81 {31}
+	action r1sense
+		81 : 1
+	action r2sense
+		45 : 0.5
+		81 : 0.5
+	action north
+		19 : 1
+	action south
+		82 : 1
+	action east
+		83 : 1
+	action west
+		45 : 1
+state 82 {30}
+	action r1sense
+		82 : 0.5
+		134 : 0.5
+	action r2sense
+		82 : 0.5
+		135 : 0.5
+	action north
+		45 : 1
+	action south
+		82 : 1
+	action east
+		136 : 1
+	action west
+		82 : 1
+state 83 {42} bad
+	action r2sense
+		83 : 1
+	action north
+		46 : 1
+	action south
+		136 : 1
+	action east
+		137 : 1
+	action west
+		45 : 1
+state 84 {3}
+	action r1sense
+		84 : 0.5
+		138 : 0.5
+	action r2sense
+		84 : 1
+	action north
+		48 : 1
+	action south
+		137 : 1
+	action east
+		139 : 1
+	action west
+		46 : 1
+state 85 {16}
+	action r1sense
+		48 : 0.5
+		85 : 0.5
+	action r2sense
+		85 : 0.5
+		140 : 0.5
+	action north
+		48 : 1
+	action south
+		84 : 1
+	action east
+		87 : 1
+	action west
+		20 : 1
+state 86 {8}
+	action r1sense
+		86 : 0.5
+		140 : 0.5
+	action r2sense
+		48 : 0.5
+		86 : 0.5
+	action north
+		48 : 1
+	action south
+		84 : 1
+	action east
+		87 : 1
+	action west
+		20 : 1
+state 87 {36}
+	action finish
+		141 : 1
+	action north
+		87 : 1
+	action south
+		139 : 1
+	action east
+		87 : 1
+	action west
+		48 : 1
+state 88 {15}
+	action r1sense
+		88 : 1
+	action r2sense
+		50 : 0.5
+		88 : 0.5
+	action north
+		7 : 1
+	action south
+		52 : 1
+	action east
+		53 : 1
+	action west
+		24 : 1
+state 89 {16}
+	action r1sense
+		52 : 0.5
+		89 : 0.5
+	action r2sense
+		89 : 0.5
+		142 : 0.5
+	action north
+		24 : 1
+	action south
+		52 : 1
+	action east
+		91 : 1
+	action west
+		52 : 1
+state 90 {8}
+	action r1sense
+		90 : 0.5
+		142 : 0.5
+	action r2sense
+		52 : 0.5
+		90 : 0.5
+	action north
+		24 : 1
+	action south
+		52 : 1
+	action east
+		91 : 1
+	action west
+		52 : 1
+state 91 {9}
+	action r1sense
+		143 : 1
+	action r2sense
+		91 : 0.5
+		144 : 0.5
+	action north
+		53 : 1
+	action south
+		91 : 1
+	action east
+		145 : 1
+	action west
+		52 : 1
+state 92 {64}
+	action r1sample
+		53 : 1
+	action r2sense
+		146 : 1
+	action north
+		147 : 1
+	action south
+		148 : 1
+	action east
+		149 : 1
+	action west
+		150 : 1
+state 93 {0}
+	action r1sample
+		151 : 1
+	action r1sense
+		93 : 1
+	action r2sense
+		152 : 1
+	action north
+		25 : 1
+	action south
+		91 : 1
+	action east
+		95 : 1
+	action west
+		24 : 1
+state 94 {63}
+	action r1sample
+		146 : 1
+	action r1sense
+		152 : 1
+	action r2sense
+		94 : 1
+	action north
+		25 : 1
+	action south
+		91 : 1
+	action east
+		95 : 1
+	action west
+		24 : 1
+state 95 {9}
+	action r1sense
+		153 : 1
+	action r2sense
+		95 : 0.5
+		154 : 0.5
+	action north
+		57 : 1
+	action south
+		145 : 1
+	action east
+		155 : 1
+	action west
+		53 : 1
+state 96 {2}
+	action r1sense
+		96 : 1
+	action r2sample
+		54 : 1
+	action north
+		98 : 1
+	action south
+		99 : 1
+	action east
+		100 : 1
+	action west
+		101 : 1
+state 97 {62}
+	action r1sense
+		97 : 1
+	action r2sample
+		156 : 1
+	action r2sense
+		97 : 1
+	action north
+		8 : 1
+	action south
+		53 : 1
+	action east
+		57 : 1
+	action west
+		7 : 1
+state 98 {46}
+	action r1sense
+		98 : 0.5
+		157 : 0.5
+	action north
+		98 : 1
+	action south
+		55 : 1
+	action east
+		158 : 1
+	action west
+		159 : 1
+state 99 {57}
+	action r1sample
+		160 : 1
+	action r1sense
+		161 : 1
+	action north
+		55 : 1
+	action south
+		162 : 1
+	action east
+		163 : 1
+	action west
+		164 : 1
+state 100 {46}
+	action r1sense
+		100 : 0.5
+		165 : 0.5
+	action north
+		158 : 1
+	action south
+		163 : 1
+	action east
+		166 : 1
+	action west
+		55 : 1
+state 101 {46}
+	action r1sense
+		101 : 0.5
+		167 : 0.5
+	action north
+		159 : 1
+	action south
+		164 : 1
+	action east
+		55 : 1
+	action west
+		101 : 1
+state 102 {58}
+	action r1sense
+		156 : 1
+	action r2sample
+		56 : 1
+	action north
+		98 : 1
+	action south
+		99 : 1
+	action east
+		100 : 1
+	action west
+		101 : 1
+state 103 {23}
+	action r1sense
+		57 : 0.5
+		103 : 0.5
+	action r2sense
+		168 : 1
+	action north
+		28 : 1
+	action south
+		95 : 1
+	action east
+		105 : 1
+	action west
+		25 : 1
+state 104 {6}
+	action r1sense
+		104 : 0.5
+		168 : 0.5
+	action r2sense
+		104 : 1
+	action north
+		28 : 1
+	action south
+		95 : 1
+	action east
+		105 : 1
+	action west
+		25 : 1
+state 105 {36}
+	action finish
+		169 : 1
+	action north
+		61 : 1
+	action south
+		155 : 1
+	action east
+		105 : 1
+	action west
+		57 : 1
+state 106 {32}
+	action r1sense
+		60 : 0.5
+		106 : 0.5
+	action r2sense
+		59 : 0.5
+		106 : 0.5
+	action north
+		28 : 1
+	action south
+		57 : 1
+	action east
+		61 : 1
+	action west
+		8 : 1
+state 107 {7}
+	action finish
+		107 : 1
+state 108 {15}
+	action r1sense
+		108 : 1
+	action r2sense
+		62 : 0.5
+		108 : 0.5
+	action north
+		11 : 1
+	action south
+		64 : 1
+	action east
+		65 : 1
+	action west
+		31 : 1
+state 109 {16}
+	action r1sense
+		64 : 0.5
+		109 : 0.5
+	action r2sense
+		109 : 0.5
+		170 : 0.5
+	action north
+		31 : 1
+	action south
+		64 : 1
+	action east
+		111 : 1
+	action west
+		64 : 1
+state 110 {8}
+	action r1sense
+		110 : 0.5
+		170 : 0.5
+	action r2sense
+		64 : 0.5
+		110 : 0.5
+	action north
+		31 : 1
+	action south
+		64 : 1
+	action east
+		111 : 1
+	action west
+		64 : 1
+state 111 {9}
+	action r1sense
+		171 : 1
+	action r2sense
+		111 : 0.5
+		172 : 0.5
+	action north
+		65 : 1
+	action south
+		111 : 1
+	action east
+		173 : 1
+	action west
+		64 : 1
+state 112 {64}
+	action r1sample
+		65 : 1
+	action r2sense
+		112 : 1
+	action north
+		174 : 1
+	action south
+		175 : 1
+	action east
+		176 : 1
+	action west
+		177 : 1
+state 113 {0}
+	action r1sample
+		178 : 1
+	action r1sense
+		113 : 1
+	action r2sense
+		113 : 1
+	action north
+		32 : 1
+	action south
+		111 : 1
+	action east
+		114 : 1
+	action west
+		31 : 1
+state 114 {9}
+	action r1sense
+		179 : 1
+	action r2sense
+		114 : 0.5
+		180 : 0.5
+	action north
+		66 : 1
+	action south
+		173 : 1
+	action east
+		181 : 1
+	action west
+		65 : 1
+state 115 {23}
+	action r1sense
+		66 : 0.5
+		115 : 0.5
+	action r2sense
+		115 : 1
+	action north
+		34 : 1
+	action south
+		114 : 1
+	action east
+		116 : 1
+	action west
+		32 : 1
+state 116 {36}
+	action finish
+		182 : 1
+	action north
+		69 : 1
+	action south
+		181 : 1
+	action east
+		116 : 1
+	action west
+		66 : 1
+state 117 {32}
+	action r1sense
+		68 : 0.5
+		117 : 0.5
+	action r2sense
+		67 : 0.5
+		117 : 0.5
+	action north
+		34 : 1
+	action south
+		66 : 1
+	action east
+		69 : 1
+	action west
+		12 : 1
+state 118 {7}
+	action finish
+		118 : 1
+state 119 {16}
+	action r1sense
+		72 : 0.5
+		119 : 0.5
+	action r2sense
+		119 : 0.5
+		183 : 0.5
+	action north
+		38 : 1
+	action south
+		72 : 1
+	action east
+		121 : 1
+	action west
+		72 : 1
+state 120 {8}
+	action r1sense
+		120 : 0.5
+		183 : 0.5
+	action r2sense
+		72 : 0.5
+		120 : 0.5
+	action north
+		38 : 1
+	action south
+		72 : 1
+	action east
+		121 : 1
+	action west
+		72 : 1
+state 121 {9}
+	action r1sense
+		121 : 1
+	action r2sense
+		121 : 0.5
+		184 : 0.5
+	action north
+		73 : 1
+	action south
+		121 : 1
+	action east
+		185 : 1
+	action west
+		72 : 1
+state 122 {53} bad
+	action r2sense
+		122 : 1
+	action north
+		39 : 1
+	action south
+		121 : 1
+	action east
+		123 : 1
+	action west
+		38 : 1
+state 123 {9}
+	action r1sense
+		123 : 1
+	action r2sense
+		123 : 0.5
+		186 : 0.5
+	action north
+		76 : 1
+	action south
+		185 : 1
+	action east
+		187 : 1
+	action west
+		73 : 1
+state 124 {46}
+	action r1sense
+		124 : 0.5
+		188 : 0.5
+	action north
+		124 : 1
+	action south
+		74 : 1
+	action east
+		189 : 1
+	action west
+		190 : 1
+state 125 {1} bad
+	action north
+		74 : 1
+	action south
+		191 : 1
+	action east
+		192 : 1
+	action west
+		193 : 1
+state 126 {46}
+	action r1sense
+		126 : 0.5
+		194 : 0.5
+	action north
+		189 : 1
+	action south
+		192 : 1
+	action east
+		195 : 1
+	action west
+		74 : 1
+state 127 {46}
+	action r1sense
+		127 : 0.5
+		196 : 0.5
+	action north
+		190 : 1
+	action south
+		193 : 1
+	action east
+		74 : 1
+	action west
+		127 : 1
+state 128 {58}
+	action r1sense
+		128 : 1
+	action r2sample
+		75 : 1
+	action north
+		124 : 1
+	action south
+		125 : 1
+	action east
+		126 : 1
+	action west
+		127 : 1
+state 129 {23}
+	action r1sense
+		76 : 0.5
+		129 : 0.5
+	action r2sense
+		197 : 1
+	action north
+		42 : 1
+	action south
+		123 : 1
+	action east
+		131 : 1
+	action west
+		39 : 1
+state 130 {6}
+	action r1sense
+		130 : 0.5
+		197 : 0.5
+	action r2sense
+		130 : 1
+	action north
+		42 : 1
+	action south
+		123 : 1
+	action east
+		131 : 1
+	action west
+		39 : 1
+state 131 {36}
+	action finish
+		198 : 1
+	action north
+		80 : 1
+	action south
+		187 : 1
+	action east
+		131 : 1
+	action west
+		76 : 1
+state 132 {32}
+	action r1sense
+		79 : 0.5
+		132 : 0.5
+	action r2sense
+		78 : 0.5
+		132 : 0.5
+	action north
+		42 : 1
+	action south
+		76 : 1
+	action east
+		80 : 1
+	action west
+		16 : 1
+state 133 {7}
+	action finish
+		133 : 1
+state 134 {16}
+	action r1sense
+		82 : 0.5
+		134 : 0.5
+	action r2sense
+		134 : 0.5
+		199 : 0.5
+	action north
+		45 : 1
+	action south
+		82 : 1
+	action east
+		136 : 1
+	action west
+		82 : 1
+state 135 {8}
+	action r1sense
+		135 : 0.5
+		199 : 0.5
+	action r2sense
+		82 : 0.5
+		135 : 0.5
+	action north
+		45 : 1
+	action south
+		82 : 1
+	action east
+		136 : 1
+	action west
+		82 : 1
+state 136 {9}
+	action r1sense
+		136 : 1
+	action r2sense
+		136 : 0.5
+		200 : 0.5
+	action north
+		83 : 1
+	action south
+		136 : 1
+	action east
+		201 : 1
+	action west
+		82 : 1
+state 137 {9}
+	action r1sense
+		137 : 1
+	action r2sense
+		137 : 0.5
+		202 : 0.5
+	action north
+		84 : 1
+	action south
+		201 : 1
+	action east
+		203 : 1
+	action west
+		83 : 1
+state 138 {23}
+	action r1sense
+		84 : 0.5
+		138 : 0.5
+	action r2sense
+		138 : 1
+	action north
+		48 : 1
+	action south
+		137 : 1
+	action east
+		139 : 1
+	action west
+		46 : 1
+state 139 {36}
+	action finish
+		204 : 1
+	action north
+		87 : 1
+	action south
+		203 : 1
+	action east
+		139 : 1
+	action west
+		84 : 1
+state 140 {32}
+	action r1sense
+		86 : 0.5
+		140 : 0.5
+	action r2sense
+		85 : 0.5
+		140 : 0.5
+	action north
+		48 : 1
+	action south
+		84 : 1
+	action east
+		87 : 1
+	action west
+		20 : 1
+state 141 {27} goal
+	action finish
+		141 : 1
+state 142 {32}
+	action r1sense
+		90 : 0.5
+		142 : 0.5
+	action r2sense
+		89 : 0.5
+		142 : 0.5
+	action north
+		24 : 1
+	action south
+		52 : 1
+	action east
+		91 : 1
+	action west
+		52 : 1
+state 143 {39}
+	action r1sense
+		143 : 1
+	action r2sense
+		143 : 0.5
+		205 : 0.5
+	action north
+		53 : 1
+	action south
+		91 : 1
+	action east
+		145 : 1
+	action west
+		52 : 1
+state 144 {31}
+	action r1sense
+		205 : 1
+	action r2sense
+		91 : 0.5
+		144 : 0.5
+	action north
+		53 : 1
+	action south
+		91 : 1
+	action east
+		145 : 1
+	action west
+		52 : 1
+state 145 {30}
+	action r1sense
+		145 : 0.5
+		206 : 0.5
+	action r2sense
+		145 : 0.5
+		207 : 0.5
+	action north
+		95 : 1
+	action south
+		145 : 1
+	action east
+		208 : 1
+	action west
+		91 : 1
+state 146 {44}
+	action r1sample
+		94 : 1
+	action r2sense
+		146 : 1
+	action north
+		147 : 1
+	action south
+		148 : 1
+	action east
+		149 : 1
+	action west
+		150 : 1
+state 147 {61}
+	action r2sample
+		209 : 1
+	action r2sense
+		210 : 1
+	action north
+		211 : 1
+	action south
+		92 : 1
+	action east
+		212 : 1
+	action west
+		213 : 1
+state 148 {24}
+	action r2sense
+		148 : 0.5
+		214 : 0.5
+	action north
+		92 : 1
+	action south
+		148 : 1
+	action east
+		215 : 1
+	action west
+		216 : 1
+state 149 {24}
+	action r2sense
+		149 : 0.5
+		217 : 0.5
+	action north
+		212 : 1
+	action south
+		215 : 1
+	action east
+		218 : 1
+	action west
+		92 : 1
+state 150 {24}
+	action r2sense
+		150 : 0.5
+		219 : 0.5
+	action north
+		213 : 1
+	action south
+		216 : 1
+	action east
+		92 : 1
+	action west
+		150 : 1
+state 151 {22}
+	action r1sample
+		93 : 1
+	action r2sense
+		220 : 1
+	action north
+		147 : 1
+	action south
+		148 : 1
+	action east
+		149 : 1
+	action west
+		150 : 1
+state 152 {59}
+	action r1sample
+		220 : 1
+	action r1sense
+		152 : 1
+	action r2sense
+		152 : 1
+	action north
+		25 : 1
+	action south
+		91 : 1
+	action east
+		95 : 1
+	action west
+		24 : 1
+state 153 {39}
+	action r1sense
+		153 : 1
+	action r2sense
+		153 : 0.5
+		221 : 0.5
+	action north
+		57 : 1
+	action south
+		145 : 1
+	action east
+		155 : 1
+	action west
+		53 : 1
+state 154 {31}
+	action r1sense
+		221 : 1
+	action r2sense
+		95 : 0.5
+		154 : 0.5
+	action north
+		57 : 1
+	action south
+		145 : 1
+	action east
+		155 : 1
+	action west
+		53 : 1
+state 155 {36}
+	action finish
+		222 : 1
+	action north
+		105 : 1
+	action south
+		208 : 1
+	action east
+		155 : 1
+	action west
+		95 : 1
+state 156 {43}
+	action r1sense
+		156 : 1
+	action r2sample
+		97 : 1
+	action north
+		98 : 1
+	action south
+		99 : 1
+	action east
+		100 : 1
+	action west
+		101 : 1
+state 157 {12}
+	action r1sense
+		98 : 0.5
+		157 : 0.5
+	action north
+		98 : 1
+	action south
+		55 : 1
+	action east
+		158 : 1
+	action west
+		159 : 1
+state 158 {17}
+	action r1sense
+		158 : 0.5
+		223 : 0.5
+	action north
+		158 : 1
+	action south
+		100 : 1
+	action east
+		224 : 1
+	action west
+		98 : 1
+state 159 {17}
+	action r1sense
+		159 : 0.5
+		225 : 0.5
+	action north
+		159 : 1
+	action south
+		101 : 1
+	action east
+		98 : 1
+	action west
+		159 : 1
+state 160 {11}
+	action r1sample
+		99 : 1
+	action north
+		209 : 1
+	action south
+		226 : 1
+	action east
+		227 : 1
+	action west
+		228 : 1
+state 161 {55}
+	action r1sample
+		229 : 1
+	action r1sense
+		161 : 1
+	action north
+		55 : 1
+	action south
+		162 : 1
+	action east
+		163 : 1
+	action west
+		164 : 1
+state 162 {29}
+	action r1sense
+		230 : 1
+	action north
+		99 : 1
+	action south
+		162 : 1
+	action east
+		231 : 1
+	action west
+		232 : 1
+state 163 {29}
+	action r1sense
+		233 : 1
+	action north
+		100 : 1
+	action south
+		231 : 1
+	action east
+		234 : 1
+	action west
+		99 : 1
+state 164 {29}
+	action r1sense
+		235 : 1
+	action north
+		101 : 1
+	action south
+		232 : 1
+	action east
+		99 : 1
+	action west
+		164 : 1
+state 165 {12}
+	action r1sense
+		100 : 0.5
+		165 : 0.5
+	action north
+		158 : 1
+	action south
+		163 : 1
+	action east
+		166 : 1
+	action west
+		55 : 1
+state 166 {41}
+	action finish
+		236 : 1
+	action north
+		224 : 1
+	action south
+		234 : 1
+	action east
+		166 : 1
+	action west
+		100 : 1
+state 167 {12}
+	action r1sense
+		101 : 0.5
+		167 : 0.5
+	action north
+		159 : 1
+	action south
+		164 : 1
+	action east
+		55 : 1
+	action west
+		101 : 1
+state 168 {38}
+	action r1sense
+		104 : 0.5
+		168 : 0.5
+	action r2sense
+		168 : 1
+	action north
+		28 : 1
+	action south
+		95 : 1
+	action east
+		105 : 1
+	action west
+		25 : 1
+state 169 {7}
+	action finish
+		169 : 1
+state 170 {32}
+	action r1sense
+		110 : 0.5
+		170 : 0.5
+	action r2sense
+		109 : 0.5
+		170 : 0.5
+	action north
+		31 : 1
+	action south
+		64 : 1
+	action east
+		111 : 1
+	action west
+		64 : 1
+state 171 {39}
+	action r1sense
+		171 : 1
+	action r2sense
+		171 : 0.5
+		237 : 0.5
+	action north
+		65 : 1
+	action south
+		111 : 1
+	action east
+		173 : 1
+	action west
+		64 : 1
+state 172 {31}
+	action r1sense
+		237 : 1
+	action r2sense
+		111 : 0.5
+		172 : 0.5
+	action north
+		65 : 1
+	action south
+		111 : 1
+	action east
+		173 : 1
+	action west
+		64 : 1
+state 173 {30}
+	action r1sense
+		173 : 0.5
+		238 : 0.5
+	action r2sense
+		173 : 0.5
+		239 : 0.5
+	action north
+		114 : 1
+	action south
+		173 : 1
+	action east
+		240 : 1
+	action west
+		111 : 1
+state 174 {51} bad
+	action north
+		241 : 1
+	action south
+		112 : 1
+	action east
+		242 : 1
+	action west
+		243 : 1
+state 175 {24}
+	action r2sense
+		175 : 0.5
+		244 : 0.5
+	action north
+		112 : 1
+	action south
+		175 : 1
+	action east
+		245 : 1
+	action west
+		246 : 1
+state 176 {24}
+	action r2sense
+		176 : 0.5
+		247 : 0.5
+	action north
+		242 : 1
+	action south
+		245 : 1
+	action east
+		248 : 1
+	action west
+		112 : 1
+state 177 {24}
+	action r2sense
+		177 : 0.5
+		249 : 0.5
+	action north
+		243 : 1
+	action south
+		246 : 1
+	action east
+		112 : 1
+	action west
+		177 : 1
+state 178 {22}
+	action r1sample
+		113 : 1
+	action r2sense
+		178 : 1
+	action north
+		174 : 1
+	action south
+		175 : 1
+	action east
+		176 : 1
+	action west
+		177 : 1
+state 179 {39}
+	action r1sense
+		179 : 1
+	action r2sense
+		179 : 0.5
+		250 : 0.5
+	action north
+		66 : 1
+	action south
+		173 : 1
+	action east
+		181 : 1
+	action west
+		65 : 1
+state 180 {31}
+	action r1sense
+		250 : 1
+	action r2sense
+		114 : 0.5
+		180 : 0.5
+	action north
+		66 : 1
+	action south
+		173 : 1
+	action east
+		181 : 1
+	action west
+		65 : 1
+state 181 {36}
+	action finish
+		251 : 1
+	action north
+		116 : 1
+	action south
+		240 : 1
+	action east
+		181 : 1
+	action west
+		114 : 1
+state 182 {7}
+	action finish
+		182 : 1
+state 183 {32}
+	action r1sense
+		120 : 0.5
+		183 : 0.5
+	action r2sense
+		119 : 0.5
+		183 : 0.5
+	action north
+		38 : 1
+	action south
+		72 : 1
+	action east
+		121 : 1
+	action west
+		72 : 1
+state 184 {31}
+	action r1sense
+		184 : 1
+	action r2sense
+		121 : 0.5
+		184 : 0.5
+	action north
+		73 : 1
+	action south
+		121 : 1
+	action east
+		185 : 1
+	action west
+		72 : 1
+state 185 {30}
+	action r1sense
+		185 : 0.5
+		252 : 0.5
+	action r2sense
+		185 : 0.5
+		253 : 0.5
+	action north
+		123 : 1
+	action south
+		185 : 1
+	action east
+		254 : 1
+	action west
+		121 : 1
+state 186 {31}
+	action r1sense
+		186 : 1
+	action r2sense
+		123 : 0.5
+		186 : 0.5
+	action north
+		76 : 1
+	action south
+		185 : 1
+	action east
+		187 : 1
+	action west
+		73 : 1
+state 187 {36}
+	action finish
+		255 : 1
+	action north
+		131 : 1
+	action south
+		254 : 1
+	action east
+		187 : 1
+	action west
+		123 : 1
+state 188 {12}
+	action r1sense
+		124 : 0.5
+		188 : 0.5
+	action north
+		124 : 1
+	action south
+		74 : 1
+	action east
+		189 : 1
+	action west
+		190 : 1
+state 189 {17}
+	action r1sense
+		189 : 0.5
+		256 : 0.5
+	action north
+		189 : 1
+	action south
+		126 : 1
+	action east
+		257 : 1
+	action west
+		124 : 1
+state 190 {17}
+	action r1sense
+		190 : 0.5
+		258 : 0.5
+	action north
+		190 : 1
+	action south
+		127 : 1
+	action east
+		124 : 1
+	action west
+		190 : 1
+state 191 {29}
+	action r1sense
+		191 : 1
+	action north
+		125 : 1
+	action south
+		191 : 1
+	action east
+		259 : 1
+	action west
+		260 : 1
+state 192 {29}
+	action r1sense
+		192 : 1
+	action north
+		126 : 1
+	action south
+		259 : 1
+	action east
+		261 : 1
+	action west
+		125 : 1
+state 193 {29}
+	action r1sense
+		193 : 1
+	action north
+		127 : 1
+	action south
+		260 : 1
+	action east
+		125 : 1
+	action west
+		193 : 1
+state 194 {12}
+	action r1sense
+		126 : 0.5
+		194 : 0.5
+	action north
+		189 : 1
+	action south
+		192 : 1
+	action east
+		195 : 1
+	action west
+		74 : 1
+state 195 {41}
+	action finish
+		262 : 1
+	action north
+		257 : 1
+	action south
+		261 : 1
+	action east
+		195 : 1
+	action west
+		126 : 1
+state 196 {12}
+	action r1sense
+		127 : 0.5
+		196 : 0.5
+	action north
+		190 : 1
+	action south
+		193 : 1
+	action east
+		74 : 1
+	action west
+		127 : 1
+state 197 {38}
+	action r1sense
+		130 : 0.5
+		197 : 0.5
+	action r2sense
+		197 : 1
+	action north
+		42 : 1
+	action south
+		123 : 1
+	action east
+		131 : 1
+	action west
+		39 : 1
+state 198 {7}
+	action finish
+		198 : 1
+state 199 {32}
+	action r1sense
+		135 : 0.5
+		199 : 0.5
+	action r2sense
+		134 : 0.5
+		199 : 0.5
+	action north
+		45 : 1
+	action south
+		82 : 1
+	action east
+		136 : 1
+	action west
+		82 : 1
+state 200 {31}
+	action r1sense
+		200 : 1
+	action r2sense
+		136 : 0.5
+		200 : 0.5
+	action north
+		83 : 1
+	action south
+		136 : 1
+	action east
+		201 : 1
+	action west
+		82 : 1
+state 201 {30}
+	action r1sense
+		201 : 0.5
+		263 : 0.5
+	action r2sense
+		201 : 0.5
+		264 : 0.5
+	action north
+		137 : 1
+	action south
+		201 : 1
+	action east
+		265 : 1
+	action west
+		136 : 1
+state 202 {31}
+	action r1sense
+		202 : 1
+	action r2sense
+		137 : 0.5
+		202 : 0.5
+	action north
+		84 : 1
+	action south
+		201 : 1
+	action east
+		203 : 1
+	action west
+		83 : 1
+state 203 {36}
+	action finish
+		266 : 1
+	action north
+		139 : 1
+	action south
+		265 : 1
+	action east
+		203 : 1
+	action west
+		137 : 1
+state 204 {27} goal
+	action finish
+		204 : 1
+state 205 {15}
+	action r1sense
+		205 : 1
+	action r2sense
+		143 : 0.5
+		205 : 0.5
+	action north
+		53 : 1
+	action south
+		91 : 1
+	action east
+		145 : 1
+	action west
+		52 : 1
+state 206 {16}
+	action r1sense
+		145 : 0.5
+		206 : 0.5
+	action r2sense
+		206 : 0.5
+		267 : 0.5
+	action north
+		95 : 1
+	action south
+		145 : 1
+	action east
+		208 : 1
+	action west
+		91 : 1
+state 207 {8}
+	action r1sense
+		207 : 0.5
+		267 : 0.5
+	action r2sense
+		145 : 0.5
+		207 : 0.5
+	action north
+		95 : 1
+	action south
+		145 : 1
+	action east
+		208 : 1
+	action west
+		91 : 1
+state 208 {36}
+	action finish
+		268 : 1
+	action north
+		155 : 1
+	action south
+		208 : 1
+	action east
+		208 : 1
+	action west
+		145 : 1
+state 209 {52}
+	action r2sample
+		147 : 1
+	action north
+		269 : 1
+	action south
+		160 : 1
+	action east
+		270 : 1
+	action west
+		271 : 1
+state 210 {60}
+	action r2sample
+		272 : 1
+	action r2sense
+		210 : 1
+	action north
+		211 : 1
+	action south
+		92 : 1
+	action east
+		212 : 1
+	action west
+		213 : 1
+state 211 {21}
+	action r2sense
+		273 : 1
+	action north
+		211 : 1
+	action south
+		147 : 1
+	action east
+		274 : 1
+	action west
+		275 : 1
+state 212 {21}
+	action r2sense
+		276 : 1
+	action north
+		274 : 1
+	action south
+		149 : 1
+	action east
+		277 : 1
+	action west
+		147 : 1
+state 213 {21}
+	action r2sense
+		278 : 1
+	action north
+		275 : 1
+	action south
+		150 : 1
+	action east
+		147 : 1
+	action west
+		213 : 1
+state 214 {50}
+	action r2sense
+		148 : 0.5
+		214 : 0.5
+	action north
+		92 : 1
+	action south
+		148 : 1
+	action east
+		215 : 1
+	action west
+		216 : 1
+state 215 {18}
+	action r2sense
+		215 : 0.5
+		279 : 0.5
+	action north
+		149 : 1
+	action south
+		215 : 1
+	action east
+		280 : 1
+	action west
+		148 : 1
+state 216 {18}
+	action r2sense
+		216 : 0.5
+		281 : 0.5
+	action north
+		150 : 1
+	action south
+		216 : 1
+	action east
+		148 : 1
+	action west
+		216 : 1
+state 217 {50}
+	action r2sense
+		149 : 0.5
+		217 : 0.5
+	action north
+		212 : 1
+	action south
+		215 : 1
+	action east
+		218 : 1
+	action west
+		92 : 1
+state 218 {5}
+	action finish
+		282 : 1
+	action north
+		277 : 1
+	action south
+		280 : 1
+	action east
+		218 : 1
+	action west
+		149 : 1
+state 219 {50}
+	action r2sense
+		150 : 0.5
+		219 : 0.5
+	action north
+		213 : 1
+	action south
+		216 : 1
+	action east
+		92 : 1
+	action west
+		150 : 1
+state 220 {45}
+	action r1sample
+		152 : 1
+	action r2sense
+		220 : 1
+	action north
+		147 : 1
+	action south
+		148 : 1
+	action east
+		149 : 1
+	action west
+		150 : 1
+state 221 {15}
+	action r1sense
+		221 : 1
+	action r2sense
+		153 : 0.5
+		221 : 0.5
+	action north
+		57 : 1
+	action south
+		145 : 1
+	action east
+		155 : 1
+	action west
+		53 : 1
+state 222 {7}
+	action finish
+		222 : 1
+state 223 {20}
+	action r1sense
+		158 : 0.5
+		223 : 0.5
+	action north
+		158 : 1
+	action south
+		100 : 1
+	action east
+		224 : 1
+	action west
+		98 : 1
+state 224 {41}
+	action finish
+		283 : 1
+	action north
+		224 : 1
+	action south
+		166 : 1
+	action east
+		224 : 1
+	action west
+		158 : 1
+state 225 {20}
+	action r1sense
+		159 : 0.5
+		225 : 0.5
+	action north
+		159 : 1
+	action south
+		101 : 1
+	action east
+		98 : 1
+	action west
+		159 : 1
+state 226 {56}
+	action north
+		160 : 1
+	action south
+		226 : 1
+	action east
+		284 : 1
+	action west
+		285 : 1
+state 227 {56}
+	action north
+		270 : 1
+	action south
+		284 : 1
+	action east
+		286 : 1
+	action west
+		160 : 1
+state 228 {56}
+	action north
+		271 : 1
+	action south
+		285 : 1
+	action east
+		160 : 1
+	action west
+		228 : 1
+state 229 {54}
+	action r1sample
+		161 : 1
+	action north
+		209 : 1
+	action south
+		226 : 1
+	action east
+		227 : 1
+	action west
+		228 : 1
+state 230 {4}
+	action r1sense
+		230 : 1
+	action north
+		99 : 1
+	action south
+		162 : 1
+	action east
+		231 : 1
+	action west
+		232 : 1
+state 231 {17}
+	action r1sense
+		231 : 0.5
+		287 : 0.5
+	action north
+		163 : 1
+	action south
+		231 : 1
+	action east
+		288 : 1
+	action west
+		162 : 1
+state 232 {17}
+	action r1sense
+		232 : 0.5
+		289 : 0.5
+	action north
+		164 : 1
+	action south
+		232 : 1
+	action east
+		162 : 1
+	action west
+		232 : 1
+state 233 {4}
+	action r1sense
+		233 : 1
+	action north
+		100 : 1
+	action south
+		231 : 1
+	action east
+		234 : 1
+	action west
+		99 : 1
+state 234 {41}
+	action finish
+		290 : 1
+	action north
+		166 : 1
+	action south
+		288 : 1
+	action east
+		234 : 1
+	action west
+		163 : 1
+state 235 {4}
+	action r1sense
+		235 : 1
+	action north
+		101 : 1
+	action south
+		232 : 1
+	action east
+		99 : 1
+	action west
+		164 : 1
+state 236 {40} goal
+	action finish
+		236 : 1
+state 237 {15}
+	action r1sense
+		237 : 1
+	action r2sense
+		171 : 0.5
+		237 : 0.5
+	action north
+		65 : 1
+	action south
+		111 : 1
+	action east
+		173 : 1
+	action west
+		64 : 1
+state 238 {16}
+	action r1sense
+		173 : 0.5
+		238 : 0.5
+	action r2sense
+		238 : 0.5
+		291 : 0.5
+	action north
+		114 : 1
+	action south
+		173 : 1
+	action east
+		240 : 1
+	action west
+		111 : 1
+state 239 {8}
+	action r1sense
+		239 : 0.5
+		291 : 0.5
+	action r2sense
+		173 : 0.5
+		239 : 0.5
+	action north
+		114 : 1
+	action south
+		173 : 1
+	action east
+		240 : 1
+	action west
+		111 : 1
+state 240 {36}
+	action finish
+		292 : 1
+	action north
+		181 : 1
+	action south
+		240 : 1
+	action east
+		240 : 1
+	action west
+		173 : 1
+state 241 {21}
+	action r2sense
+		241 : 1
+	action north
+		241 : 1
+	action south
+		174 : 1
+	action east
+		293 : 1
+	action west
+		294 : 1
+state 242 {21}
+	action r2sense
+		242 : 1
+	action north
+		293 : 1
+	action south
+		176 : 1
+	action east
+		295 : 1
+	action west
+		174 : 1
+state 243 {21}
+	action r2sense
+		243 : 1
+	action north
+		294 : 1
+	action south
+		177 : 1
+	action east
+		174 : 1
+	action west
+		243 : 1
+state 244 {50}
+	action r2sense
+		175 : 0.5
+		244 : 0.5
+	action north
+		112 : 1
+	action south
+		175 : 1
+	action east
+		245 : 1
+	action west
+		246 : 1
+state 245 {18}
+	action r2sense
+		245 : 0.5
+		296 : 0.5
+	action north
+		176 : 1
+	action south
+		245 : 1
+	action east
+		297 : 1
+	action west
+		175 : 1
+state 246 {18}
+	action r2sense
+		246 : 0.5
+		298 : 0.5
+	action north
+		177 : 1
+	action south
+		246 : 1
+	action east
+		175 : 1
+	action west
+		246 : 1
+state 247 {50}
+	action r2sense
+		176 : 0.5
+		247 : 0.5
+	action north
+		242 : 1
+	action south
+		245 : 1
+	action east
+		248 : 1
+	action west
+		112 : 1
+state 248 {5}
+	action finish
+		299 : 1
+	action north
+		295 : 1
+	action south
+		297 : 1
+	action east
+		248 : 1
+	action west
+		176 : 1
+state 249 {50}
+	action r2sense
+		177 : 0.5
+		249 : 0.5
+	action north
+		243 : 1
+	action south
+		246 : 1
+	action east
+		112 : 1
+	action west
+		177 : 1
+state 250 {15}
+	action r1sense
+		250 : 1
+	action r2sense
+		179 : 0.5
+		250 : 0.5
+	action north
+		66 : 1
+	action south
+		173 : 1
+	action east
+		181 : 1
+	action west
+		65 : 1
+state 251 {7}
+	action finish
+		251 : 1
+state 252 {16}
+	action r1sense
+		185 : 0.5
+		252 : 0.5
+	action r2sense
+		252 : 0.5
+		300 : 0.5
+	action north
+		123 : 1
+	action south
+		185 : 1
+	action east
+		254 : 1
+	action west
+		121 : 1
+state 253 {8}
+	action r1sense
+		253 : 0.5
+		300 : 0.5
+	action r2sense
+		185 : 0.5
+		253 : 0.5
+	action north
+		123 : 1
+	action south
+		185 : 1
+	action east
+		254 : 1
+	action west
+		121 : 1
+state 254 {36}
+	action finish
+		301 : 1
+	action north
+		187 : 1
+	action south
+		254 : 1
+	action east
+		254 : 1
+	action west
+		185 : 1
+state 255 {7}
+	action finish
+		255 : 1
+state 256 {20}
+	action r1sense
+		189 : 0.5
+		256 : 0.5
+	action north
+		189 : 1
+	action south
+		126 : 1
+	action east
+		257 : 1
+	action west
+		124 : 1
+state 257 {41}
+	action finish
+		302 : 1
+	action north
+		257 : 1
+	action south
+		195 : 1
+	action east
+		257 : 1
+	action west
+		189 : 1
+state 258 {20}
+	action r1sense
+		190 : 0.5
+		258 : 0.5
+	action north
+		190 : 1
+	action south
+		127 : 1
+	action east
+		124 : 1
+	action west
+		190 : 1
+state 259 {17}
+	action r1sense
+		259 : 0.5
+		303 : 0.5
+	action north
+		192 : 1
+	action south
+		259 : 1
+	action east
+		304 : 1
+	action west
+		191 : 1
+state 260 {17}
+	action r1sense
+		260 : 0.5
+		305 : 0.5
+	action north
+		193 : 1
+	action south
+		260 : 1
+	action east
+		191 : 1
+	action west
+		260 : 1
+state 261 {41}
+	action finish
+		306 : 1
+	action north
+		195 : 1
+	action south
+		304 : 1
+	action east
+		261 : 1
+	action west
+		192 : 1
+state 262 {40} goal
+	action finish
+		262 : 1
+state 263 {16}
+	action r1sense
+		201 : 0.5
+		263 : 0.5
+	action r2sense
+		263 : 0.5
+		307 : 0.5
+	action north
+		137 : 1
+	action south
+		201 : 1
+	action east
+		265 : 1
+	action west
+		136 : 1
+state 264 {8}
+	action r1sense
+		264 : 0.5
+		307 : 0.5
+	action r2sense
+		201 : 0.5
+		264 : 0.5
+	action north
+		137 : 1
+	action south
+		201 : 1
+	action east
+		265 : 1
+	action west
+		136 : 1
+state 265 {36}
+	action finish
+		308 : 1
+	action north
+		203 : 1
+	action south
+		265 : 1
+	action east
+		265 : 1
+	action west
+		201 : 1
+state 266 {27} goal
+	action finish
+		266 : 1
+state 267 {32}
+	action r1sense
+		207 : 0.5
+		267 : 0.5
+	action r2sense
+		206 : 0.5
+		267 : 0.5
+	action north
+		95 : 1
+	action south
+		145 : 1
+	action east
+		208 : 1
+	action west
+		91 : 1
+state 268 {7}
+	action finish
+		268 : 1
+state 269 {37}
+	action north
+		269 : 1
+	action south
+		209 : 1
+	action east
+		309 : 1
+	action west
+		310 : 1
+state 270 {37}
+	action north
+		309 : 1
+	action south
+		227 : 1
+	action east
+		311 : 1
+	action west
+		209 : 1
+state 271 {37}
+	action north
+		310 : 1
+	action south
+		228 : 1
+	action east
+		209 : 1
+	action west
+		271 : 1
+state 272 {65}
+	action r2sample
+		210 : 1
+	action north
+		269 : 1
+	action south
+		160 : 1
+	action east
+		270 : 1
+	action west
+		271 : 1
+state 273 {35}
+	action r2sense
+		273 : 1
+	action north
+		211 : 1
+	action south
+		147 : 1
+	action east
+		274 : 1
+	action west
+		275 : 1
+state 274 {18}
+	action r2sense
+		274 : 0.5
+		312 : 0.5
+	action north
+		274 : 1
+	action south
+		212 : 1
+	action east
+		313 : 1
+	action west
+		211 : 1
+state 275 {18}
+	action r2sense
+		275 : 0.5
+		314 : 0.5
+	action north
+		275 : 1
+	action south
+		213 : 1
+	action east
+		211 : 1
+	action west
+		275 : 1
+state 276 {35}
+	action r2sense
+		276 : 1
+	action north
+		274 : 1
+	action south
+		149 : 1
+	action east
+		277 : 1
+	action west
+		147 : 1
+state 277 {5}
+	action finish
+		315 : 1
+	action north
+		313 : 1
+	action south
+		218 : 1
+	action east
+		277 : 1
+	action west
+		212 : 1
+state 278 {35}
+	action r2sense
+		278 : 1
+	action north
+		275 : 1
+	action south
+		150 : 1
+	action east
+		147 : 1
+	action west
+		213 : 1
+state 279 {26}
+	action r2sense
+		215 : 0.5
+		279 : 0.5
+	action north
+		149 : 1
+	action south
+		215 : 1
+	action east
+		280 : 1
+	action west
+		148 : 1
+state 280 {5}
+	action finish
+		316 : 1
+	action north
+		218 : 1
+	action south
+		280 : 1
+	action east
+		280 : 1
+	action west
+		215 : 1
+state 281 {26}
+	action r2sense
+		216 : 0.5
+		281 : 0.5
+	action north
+		150 : 1
+	action south
+		216 : 1
+	action east
+		148 : 1
+	action west
+		216 : 1
+state 282 {28} goal
+	action finish
+		282 : 1
+state 283 {40} goal
+	action finish
+		283 : 1
+state 284 {19}
+	action north
+		227 : 1
+	action south
+		284 : 1
+	action east
+		317 : 1
+	action west
+		226 : 1
+state 285 {19}
+	action north
+		228 : 1
+	action south
+		285 : 1
+	action east
+		226 : 1
+	action west
+		285 : 1
+state 286 {48}
+	action finish
+		318 : 1
+	action north
+		311 : 1
+	action south
+		317 : 1
+	action east
+		286 : 1
+	action west
+		227 : 1
+state 287 {20}
+	action r1sense
+		231 : 0.5
+		287 : 0.5
+	action north
+		163 : 1
+	action south
+		231 : 1
+	action east
+		288 : 1
+	action west
+		162 : 1
+state 288 {41}
+	action finish
+		319 : 1
+	action north
+		234 : 1
+	action south
+		288 : 1
+	action east
+		288 : 1
+	action west
+		231 : 1
+state 289 {20}
+	action r1sense
+		232 : 0.5
+		289 : 0.5
+	action north
+		164 : 1
+	action south
+		232 : 1
+	action east
+		162 : 1
+	action west
+		232 : 1
+state 290 {40} goal
+	action finish
+		290 : 1
+state 291 {32}
+	action r1sense
+		239 : 0.5
+		291 : 0.5
+	action r2sense
+		238 : 0.5
+		291 : 0.5
+	action north
+		114 : 1
+	action south
+		173 : 1
+	action east
+		240 : 1
+	action west
+		111 : 1
+state 292 {7}
+	action finish
+		292 : 1
+state 293 {18}
+	action r2sense
+		293 : 0.5
+		320 : 0.5
+	action north
+		293 : 1
+	action south
+		242 : 1
+	action east
+		321 : 1
+	action west
+		241 : 1
+state 294 {18}
+	action r2sense
+		294 : 0.5
+		322 : 0.5
+	action north
+		294 : 1
+	action south
+		243 : 1
+	action east
+		241 : 1
+	action west
+		294 : 1
+state 295 {5}
+	action finish
+		323 : 1
+	action north
+		321 : 1
+	action south
+		248 : 1
+	action east
+		295 : 1
+	action west
+		242 : 1
+state 296 {26}
+	action r2sense
+		245 : 0.5
+		296 : 0.5
+	action north
+		176 : 1
+	action south
+		245 : 1
+	action east
+		297 : 1
+	action west
+		175 : 1
+state 297 {5}
+	action finish
+		324 : 1
+	action north
+		248 : 1
+	action south
+		297 : 1
+	action east
+		297 : 1
+	action west
+		245 : 1
+state 298 {26}
+	action r2sense
+		246 : 0.5
+		298 : 0.5
+	action north
+		177 : 1
+	action south
+		246 : 1
+	action east
+		175 : 1
+	action west
+		246 : 1
+state 299 {28} goal
+	action finish
+		299 : 1
+state 300 {32}
+	action r1sense
+		253 : 0.5
+		300 : 0.5
+	action r2sense
+		252 : 0.5
+		300 : 0.5
+	action north
+		123 : 1
+	action south
+		185 : 1
+	action east
+		254 : 1
+	action west
+		121 : 1
+state 301 {7}
+	action finish
+		301 : 1
+state 302 {40} goal
+	action finish
+		302 : 1
+state 303 {20}
+	action r1sense
+		259 : 0.5
+		303 : 0.5
+	action north
+		192 : 1
+	action south
+		259 : 1
+	action east
+		304 : 1
+	action west
+		191 : 1
+state 304 {41}
+	action finish
+		325 : 1
+	action north
+		261 : 1
+	action south
+		304 : 1
+	action east
+		304 : 1
+	action west
+		259 : 1
+state 305 {20}
+	action r1sense
+		260 : 0.5
+		305 : 0.5
+	action north
+		193 : 1
+	action south
+		260 : 1
+	action east
+		191 : 1
+	action west
+		260 : 1
+state 306 {40} goal
+	action finish
+		306 : 1
+state 307 {32}
+	action r1sense
+		264 : 0.5
+		307 : 0.5
+	action r2sense
+		263 : 0.5
+		307 : 0.5
+	action north
+		137 : 1
+	action south
+		201 : 1
+	action east
+		265 : 1
+	action west
+		136 : 1
+state 308 {27} goal
+	action finish
+		308 : 1
+state 309 {19}
+	action north
+		309 : 1
+	action south
+		270 : 1
+	action east
+		326 : 1
+	action west
+		269 : 1
+state 310 {19}
+	action north
+		310 : 1
+	action south
+		271 : 1
+	action east
+		269 : 1
+	action west
+		310 : 1
+state 311 {48}
+	action finish
+		327 : 1
+	action north
+		326 : 1
+	action south
+		286 : 1
+	action east
+		311 : 1
+	action west
+		270 : 1
+state 312 {26}
+	action r2sense
+		274 : 0.5
+		312 : 0.5
+	action north
+		274 : 1
+	action south
+		212 : 1
+	action east
+		313 : 1
+	action west
+		211 : 1
+state 313 {5}
+	action finish
+		328 : 1
+	action north
+		313 : 1
+	action south
+		277 : 1
+	action east
+		313 : 1
+	action west
+		274 : 1
+state 314 {26}
+	action r2sense
+		275 : 0.5
+		314 : 0.5
+	action north
+		275 : 1
+	action south
+		213 : 1
+	action east
+		211 : 1
+	action west
+		275 : 1
+state 315 {28} goal
+	action finish
+		315 : 1
+state 316 {28} goal
+	action finish
+		316 : 1
+state 317 {48}
+	action finish
+		329 : 1
+	action north
+		286 : 1
+	action south
+		317 : 1
+	action east
+		317 : 1
+	action west
+		284 : 1
+state 318 {14} goal
+	action finish
+		318 : 1
+state 319 {40} goal
+	action finish
+		319 : 1
+state 320 {26}
+	action r2sense
+		293 : 0.5
+		320 : 0.5
+	action north
+		293 : 1
+	action south
+		242 : 1
+	action east
+		321 : 1
+	action west
+		241 : 1
+state 321 {5}
+	action finish
+		330 : 1
+	action north
+		321 : 1
+	action south
+		295 : 1
+	action east
+		321 : 1
+	action west
+		293 : 1
+state 322 {26}
+	action r2sense
+		294 : 0.5
+		322 : 0.5
+	action north
+		294 : 1
+	action south
+		243 : 1
+	action east
+		241 : 1
+	action west
+		294 : 1
+state 323 {28} goal
+	action finish
+		323 : 1
+state 324 {28} goal
+	action finish
+		324 : 1
+state 325 {40} goal
+	action finish
+		325 : 1
+state 326 {48}
+	action finish
+		331 : 1
+	action north
+		326 : 1
+	action south
+		311 : 1
+	action east
+		326 : 1
+	action west
+		309 : 1
+state 327 {14} goal
+	action finish
+		327 : 1
+state 328 {28} goal
+	action finish
+		328 : 1
+state 329 {14} goal
+	action finish
+		329 : 1
+state 330 {28} goal
+	action finish
+		330 : 1
+state 331 {14} goal
+	action finish
+		331 : 1

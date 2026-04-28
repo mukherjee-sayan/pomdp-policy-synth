@@ -1,0 +1,5097 @@
+// Exported by storm
+// Original model type: POMDP
+@type: POMDP
+@parameters
+
+@reward_models
+
+@nr_states
+401
+@nr_choices
+1481
+@model
+state 0 {2} init
+	action INIT
+		1 : 0.002777777778
+		2 : 0.002777777778
+		3 : 0.002777777778
+		4 : 0.002777777778
+		5 : 0.002777777778
+		6 : 0.002777777778
+		7 : 0.002777777778
+		8 : 0.002777777778
+		9 : 0.002777777778
+		10 : 0.002777777778
+		11 : 0.002777777778
+		12 : 0.002777777778
+		13 : 0.002777777778
+		14 : 0.002777777778
+		15 : 0.002777777778
+		16 : 0.002777777778
+		17 : 0.002777777778
+		18 : 0.002777777778
+		19 : 0.002777777778
+		20 : 0.002777777778
+		21 : 0.002777777778
+		22 : 0.002777777778
+		23 : 0.002777777778
+		24 : 0.002777777778
+		25 : 0.002777777778
+		26 : 0.002777777778
+		27 : 0.002777777778
+		28 : 0.002777777778
+		29 : 0.002777777778
+		30 : 0.002777777778
+		31 : 0.002777777778
+		32 : 0.002777777778
+		33 : 0.002777777778
+		34 : 0.002777777778
+		35 : 0.002777777778
+		36 : 0.002777777778
+		37 : 0.002777777778
+		38 : 0.002777777778
+		39 : 0.002777777778
+		40 : 0.002777777778
+		41 : 0.002777777778
+		42 : 0.002777777778
+		43 : 0.002777777778
+		44 : 0.002777777778
+		45 : 0.002777777778
+		46 : 0.002777777778
+		47 : 0.002777777778
+		48 : 0.002777777778
+		49 : 0.002777777778
+		50 : 0.002777777778
+		51 : 0.002777777778
+		52 : 0.002777777778
+		53 : 0.002777777778
+		54 : 0.002777777778
+		55 : 0.002777777778
+		56 : 0.002777777778
+		57 : 0.002777777778
+		58 : 0.002777777778
+		59 : 0.002777777778
+		60 : 0.002777777778
+		61 : 0.002777777778
+		62 : 0.002777777778
+		63 : 0.002777777778
+		64 : 0.002777777778
+		65 : 0.002777777778
+		66 : 0.002777777778
+		67 : 0.002777777778
+		68 : 0.002777777778
+		69 : 0.002777777778
+		70 : 0.002777777778
+		71 : 0.002777777778
+		72 : 0.002777777778
+		73 : 0.002777777778
+		74 : 0.002777777778
+		75 : 0.002777777778
+		76 : 0.002777777778
+		77 : 0.002777777778
+		78 : 0.002777777778
+		79 : 0.002777777778
+		80 : 0.002777777778
+		81 : 0.002777777778
+		82 : 0.002777777778
+		83 : 0.002777777778
+		84 : 0.002777777778
+		85 : 0.002777777778
+		86 : 0.002777777778
+		87 : 0.002777777778
+		88 : 0.002777777778
+		89 : 0.002777777778
+		90 : 0.002777777778
+		91 : 0.002777777778
+		92 : 0.002777777778
+		93 : 0.002777777778
+		94 : 0.002777777778
+		95 : 0.002777777778
+		96 : 0.002777777778
+		97 : 0.002777777778
+		98 : 0.002777777778
+		99 : 0.002777777778
+		100 : 0.002777777778
+		101 : 0.002777777778
+		102 : 0.002777777778
+		103 : 0.002777777778
+		104 : 0.002777777778
+		105 : 0.002777777778
+		106 : 0.002777777778
+		107 : 0.002777777778
+		108 : 0.002777777778
+		109 : 0.002777777778
+		110 : 0.002777777778
+		111 : 0.002777777778
+		112 : 0.002777777778
+		113 : 0.002777777778
+		114 : 0.002777777778
+		115 : 0.002777777778
+		116 : 0.002777777778
+		117 : 0.002777777778
+		118 : 0.002777777778
+		119 : 0.002777777778
+		120 : 0.002777777778
+		121 : 0.002777777778
+		122 : 0.002777777778
+		123 : 0.002777777778
+		124 : 0.002777777778
+		125 : 0.002777777778
+		126 : 0.002777777778
+		127 : 0.002777777778
+		128 : 0.002777777778
+		129 : 0.002777777778
+		130 : 0.002777777778
+		131 : 0.002777777778
+		132 : 0.002777777778
+		133 : 0.002777777778
+		134 : 0.002777777778
+		135 : 0.002777777778
+		136 : 0.002777777778
+		137 : 0.002777777778
+		138 : 0.002777777778
+		139 : 0.002777777778
+		140 : 0.002777777778
+		141 : 0.002777777778
+		142 : 0.002777777778
+		143 : 0.002777777778
+		144 : 0.002777777778
+		145 : 0.002777777778
+		146 : 0.002777777778
+		147 : 0.002777777778
+		148 : 0.002777777778
+		149 : 0.002777777778
+		150 : 0.002777777778
+		151 : 0.002777777778
+		152 : 0.002777777778
+		153 : 0.002777777778
+		154 : 0.002777777778
+		155 : 0.002777777778
+		156 : 0.002777777778
+		157 : 0.002777777778
+		158 : 0.002777777778
+		159 : 0.002777777778
+		160 : 0.002777777778
+		161 : 0.002777777778
+		162 : 0.002777777778
+		163 : 0.002777777778
+		164 : 0.002777777778
+		165 : 0.002777777778
+		166 : 0.002777777778
+		167 : 0.002777777778
+		168 : 0.002777777778
+		169 : 0.002777777778
+		170 : 0.002777777778
+		171 : 0.002777777778
+		172 : 0.002777777778
+		173 : 0.002777777778
+		174 : 0.002777777778
+		175 : 0.002777777778
+		176 : 0.002777777778
+		177 : 0.002777777778
+		178 : 0.002777777778
+		179 : 0.002777777778
+		180 : 0.002777777778
+		181 : 0.002777777778
+		182 : 0.002777777778
+		183 : 0.002777777778
+		184 : 0.002777777778
+		185 : 0.002777777778
+		186 : 0.002777777778
+		187 : 0.002777777778
+		188 : 0.002777777778
+		189 : 0.002777777778
+		190 : 0.002777777778
+		191 : 0.002777777778
+		192 : 0.002777777778
+		193 : 0.002777777778
+		194 : 0.002777777778
+		195 : 0.002777777778
+		196 : 0.002777777778
+		197 : 0.002777777778
+		198 : 0.002777777778
+		199 : 0.002777777778
+		200 : 0.002777777778
+		201 : 0.002777777778
+		202 : 0.002777777778
+		203 : 0.002777777778
+		204 : 0.002777777778
+		205 : 0.002777777778
+		206 : 0.002777777778
+		207 : 0.002777777778
+		208 : 0.002777777778
+		209 : 0.002777777778
+		210 : 0.002777777778
+		211 : 0.002777777778
+		212 : 0.002777777778
+		213 : 0.002777777778
+		214 : 0.002777777778
+		215 : 0.002777777778
+		216 : 0.002777777778
+		217 : 0.002777777778
+		218 : 0.002777777778
+		219 : 0.002777777778
+		220 : 0.002777777778
+		221 : 0.002777777778
+		222 : 0.002777777778
+		223 : 0.002777777778
+		224 : 0.002777777778
+		225 : 0.002777777778
+		226 : 0.002777777778
+		227 : 0.002777777778
+		228 : 0.002777777778
+		229 : 0.002777777778
+		230 : 0.002777777778
+		231 : 0.002777777778
+		232 : 0.002777777778
+		233 : 0.002777777778
+		234 : 0.002777777778
+		235 : 0.002777777778
+		236 : 0.002777777778
+		237 : 0.002777777778
+		238 : 0.002777777778
+		239 : 0.002777777778
+		240 : 0.002777777778
+		241 : 0.002777777778
+		242 : 0.002777777778
+		243 : 0.002777777778
+		244 : 0.002777777778
+		245 : 0.002777777778
+		246 : 0.002777777778
+		247 : 0.002777777778
+		248 : 0.002777777778
+		249 : 0.002777777778
+		250 : 0.002777777778
+		251 : 0.002777777778
+		252 : 0.002777777778
+		253 : 0.002777777778
+		254 : 0.002777777778
+		255 : 0.002777777778
+		256 : 0.002777777778
+		257 : 0.002777777778
+		258 : 0.002777777778
+		259 : 0.002777777778
+		260 : 0.002777777778
+		261 : 0.002777777778
+		262 : 0.002777777778
+		263 : 0.002777777778
+		264 : 0.002777777778
+		265 : 0.002777777778
+		266 : 0.002777777778
+		267 : 0.002777777778
+		268 : 0.002777777778
+		269 : 0.002777777778
+		270 : 0.002777777778
+		271 : 0.002777777778
+		272 : 0.002777777778
+		273 : 0.002777777778
+		274 : 0.002777777778
+		275 : 0.002777777778
+		276 : 0.002777777778
+		277 : 0.002777777778
+		278 : 0.002777777778
+		279 : 0.002777777778
+		280 : 0.002777777778
+		281 : 0.002777777778
+		282 : 0.002777777778
+		283 : 0.002777777778
+		284 : 0.002777777778
+		285 : 0.002777777778
+		286 : 0.002777777778
+		287 : 0.002777777778
+		288 : 0.002777777778
+		289 : 0.002777777778
+		290 : 0.002777777778
+		291 : 0.002777777778
+		292 : 0.002777777778
+		293 : 0.002777777778
+		294 : 0.002777777778
+		295 : 0.002777777778
+		296 : 0.002777777778
+		297 : 0.002777777778
+		298 : 0.002777777778
+		299 : 0.002777777778
+		300 : 0.002777777778
+		301 : 0.002777777778
+		302 : 0.002777777778
+		303 : 0.002777777778
+		304 : 0.002777777778
+		305 : 0.002777777778
+		306 : 0.002777777778
+		307 : 0.002777777778
+		308 : 0.002777777778
+		309 : 0.002777777778
+		310 : 0.002777777778
+		311 : 0.002777777778
+		312 : 0.002777777778
+		313 : 0.002777777778
+		314 : 0.002777777778
+		315 : 0.002777777778
+		316 : 0.002777777778
+		317 : 0.002777777778
+		318 : 0.002777777778
+		319 : 0.002777777778
+		320 : 0.002777777778
+		321 : 0.002777777778
+		322 : 0.002777777778
+		323 : 0.002777777778
+		324 : 0.002777777778
+		325 : 0.002777777778
+		326 : 0.002777777778
+		327 : 0.002777777778
+		328 : 0.002777777778
+		329 : 0.002777777778
+		330 : 0.002777777778
+		331 : 0.002777777778
+		332 : 0.002777777778
+		333 : 0.002777777778
+		334 : 0.002777777778
+		335 : 0.002777777778
+		336 : 0.002777777778
+		337 : 0.002777777778
+		338 : 0.002777777778
+		339 : 0.002777777778
+		340 : 0.002777777778
+		341 : 0.002777777778
+		342 : 0.002777777778
+		343 : 0.002777777778
+		344 : 0.002777777778
+		345 : 0.002777777778
+		346 : 0.002777777778
+		347 : 0.002777777778
+		348 : 0.002777777778
+		349 : 0.002777777778
+		350 : 0.002777777778
+		351 : 0.002777777778
+		352 : 0.002777777778
+		353 : 0.002777777778
+		354 : 0.002777777778
+		355 : 0.002777777778
+		356 : 0.002777777778
+		357 : 0.002777777778
+		358 : 0.002777777778
+		359 : 0.002777777778
+		360 : 0.002777777778
+state 1 {0}
+	action East
+		1 : 0.1
+		21 : 0.9
+	action West
+		1 : 1
+	action North
+		1 : 0.1
+		2 : 0.9
+	action South
+		1 : 1
+state 2 {0}
+	action East
+		2 : 0.1
+		22 : 0.9
+	action West
+		2 : 1
+	action North
+		2 : 0.1
+		3 : 0.9
+	action South
+		1 : 0.9
+		2 : 0.1
+state 3 {0}
+	action East
+		3 : 0.1
+		23 : 0.9
+	action West
+		3 : 1
+	action North
+		3 : 0.1
+		4 : 0.9
+	action South
+		2 : 0.9
+		3 : 0.1
+state 4 {0}
+	action East
+		4 : 0.1
+		24 : 0.9
+	action West
+		4 : 1
+	action North
+		4 : 0.1
+		5 : 0.9
+	action South
+		3 : 0.9
+		4 : 0.1
+state 5 {0}
+	action East
+		5 : 0.1
+		25 : 0.9
+	action West
+		5 : 1
+	action North
+		5 : 0.1
+		6 : 0.9
+	action South
+		4 : 0.9
+		5 : 0.1
+state 6 {0}
+	action East
+		6 : 0.1
+		26 : 0.9
+	action West
+		6 : 1
+	action North
+		6 : 0.1
+		7 : 0.9
+	action South
+		5 : 0.9
+		6 : 0.1
+state 7 {0}
+	action East
+		7 : 0.1
+		27 : 0.9
+	action West
+		7 : 1
+	action North
+		7 : 0.1
+		8 : 0.9
+	action South
+		6 : 0.9
+		7 : 0.1
+state 8 {0}
+	action East
+		8 : 0.1
+		28 : 0.9
+	action West
+		8 : 1
+	action North
+		8 : 0.1
+		9 : 0.9
+	action South
+		7 : 0.9
+		8 : 0.1
+state 9 {0}
+	action East
+		9 : 0.1
+		29 : 0.9
+	action West
+		9 : 1
+	action North
+		9 : 0.1
+		10 : 0.9
+	action South
+		8 : 0.9
+		9 : 0.1
+state 10 {0}
+	action East
+		10 : 0.1
+		30 : 0.9
+	action West
+		10 : 1
+	action North
+		10 : 0.1
+		11 : 0.9
+	action South
+		9 : 0.9
+		10 : 0.1
+state 11 {0}
+	action East
+		11 : 0.1
+		31 : 0.9
+	action West
+		11 : 1
+	action North
+		11 : 0.1
+		12 : 0.9
+	action South
+		10 : 0.9
+		11 : 0.1
+state 12 {0}
+	action East
+		12 : 0.1
+		32 : 0.9
+	action West
+		12 : 1
+	action North
+		12 : 0.1
+		13 : 0.9
+	action South
+		11 : 0.9
+		12 : 0.1
+state 13 {0}
+	action East
+		13 : 0.1
+		33 : 0.9
+	action West
+		13 : 1
+	action North
+		13 : 0.1
+		14 : 0.9
+	action South
+		12 : 0.9
+		13 : 0.1
+state 14 {0}
+	action East
+		14 : 0.1
+		361 : 0.9
+	action West
+		14 : 1
+	action North
+		14 : 0.1
+		15 : 0.9
+	action South
+		13 : 0.9
+		14 : 0.1
+state 15 {0}
+	action East
+		15 : 0.1
+		34 : 0.9
+	action West
+		15 : 1
+	action North
+		15 : 0.1
+		16 : 0.9
+	action South
+		14 : 0.9
+		15 : 0.1
+state 16 {0}
+	action East
+		16 : 0.1
+		35 : 0.9
+	action West
+		16 : 1
+	action North
+		16 : 0.1
+		17 : 0.9
+	action South
+		15 : 0.9
+		16 : 0.1
+state 17 {0}
+	action East
+		17 : 0.1
+		36 : 0.9
+	action West
+		17 : 1
+	action North
+		17 : 0.1
+		18 : 0.9
+	action South
+		16 : 0.9
+		17 : 0.1
+state 18 {0}
+	action East
+		18 : 0.1
+		37 : 0.9
+	action West
+		18 : 1
+	action North
+		18 : 0.1
+		19 : 0.9
+	action South
+		17 : 0.9
+		18 : 0.1
+state 19 {0}
+	action East
+		19 : 0.1
+		38 : 0.9
+	action West
+		19 : 1
+	action North
+		19 : 0.1
+		20 : 0.9
+	action South
+		18 : 0.9
+		19 : 0.1
+state 20 {0}
+	action East
+		20 : 0.1
+		39 : 0.9
+	action West
+		20 : 1
+	action North
+		20 : 1
+	action South
+		19 : 0.9
+		20 : 0.1
+state 21 {0}
+	action East
+		21 : 0.1
+		40 : 0.9
+	action West
+		1 : 0.9
+		21 : 0.1
+	action North
+		21 : 0.1
+		22 : 0.9
+	action South
+		21 : 1
+state 22 {0}
+	action East
+		22 : 0.1
+		41 : 0.9
+	action West
+		2 : 0.9
+		22 : 0.1
+	action North
+		22 : 0.1
+		23 : 0.9
+	action South
+		21 : 0.9
+		22 : 0.1
+state 23 {0}
+	action East
+		23 : 0.1
+		42 : 0.9
+	action West
+		3 : 0.9
+		23 : 0.1
+	action North
+		23 : 0.1
+		24 : 0.9
+	action South
+		22 : 0.9
+		23 : 0.1
+state 24 {0}
+	action East
+		24 : 0.1
+		43 : 0.9
+	action West
+		4 : 0.9
+		24 : 0.1
+	action North
+		24 : 0.1
+		25 : 0.9
+	action South
+		23 : 0.9
+		24 : 0.1
+state 25 {0}
+	action East
+		25 : 0.1
+		44 : 0.9
+	action West
+		5 : 0.9
+		25 : 0.1
+	action North
+		25 : 0.1
+		26 : 0.9
+	action South
+		24 : 0.9
+		25 : 0.1
+state 26 {0}
+	action East
+		26 : 0.1
+		362 : 0.9
+	action West
+		6 : 0.9
+		26 : 0.1
+	action North
+		26 : 0.1
+		27 : 0.9
+	action South
+		25 : 0.9
+		26 : 0.1
+state 27 {0}
+	action East
+		27 : 0.1
+		45 : 0.9
+	action West
+		7 : 0.9
+		27 : 0.1
+	action North
+		27 : 0.1
+		28 : 0.9
+	action South
+		26 : 0.9
+		27 : 0.1
+state 28 {0}
+	action East
+		28 : 0.1
+		46 : 0.9
+	action West
+		8 : 0.9
+		28 : 0.1
+	action North
+		28 : 0.1
+		29 : 0.9
+	action South
+		27 : 0.9
+		28 : 0.1
+state 29 {0}
+	action East
+		29 : 0.1
+		47 : 0.9
+	action West
+		9 : 0.9
+		29 : 0.1
+	action North
+		29 : 0.1
+		30 : 0.9
+	action South
+		28 : 0.9
+		29 : 0.1
+state 30 {0}
+	action East
+		30 : 0.1
+		48 : 0.9
+	action West
+		10 : 0.9
+		30 : 0.1
+	action North
+		30 : 0.1
+		31 : 0.9
+	action South
+		29 : 0.9
+		30 : 0.1
+state 31 {0}
+	action East
+		31 : 0.1
+		49 : 0.9
+	action West
+		11 : 0.9
+		31 : 0.1
+	action North
+		31 : 0.1
+		32 : 0.9
+	action South
+		30 : 0.9
+		31 : 0.1
+state 32 {0}
+	action East
+		32 : 0.1
+		50 : 0.9
+	action West
+		12 : 0.9
+		32 : 0.1
+	action North
+		32 : 0.1
+		33 : 0.9
+	action South
+		31 : 0.9
+		32 : 0.1
+state 33 {0}
+	action East
+		33 : 0.1
+		51 : 0.9
+	action West
+		13 : 0.9
+		33 : 0.1
+	action North
+		33 : 0.1
+		361 : 0.9
+	action South
+		32 : 0.9
+		33 : 0.1
+state 34 {0}
+	action East
+		34 : 0.1
+		53 : 0.9
+	action West
+		15 : 0.9
+		34 : 0.1
+	action North
+		34 : 0.1
+		35 : 0.9
+	action South
+		34 : 0.1
+		361 : 0.9
+state 35 {0}
+	action East
+		35 : 0.1
+		54 : 0.9
+	action West
+		16 : 0.9
+		35 : 0.1
+	action North
+		35 : 0.1
+		36 : 0.9
+	action South
+		34 : 0.9
+		35 : 0.1
+state 36 {0}
+	action East
+		36 : 0.1
+		55 : 0.9
+	action West
+		17 : 0.9
+		36 : 0.1
+	action North
+		36 : 0.1
+		37 : 0.9
+	action South
+		35 : 0.9
+		36 : 0.1
+state 37 {0}
+	action East
+		37 : 0.1
+		56 : 0.9
+	action West
+		18 : 0.9
+		37 : 0.1
+	action North
+		37 : 0.1
+		38 : 0.9
+	action South
+		36 : 0.9
+		37 : 0.1
+state 38 {0}
+	action East
+		38 : 0.1
+		57 : 0.9
+	action West
+		19 : 0.9
+		38 : 0.1
+	action North
+		38 : 0.1
+		39 : 0.9
+	action South
+		37 : 0.9
+		38 : 0.1
+state 39 {0}
+	action East
+		39 : 0.1
+		58 : 0.9
+	action West
+		20 : 0.9
+		39 : 0.1
+	action North
+		39 : 1
+	action South
+		38 : 0.9
+		39 : 0.1
+state 40 {0}
+	action East
+		40 : 0.1
+		59 : 0.9
+	action West
+		21 : 0.9
+		40 : 0.1
+	action North
+		40 : 0.1
+		41 : 0.9
+	action South
+		40 : 1
+state 41 {0}
+	action East
+		41 : 0.1
+		60 : 0.9
+	action West
+		22 : 0.9
+		41 : 0.1
+	action North
+		41 : 0.1
+		42 : 0.9
+	action South
+		40 : 0.9
+		41 : 0.1
+state 42 {0}
+	action East
+		42 : 0.1
+		61 : 0.9
+	action West
+		23 : 0.9
+		42 : 0.1
+	action North
+		42 : 0.1
+		43 : 0.9
+	action South
+		41 : 0.9
+		42 : 0.1
+state 43 {0}
+	action East
+		43 : 0.1
+		62 : 0.9
+	action West
+		24 : 0.9
+		43 : 0.1
+	action North
+		43 : 0.1
+		44 : 0.9
+	action South
+		42 : 0.9
+		43 : 0.1
+state 44 {0}
+	action East
+		44 : 0.1
+		63 : 0.9
+	action West
+		25 : 0.9
+		44 : 0.1
+	action North
+		44 : 0.1
+		362 : 0.9
+	action South
+		43 : 0.9
+		44 : 0.1
+state 45 {0}
+	action East
+		45 : 0.1
+		363 : 0.9
+	action West
+		27 : 0.9
+		45 : 0.1
+	action North
+		45 : 0.1
+		46 : 0.9
+	action South
+		45 : 0.1
+		362 : 0.9
+state 46 {0}
+	action East
+		46 : 0.1
+		364 : 0.9
+	action West
+		28 : 0.9
+		46 : 0.1
+	action North
+		46 : 0.1
+		47 : 0.9
+	action South
+		45 : 0.9
+		46 : 0.1
+state 47 {0}
+	action East
+		47 : 0.1
+		365 : 0.9
+	action West
+		29 : 0.9
+		47 : 0.1
+	action North
+		47 : 0.1
+		48 : 0.9
+	action South
+		46 : 0.9
+		47 : 0.1
+state 48 {0}
+	action East
+		48 : 0.1
+		64 : 0.9
+	action West
+		30 : 0.9
+		48 : 0.1
+	action North
+		48 : 0.1
+		49 : 0.9
+	action South
+		47 : 0.9
+		48 : 0.1
+state 49 {0}
+	action East
+		49 : 0.1
+		65 : 0.9
+	action West
+		31 : 0.9
+		49 : 0.1
+	action North
+		49 : 0.1
+		50 : 0.9
+	action South
+		48 : 0.9
+		49 : 0.1
+state 50 {0}
+	action East
+		50 : 0.1
+		66 : 0.9
+	action West
+		32 : 0.9
+		50 : 0.1
+	action North
+		50 : 0.1
+		51 : 0.9
+	action South
+		49 : 0.9
+		50 : 0.1
+state 51 {0}
+	action East
+		51 : 0.1
+		67 : 0.9
+	action West
+		33 : 0.9
+		51 : 0.1
+	action North
+		51 : 0.1
+		52 : 0.9
+	action South
+		50 : 0.9
+		51 : 0.1
+state 52 {0}
+	action East
+		52 : 0.1
+		68 : 0.9
+	action West
+		52 : 0.1
+		361 : 0.9
+	action North
+		52 : 0.1
+		53 : 0.9
+	action South
+		51 : 0.9
+		52 : 0.1
+state 53 {0}
+	action East
+		53 : 0.1
+		69 : 0.9
+	action West
+		34 : 0.9
+		53 : 0.1
+	action North
+		53 : 0.1
+		54 : 0.9
+	action South
+		52 : 0.9
+		53 : 0.1
+state 54 {0}
+	action East
+		54 : 0.1
+		70 : 0.9
+	action West
+		35 : 0.9
+		54 : 0.1
+	action North
+		54 : 0.1
+		55 : 0.9
+	action South
+		53 : 0.9
+		54 : 0.1
+state 55 {0}
+	action East
+		55 : 0.1
+		71 : 0.9
+	action West
+		36 : 0.9
+		55 : 0.1
+	action North
+		55 : 0.1
+		56 : 0.9
+	action South
+		54 : 0.9
+		55 : 0.1
+state 56 {0}
+	action East
+		56 : 0.1
+		72 : 0.9
+	action West
+		37 : 0.9
+		56 : 0.1
+	action North
+		56 : 0.1
+		57 : 0.9
+	action South
+		55 : 0.9
+		56 : 0.1
+state 57 {0}
+	action East
+		57 : 0.1
+		73 : 0.9
+	action West
+		38 : 0.9
+		57 : 0.1
+	action North
+		57 : 0.1
+		58 : 0.9
+	action South
+		56 : 0.9
+		57 : 0.1
+state 58 {0}
+	action East
+		58 : 0.1
+		74 : 0.9
+	action West
+		39 : 0.9
+		58 : 0.1
+	action North
+		58 : 1
+	action South
+		57 : 0.9
+		58 : 0.1
+state 59 {0}
+	action East
+		59 : 0.1
+		75 : 0.9
+	action West
+		40 : 0.9
+		59 : 0.1
+	action North
+		59 : 0.1
+		60 : 0.9
+	action South
+		59 : 1
+state 60 {0}
+	action East
+		60 : 0.1
+		76 : 0.9
+	action West
+		41 : 0.9
+		60 : 0.1
+	action North
+		60 : 0.1
+		61 : 0.9
+	action South
+		59 : 0.9
+		60 : 0.1
+state 61 {0}
+	action East
+		61 : 0.1
+		77 : 0.9
+	action West
+		42 : 0.9
+		61 : 0.1
+	action North
+		61 : 0.1
+		62 : 0.9
+	action South
+		60 : 0.9
+		61 : 0.1
+state 62 {0}
+	action East
+		62 : 0.1
+		366 : 0.9
+	action West
+		43 : 0.9
+		62 : 0.1
+	action North
+		62 : 0.1
+		63 : 0.9
+	action South
+		61 : 0.9
+		62 : 0.1
+state 63 {0}
+	action East
+		63 : 0.1
+		78 : 0.9
+	action West
+		44 : 0.9
+		63 : 0.1
+	action North
+		63 : 0.1
+		367 : 0.9
+	action South
+		62 : 0.9
+		63 : 0.1
+state 64 {0}
+	action East
+		64 : 0.1
+		83 : 0.9
+	action West
+		48 : 0.9
+		64 : 0.1
+	action North
+		64 : 0.1
+		65 : 0.9
+	action South
+		64 : 0.1
+		365 : 0.9
+state 65 {0}
+	action East
+		65 : 0.1
+		84 : 0.9
+	action West
+		49 : 0.9
+		65 : 0.1
+	action North
+		65 : 0.1
+		66 : 0.9
+	action South
+		64 : 0.9
+		65 : 0.1
+state 66 {0}
+	action East
+		66 : 0.1
+		85 : 0.9
+	action West
+		50 : 0.9
+		66 : 0.1
+	action North
+		66 : 0.1
+		67 : 0.9
+	action South
+		65 : 0.9
+		66 : 0.1
+state 67 {0}
+	action East
+		67 : 0.1
+		86 : 0.9
+	action West
+		51 : 0.9
+		67 : 0.1
+	action North
+		67 : 0.1
+		68 : 0.9
+	action South
+		66 : 0.9
+		67 : 0.1
+state 68 {0}
+	action East
+		68 : 0.1
+		87 : 0.9
+	action West
+		52 : 0.9
+		68 : 0.1
+	action North
+		68 : 0.1
+		69 : 0.9
+	action South
+		67 : 0.9
+		68 : 0.1
+state 69 {0}
+	action East
+		69 : 0.1
+		88 : 0.9
+	action West
+		53 : 0.9
+		69 : 0.1
+	action North
+		69 : 0.1
+		70 : 0.9
+	action South
+		68 : 0.9
+		69 : 0.1
+state 70 {0}
+	action East
+		70 : 0.1
+		89 : 0.9
+	action West
+		54 : 0.9
+		70 : 0.1
+	action North
+		70 : 0.1
+		71 : 0.9
+	action South
+		69 : 0.9
+		70 : 0.1
+state 71 {0}
+	action East
+		71 : 0.1
+		90 : 0.9
+	action West
+		55 : 0.9
+		71 : 0.1
+	action North
+		71 : 0.1
+		72 : 0.9
+	action South
+		70 : 0.9
+		71 : 0.1
+state 72 {0}
+	action East
+		72 : 0.1
+		91 : 0.9
+	action West
+		56 : 0.9
+		72 : 0.1
+	action North
+		72 : 0.1
+		73 : 0.9
+	action South
+		71 : 0.9
+		72 : 0.1
+state 73 {0}
+	action East
+		73 : 0.1
+		92 : 0.9
+	action West
+		57 : 0.9
+		73 : 0.1
+	action North
+		73 : 0.1
+		74 : 0.9
+	action South
+		72 : 0.9
+		73 : 0.1
+state 74 {0}
+	action East
+		74 : 0.1
+		93 : 0.9
+	action West
+		58 : 0.9
+		74 : 0.1
+	action North
+		74 : 1
+	action South
+		73 : 0.9
+		74 : 0.1
+state 75 {0}
+	action East
+		75 : 0.1
+		94 : 0.9
+	action West
+		59 : 0.9
+		75 : 0.1
+	action North
+		75 : 0.1
+		76 : 0.9
+	action South
+		75 : 1
+state 76 {0}
+	action East
+		76 : 0.1
+		95 : 0.9
+	action West
+		60 : 0.9
+		76 : 0.1
+	action North
+		76 : 0.1
+		77 : 0.9
+	action South
+		75 : 0.9
+		76 : 0.1
+state 77 {0}
+	action East
+		77 : 0.1
+		368 : 0.9
+	action West
+		61 : 0.9
+		77 : 0.1
+	action North
+		77 : 0.1
+		366 : 0.9
+	action South
+		76 : 0.9
+		77 : 0.1
+state 78 {0}
+	action East
+		78 : 0.1
+		369 : 0.9
+	action West
+		63 : 0.9
+		78 : 0.1
+	action North
+		78 : 0.1
+		79 : 0.9
+	action South
+		78 : 0.1
+		366 : 0.9
+state 79 {0}
+	action East
+		79 : 0.1
+		96 : 0.9
+	action West
+		79 : 0.1
+		367 : 0.9
+	action North
+		79 : 0.1
+		80 : 0.9
+	action South
+		78 : 0.9
+		79 : 0.1
+state 80 {0}
+	action East
+		80 : 0.1
+		97 : 0.9
+	action West
+		80 : 0.1
+		363 : 0.9
+	action North
+		80 : 0.1
+		81 : 0.9
+	action South
+		79 : 0.9
+		80 : 0.1
+state 81 {0}
+	action East
+		81 : 0.1
+		98 : 0.9
+	action West
+		81 : 0.1
+		364 : 0.9
+	action North
+		81 : 0.1
+		82 : 0.9
+	action South
+		80 : 0.9
+		81 : 0.1
+state 82 {0}
+	action East
+		82 : 0.1
+		99 : 0.9
+	action West
+		82 : 0.1
+		365 : 0.9
+	action North
+		82 : 0.1
+		83 : 0.9
+	action South
+		81 : 0.9
+		82 : 0.1
+state 83 {0}
+	action East
+		83 : 0.1
+		100 : 0.9
+	action West
+		64 : 0.9
+		83 : 0.1
+	action North
+		83 : 0.1
+		84 : 0.9
+	action South
+		82 : 0.9
+		83 : 0.1
+state 84 {0}
+	action East
+		84 : 0.1
+		370 : 0.9
+	action West
+		65 : 0.9
+		84 : 0.1
+	action North
+		84 : 0.1
+		85 : 0.9
+	action South
+		83 : 0.9
+		84 : 0.1
+state 85 {0}
+	action East
+		85 : 0.1
+		371 : 0.9
+	action West
+		66 : 0.9
+		85 : 0.1
+	action North
+		85 : 0.1
+		86 : 0.9
+	action South
+		84 : 0.9
+		85 : 0.1
+state 86 {0}
+	action East
+		86 : 0.1
+		101 : 0.9
+	action West
+		67 : 0.9
+		86 : 0.1
+	action North
+		86 : 0.1
+		87 : 0.9
+	action South
+		85 : 0.9
+		86 : 0.1
+state 87 {0}
+	action East
+		87 : 0.1
+		102 : 0.9
+	action West
+		68 : 0.9
+		87 : 0.1
+	action North
+		87 : 0.1
+		88 : 0.9
+	action South
+		86 : 0.9
+		87 : 0.1
+state 88 {0}
+	action East
+		88 : 0.1
+		103 : 0.9
+	action West
+		69 : 0.9
+		88 : 0.1
+	action North
+		88 : 0.1
+		89 : 0.9
+	action South
+		87 : 0.9
+		88 : 0.1
+state 89 {0}
+	action East
+		89 : 0.1
+		372 : 0.9
+	action West
+		70 : 0.9
+		89 : 0.1
+	action North
+		89 : 0.1
+		90 : 0.9
+	action South
+		88 : 0.9
+		89 : 0.1
+state 90 {0}
+	action East
+		90 : 0.1
+		104 : 0.9
+	action West
+		71 : 0.9
+		90 : 0.1
+	action North
+		90 : 0.1
+		91 : 0.9
+	action South
+		89 : 0.9
+		90 : 0.1
+state 91 {0}
+	action East
+		91 : 0.1
+		105 : 0.9
+	action West
+		72 : 0.9
+		91 : 0.1
+	action North
+		91 : 0.1
+		92 : 0.9
+	action South
+		90 : 0.9
+		91 : 0.1
+state 92 {0}
+	action East
+		92 : 0.1
+		106 : 0.9
+	action West
+		73 : 0.9
+		92 : 0.1
+	action North
+		92 : 0.1
+		93 : 0.9
+	action South
+		91 : 0.9
+		92 : 0.1
+state 93 {0}
+	action East
+		93 : 0.1
+		107 : 0.9
+	action West
+		74 : 0.9
+		93 : 0.1
+	action North
+		93 : 1
+	action South
+		92 : 0.9
+		93 : 0.1
+state 94 {0}
+	action East
+		94 : 0.1
+		373 : 0.9
+	action West
+		75 : 0.9
+		94 : 0.1
+	action North
+		94 : 0.1
+		95 : 0.9
+	action South
+		94 : 1
+state 95 {0}
+	action East
+		95 : 0.1
+		108 : 0.9
+	action West
+		76 : 0.9
+		95 : 0.1
+	action North
+		95 : 0.1
+		368 : 0.9
+	action South
+		94 : 0.9
+		95 : 0.1
+state 96 {0}
+	action East
+		96 : 0.1
+		112 : 0.9
+	action West
+		79 : 0.9
+		96 : 0.1
+	action North
+		96 : 0.1
+		97 : 0.9
+	action South
+		96 : 0.1
+		369 : 0.9
+state 97 {0}
+	action East
+		97 : 0.1
+		374 : 0.9
+	action West
+		80 : 0.9
+		97 : 0.1
+	action North
+		97 : 0.1
+		98 : 0.9
+	action South
+		96 : 0.9
+		97 : 0.1
+state 98 {0}
+	action East
+		98 : 0.1
+		113 : 0.9
+	action West
+		81 : 0.9
+		98 : 0.1
+	action North
+		98 : 0.1
+		99 : 0.9
+	action South
+		97 : 0.9
+		98 : 0.1
+state 99 {0}
+	action East
+		99 : 0.1
+		114 : 0.9
+	action West
+		82 : 0.9
+		99 : 0.1
+	action North
+		99 : 0.1
+		100 : 0.9
+	action South
+		98 : 0.9
+		99 : 0.1
+state 100 {0}
+	action East
+		100 : 0.1
+		115 : 0.9
+	action West
+		83 : 0.9
+		100 : 0.1
+	action North
+		100 : 0.1
+		370 : 0.9
+	action South
+		99 : 0.9
+		100 : 0.1
+state 101 {0}
+	action East
+		101 : 0.1
+		116 : 0.9
+	action West
+		86 : 0.9
+		101 : 0.1
+	action North
+		101 : 0.1
+		102 : 0.9
+	action South
+		101 : 0.1
+		371 : 0.9
+state 102 {0}
+	action East
+		102 : 0.1
+		117 : 0.9
+	action West
+		87 : 0.9
+		102 : 0.1
+	action North
+		102 : 0.1
+		103 : 0.9
+	action South
+		101 : 0.9
+		102 : 0.1
+state 103 {0}
+	action East
+		103 : 0.1
+		118 : 0.9
+	action West
+		88 : 0.9
+		103 : 0.1
+	action North
+		103 : 0.1
+		372 : 0.9
+	action South
+		102 : 0.9
+		103 : 0.1
+state 104 {0}
+	action East
+		104 : 0.1
+		120 : 0.9
+	action West
+		90 : 0.9
+		104 : 0.1
+	action North
+		104 : 0.1
+		105 : 0.9
+	action South
+		104 : 0.1
+		372 : 0.9
+state 105 {0}
+	action East
+		105 : 0.1
+		121 : 0.9
+	action West
+		91 : 0.9
+		105 : 0.1
+	action North
+		105 : 0.1
+		106 : 0.9
+	action South
+		104 : 0.9
+		105 : 0.1
+state 106 {0}
+	action East
+		106 : 0.1
+		122 : 0.9
+	action West
+		92 : 0.9
+		106 : 0.1
+	action North
+		106 : 0.1
+		107 : 0.9
+	action South
+		105 : 0.9
+		106 : 0.1
+state 107 {0}
+	action East
+		107 : 0.1
+		123 : 0.9
+	action West
+		93 : 0.9
+		107 : 0.1
+	action North
+		107 : 1
+	action South
+		106 : 0.9
+		107 : 0.1
+state 108 {0}
+	action East
+		108 : 0.1
+		125 : 0.9
+	action West
+		95 : 0.9
+		108 : 0.1
+	action North
+		108 : 0.1
+		109 : 0.9
+	action South
+		108 : 0.1
+		373 : 0.9
+state 109 {0}
+	action East
+		109 : 0.1
+		126 : 0.9
+	action West
+		109 : 0.1
+		368 : 0.9
+	action North
+		109 : 0.1
+		110 : 0.9
+	action South
+		108 : 0.9
+		109 : 0.1
+state 110 {0}
+	action East
+		110 : 0.1
+		127 : 0.9
+	action West
+		110 : 0.1
+		375 : 0.9
+	action North
+		110 : 0.1
+		111 : 0.9
+	action South
+		109 : 0.9
+		110 : 0.1
+state 111 {0}
+	action East
+		111 : 0.1
+		128 : 0.9
+	action West
+		111 : 0.1
+		369 : 0.9
+	action North
+		111 : 0.1
+		112 : 0.9
+	action South
+		110 : 0.9
+		111 : 0.1
+state 112 {0}
+	action East
+		112 : 0.1
+		129 : 0.9
+	action West
+		96 : 0.9
+		112 : 0.1
+	action North
+		112 : 0.1
+		374 : 0.9
+	action South
+		111 : 0.9
+		112 : 0.1
+state 113 {0}
+	action East
+		113 : 0.1
+		131 : 0.9
+	action West
+		98 : 0.9
+		113 : 0.1
+	action North
+		113 : 0.1
+		114 : 0.9
+	action South
+		113 : 0.1
+		374 : 0.9
+state 114 {0}
+	action East
+		114 : 0.1
+		132 : 0.9
+	action West
+		99 : 0.9
+		114 : 0.1
+	action North
+		114 : 0.1
+		115 : 0.9
+	action South
+		113 : 0.9
+		114 : 0.1
+state 115 {0}
+	action East
+		115 : 0.1
+		133 : 0.9
+	action West
+		100 : 0.9
+		115 : 0.1
+	action North
+		115 : 0.1
+		376 : 0.9
+	action South
+		114 : 0.9
+		115 : 0.1
+state 116 {0}
+	action East
+		116 : 0.1
+		136 : 0.9
+	action West
+		101 : 0.9
+		116 : 0.1
+	action North
+		116 : 0.1
+		117 : 0.9
+	action South
+		116 : 0.1
+		377 : 0.9
+state 117 {0}
+	action East
+		117 : 0.1
+		137 : 0.9
+	action West
+		102 : 0.9
+		117 : 0.1
+	action North
+		117 : 0.1
+		118 : 0.9
+	action South
+		116 : 0.9
+		117 : 0.1
+state 118 {0}
+	action East
+		118 : 0.1
+		138 : 0.9
+	action West
+		103 : 0.9
+		118 : 0.1
+	action North
+		118 : 0.1
+		119 : 0.9
+	action South
+		117 : 0.9
+		118 : 0.1
+state 119 {0}
+	action East
+		119 : 0.1
+		139 : 0.9
+	action West
+		119 : 0.1
+		372 : 0.9
+	action North
+		119 : 0.1
+		120 : 0.9
+	action South
+		118 : 0.9
+		119 : 0.1
+state 120 {0}
+	action East
+		120 : 0.1
+		378 : 0.9
+	action West
+		104 : 0.9
+		120 : 0.1
+	action North
+		120 : 0.1
+		121 : 0.9
+	action South
+		119 : 0.9
+		120 : 0.1
+state 121 {0}
+	action East
+		121 : 0.1
+		140 : 0.9
+	action West
+		105 : 0.9
+		121 : 0.1
+	action North
+		121 : 0.1
+		122 : 0.9
+	action South
+		120 : 0.9
+		121 : 0.1
+state 122 {0}
+	action East
+		122 : 0.1
+		141 : 0.9
+	action West
+		106 : 0.9
+		122 : 0.1
+	action North
+		122 : 0.1
+		123 : 0.9
+	action South
+		121 : 0.9
+		122 : 0.1
+state 123 {0}
+	action East
+		123 : 0.1
+		142 : 0.9
+	action West
+		107 : 0.9
+		123 : 0.1
+	action North
+		123 : 1
+	action South
+		122 : 0.9
+		123 : 0.1
+state 124 {0}
+	action East
+		124 : 0.1
+		143 : 0.9
+	action West
+		124 : 0.1
+		373 : 0.9
+	action North
+		124 : 0.1
+		125 : 0.9
+	action South
+		124 : 1
+state 125 {0}
+	action East
+		125 : 0.1
+		144 : 0.9
+	action West
+		108 : 0.9
+		125 : 0.1
+	action North
+		125 : 0.1
+		126 : 0.9
+	action South
+		124 : 0.9
+		125 : 0.1
+state 126 {0}
+	action East
+		126 : 0.1
+		145 : 0.9
+	action West
+		109 : 0.9
+		126 : 0.1
+	action North
+		126 : 0.1
+		127 : 0.9
+	action South
+		125 : 0.9
+		126 : 0.1
+state 127 {0}
+	action East
+		127 : 0.1
+		146 : 0.9
+	action West
+		110 : 0.9
+		127 : 0.1
+	action North
+		127 : 0.1
+		128 : 0.9
+	action South
+		126 : 0.9
+		127 : 0.1
+state 128 {0}
+	action East
+		128 : 0.1
+		147 : 0.9
+	action West
+		111 : 0.9
+		128 : 0.1
+	action North
+		128 : 0.1
+		129 : 0.9
+	action South
+		127 : 0.9
+		128 : 0.1
+state 129 {0}
+	action East
+		129 : 0.1
+		148 : 0.9
+	action West
+		112 : 0.9
+		129 : 0.1
+	action North
+		129 : 0.1
+		130 : 0.9
+	action South
+		128 : 0.9
+		129 : 0.1
+state 130 {0}
+	action East
+		130 : 0.1
+		379 : 0.9
+	action West
+		130 : 0.1
+		374 : 0.9
+	action North
+		130 : 0.1
+		131 : 0.9
+	action South
+		129 : 0.9
+		130 : 0.1
+state 131 {0}
+	action East
+		131 : 0.1
+		149 : 0.9
+	action West
+		113 : 0.9
+		131 : 0.1
+	action North
+		131 : 0.1
+		132 : 0.9
+	action South
+		130 : 0.9
+		131 : 0.1
+state 132 {0}
+	action East
+		132 : 0.1
+		150 : 0.9
+	action West
+		114 : 0.9
+		132 : 0.1
+	action North
+		132 : 0.1
+		133 : 0.9
+	action South
+		131 : 0.9
+		132 : 0.1
+state 133 {0}
+	action East
+		133 : 0.1
+		151 : 0.9
+	action West
+		115 : 0.9
+		133 : 0.1
+	action North
+		133 : 0.1
+		134 : 0.9
+	action South
+		132 : 0.9
+		133 : 0.1
+state 134 {0}
+	action East
+		134 : 0.1
+		152 : 0.9
+	action West
+		134 : 0.1
+		376 : 0.9
+	action North
+		134 : 0.1
+		135 : 0.9
+	action South
+		133 : 0.9
+		134 : 0.1
+state 135 {0}
+	action East
+		135 : 0.1
+		153 : 0.9
+	action West
+		135 : 0.1
+		377 : 0.9
+	action North
+		135 : 0.1
+		136 : 0.9
+	action South
+		134 : 0.9
+		135 : 0.1
+state 136 {0}
+	action East
+		136 : 0.1
+		154 : 0.9
+	action West
+		116 : 0.9
+		136 : 0.1
+	action North
+		136 : 0.1
+		137 : 0.9
+	action South
+		135 : 0.9
+		136 : 0.1
+state 137 {0}
+	action East
+		137 : 0.1
+		155 : 0.9
+	action West
+		117 : 0.9
+		137 : 0.1
+	action North
+		137 : 0.1
+		138 : 0.9
+	action South
+		136 : 0.9
+		137 : 0.1
+state 138 {0}
+	action East
+		138 : 0.1
+		156 : 0.9
+	action West
+		118 : 0.9
+		138 : 0.1
+	action North
+		138 : 0.1
+		139 : 0.9
+	action South
+		137 : 0.9
+		138 : 0.1
+state 139 {0}
+	action East
+		139 : 0.1
+		157 : 0.9
+	action West
+		119 : 0.9
+		139 : 0.1
+	action North
+		139 : 0.1
+		378 : 0.9
+	action South
+		138 : 0.9
+		139 : 0.1
+state 140 {0}
+	action East
+		140 : 0.1
+		159 : 0.9
+	action West
+		121 : 0.9
+		140 : 0.1
+	action North
+		140 : 0.1
+		141 : 0.9
+	action South
+		140 : 0.1
+		378 : 0.9
+state 141 {0}
+	action East
+		141 : 0.1
+		160 : 0.9
+	action West
+		122 : 0.9
+		141 : 0.1
+	action North
+		141 : 0.1
+		142 : 0.9
+	action South
+		140 : 0.9
+		141 : 0.1
+state 142 {0}
+	action East
+		142 : 0.1
+		161 : 0.9
+	action West
+		123 : 0.9
+		142 : 0.1
+	action North
+		142 : 1
+	action South
+		141 : 0.9
+		142 : 0.1
+state 143 {0}
+	action East
+		143 : 0.1
+		162 : 0.9
+	action West
+		124 : 0.9
+		143 : 0.1
+	action North
+		143 : 0.1
+		144 : 0.9
+	action South
+		143 : 1
+state 144 {0}
+	action East
+		144 : 0.1
+		163 : 0.9
+	action West
+		125 : 0.9
+		144 : 0.1
+	action North
+		144 : 0.1
+		145 : 0.9
+	action South
+		143 : 0.9
+		144 : 0.1
+state 145 {0}
+	action East
+		145 : 0.1
+		164 : 0.9
+	action West
+		126 : 0.9
+		145 : 0.1
+	action North
+		145 : 0.1
+		146 : 0.9
+	action South
+		144 : 0.9
+		145 : 0.1
+state 146 {0}
+	action East
+		146 : 0.1
+		165 : 0.9
+	action West
+		127 : 0.9
+		146 : 0.1
+	action North
+		146 : 0.1
+		147 : 0.9
+	action South
+		145 : 0.9
+		146 : 0.1
+state 147 {0}
+	action East
+		147 : 0.1
+		380 : 0.9
+	action West
+		128 : 0.9
+		147 : 0.1
+	action North
+		147 : 0.1
+		148 : 0.9
+	action South
+		146 : 0.9
+		147 : 0.1
+state 148 {0}
+	action East
+		148 : 0.1
+		166 : 0.9
+	action West
+		129 : 0.9
+		148 : 0.1
+	action North
+		148 : 0.1
+		379 : 0.9
+	action South
+		147 : 0.9
+		148 : 0.1
+state 149 {0}
+	action East
+		149 : 0.1
+		168 : 0.9
+	action West
+		131 : 0.9
+		149 : 0.1
+	action North
+		149 : 0.1
+		150 : 0.9
+	action South
+		149 : 0.1
+		379 : 0.9
+state 150 {0}
+	action East
+		150 : 0.1
+		169 : 0.9
+	action West
+		132 : 0.9
+		150 : 0.1
+	action North
+		150 : 0.1
+		151 : 0.9
+	action South
+		149 : 0.9
+		150 : 0.1
+state 151 {0}
+	action East
+		151 : 0.1
+		170 : 0.9
+	action West
+		133 : 0.9
+		151 : 0.1
+	action North
+		151 : 0.1
+		152 : 0.9
+	action South
+		150 : 0.9
+		151 : 0.1
+state 152 {0}
+	action East
+		152 : 0.1
+		171 : 0.9
+	action West
+		134 : 0.9
+		152 : 0.1
+	action North
+		152 : 0.1
+		153 : 0.9
+	action South
+		151 : 0.9
+		152 : 0.1
+state 153 {0}
+	action East
+		153 : 0.1
+		381 : 0.9
+	action West
+		135 : 0.9
+		153 : 0.1
+	action North
+		153 : 0.1
+		154 : 0.9
+	action South
+		152 : 0.9
+		153 : 0.1
+state 154 {0}
+	action East
+		154 : 0.1
+		172 : 0.9
+	action West
+		136 : 0.9
+		154 : 0.1
+	action North
+		154 : 0.1
+		155 : 0.9
+	action South
+		153 : 0.9
+		154 : 0.1
+state 155 {0}
+	action East
+		155 : 0.1
+		173 : 0.9
+	action West
+		137 : 0.9
+		155 : 0.1
+	action North
+		155 : 0.1
+		156 : 0.9
+	action South
+		154 : 0.9
+		155 : 0.1
+state 156 {0}
+	action East
+		156 : 0.1
+		174 : 0.9
+	action West
+		138 : 0.9
+		156 : 0.1
+	action North
+		156 : 0.1
+		157 : 0.9
+	action South
+		155 : 0.9
+		156 : 0.1
+state 157 {0}
+	action East
+		157 : 0.1
+		175 : 0.9
+	action West
+		139 : 0.9
+		157 : 0.1
+	action North
+		157 : 0.1
+		158 : 0.9
+	action South
+		156 : 0.9
+		157 : 0.1
+state 158 {0}
+	action East
+		158 : 0.1
+		176 : 0.9
+	action West
+		158 : 0.1
+		378 : 0.9
+	action North
+		158 : 0.1
+		159 : 0.9
+	action South
+		157 : 0.9
+		158 : 0.1
+state 159 {0}
+	action East
+		159 : 0.1
+		382 : 0.9
+	action West
+		140 : 0.9
+		159 : 0.1
+	action North
+		159 : 0.1
+		160 : 0.9
+	action South
+		158 : 0.9
+		159 : 0.1
+state 160 {0}
+	action East
+		160 : 0.1
+		177 : 0.9
+	action West
+		141 : 0.9
+		160 : 0.1
+	action North
+		160 : 0.1
+		161 : 0.9
+	action South
+		159 : 0.9
+		160 : 0.1
+state 161 {0}
+	action East
+		161 : 0.1
+		178 : 0.9
+	action West
+		142 : 0.9
+		161 : 0.1
+	action North
+		161 : 1
+	action South
+		160 : 0.9
+		161 : 0.1
+state 162 {0}
+	action East
+		162 : 0.1
+		179 : 0.9
+	action West
+		143 : 0.9
+		162 : 0.1
+	action North
+		162 : 0.1
+		163 : 0.9
+	action South
+		162 : 1
+state 163 {0}
+	action East
+		163 : 0.1
+		383 : 0.9
+	action West
+		144 : 0.9
+		163 : 0.1
+	action North
+		163 : 0.1
+		164 : 0.9
+	action South
+		162 : 0.9
+		163 : 0.1
+state 164 {0}
+	action East
+		164 : 0.1
+		180 : 0.9
+	action West
+		145 : 0.9
+		164 : 0.1
+	action North
+		164 : 0.1
+		165 : 0.9
+	action South
+		163 : 0.9
+		164 : 0.1
+state 165 {0}
+	action East
+		165 : 0.1
+		181 : 0.9
+	action West
+		146 : 0.9
+		165 : 0.1
+	action North
+		165 : 0.1
+		380 : 0.9
+	action South
+		164 : 0.9
+		165 : 0.1
+state 166 {0}
+	action East
+		166 : 0.1
+		183 : 0.9
+	action West
+		148 : 0.9
+		166 : 0.1
+	action North
+		166 : 0.1
+		167 : 0.9
+	action South
+		166 : 0.1
+		380 : 0.9
+state 167 {0}
+	action East
+		167 : 0.1
+		184 : 0.9
+	action West
+		167 : 0.1
+		379 : 0.9
+	action North
+		167 : 0.1
+		168 : 0.9
+	action South
+		166 : 0.9
+		167 : 0.1
+state 168 {0}
+	action East
+		168 : 0.1
+		185 : 0.9
+	action West
+		149 : 0.9
+		168 : 0.1
+	action North
+		168 : 0.1
+		169 : 0.9
+	action South
+		167 : 0.9
+		168 : 0.1
+state 169 {0}
+	action East
+		169 : 0.1
+		186 : 0.9
+	action West
+		150 : 0.9
+		169 : 0.1
+	action North
+		169 : 0.1
+		170 : 0.9
+	action South
+		168 : 0.9
+		169 : 0.1
+state 170 {0}
+	action East
+		170 : 0.1
+		187 : 0.9
+	action West
+		151 : 0.9
+		170 : 0.1
+	action North
+		170 : 0.1
+		171 : 0.9
+	action South
+		169 : 0.9
+		170 : 0.1
+state 171 {0}
+	action East
+		171 : 0.1
+		384 : 0.9
+	action West
+		152 : 0.9
+		171 : 0.1
+	action North
+		171 : 0.1
+		381 : 0.9
+	action South
+		170 : 0.9
+		171 : 0.1
+state 172 {0}
+	action East
+		172 : 0.1
+		189 : 0.9
+	action West
+		154 : 0.9
+		172 : 0.1
+	action North
+		172 : 0.1
+		173 : 0.9
+	action South
+		172 : 0.1
+		381 : 0.9
+state 173 {0}
+	action East
+		173 : 0.1
+		190 : 0.9
+	action West
+		155 : 0.9
+		173 : 0.1
+	action North
+		173 : 0.1
+		174 : 0.9
+	action South
+		172 : 0.9
+		173 : 0.1
+state 174 {0}
+	action East
+		174 : 0.1
+		191 : 0.9
+	action West
+		156 : 0.9
+		174 : 0.1
+	action North
+		174 : 0.1
+		175 : 0.9
+	action South
+		173 : 0.9
+		174 : 0.1
+state 175 {0}
+	action East
+		175 : 0.1
+		192 : 0.9
+	action West
+		157 : 0.9
+		175 : 0.1
+	action North
+		175 : 0.1
+		176 : 0.9
+	action South
+		174 : 0.9
+		175 : 0.1
+state 176 {0}
+	action East
+		176 : 0.1
+		193 : 0.9
+	action West
+		158 : 0.9
+		176 : 0.1
+	action North
+		176 : 0.1
+		382 : 0.9
+	action South
+		175 : 0.9
+		176 : 0.1
+state 177 {0}
+	action East
+		177 : 0.1
+		194 : 0.9
+	action West
+		160 : 0.9
+		177 : 0.1
+	action North
+		177 : 0.1
+		178 : 0.9
+	action South
+		177 : 0.1
+		382 : 0.9
+state 178 {0}
+	action East
+		178 : 0.1
+		195 : 0.9
+	action West
+		161 : 0.9
+		178 : 0.1
+	action North
+		178 : 1
+	action South
+		177 : 0.9
+		178 : 0.1
+state 179 {0}
+	action East
+		179 : 0.1
+		385 : 0.9
+	action West
+		162 : 0.9
+		179 : 0.1
+	action North
+		179 : 0.1
+		383 : 0.9
+	action South
+		179 : 1
+state 180 {0}
+	action East
+		180 : 0.1
+		197 : 0.9
+	action West
+		164 : 0.9
+		180 : 0.1
+	action North
+		180 : 0.1
+		181 : 0.9
+	action South
+		180 : 0.1
+		383 : 0.9
+state 181 {0}
+	action East
+		181 : 0.1
+		198 : 0.9
+	action West
+		165 : 0.9
+		181 : 0.1
+	action North
+		181 : 0.1
+		182 : 0.9
+	action South
+		180 : 0.9
+		181 : 0.1
+state 182 {0}
+	action East
+		182 : 0.1
+		199 : 0.9
+	action West
+		182 : 0.1
+		380 : 0.9
+	action North
+		182 : 0.1
+		183 : 0.9
+	action South
+		181 : 0.9
+		182 : 0.1
+state 183 {0}
+	action East
+		183 : 0.1
+		200 : 0.9
+	action West
+		166 : 0.9
+		183 : 0.1
+	action North
+		183 : 0.1
+		184 : 0.9
+	action South
+		182 : 0.9
+		183 : 0.1
+state 184 {0}
+	action East
+		184 : 0.1
+		201 : 0.9
+	action West
+		167 : 0.9
+		184 : 0.1
+	action North
+		184 : 0.1
+		185 : 0.9
+	action South
+		183 : 0.9
+		184 : 0.1
+state 185 {0}
+	action East
+		185 : 0.1
+		202 : 0.9
+	action West
+		168 : 0.9
+		185 : 0.1
+	action North
+		185 : 0.1
+		186 : 0.9
+	action South
+		184 : 0.9
+		185 : 0.1
+state 186 {0}
+	action East
+		186 : 0.1
+		203 : 0.9
+	action West
+		169 : 0.9
+		186 : 0.1
+	action North
+		186 : 0.1
+		187 : 0.9
+	action South
+		185 : 0.9
+		186 : 0.1
+state 187 {0}
+	action East
+		187 : 0.1
+		204 : 0.9
+	action West
+		170 : 0.9
+		187 : 0.1
+	action North
+		187 : 0.1
+		384 : 0.9
+	action South
+		186 : 0.9
+		187 : 0.1
+state 188 {0}
+	action East
+		188 : 0.1
+		206 : 0.9
+	action West
+		188 : 0.1
+		381 : 0.9
+	action North
+		188 : 0.1
+		189 : 0.9
+	action South
+		188 : 0.1
+		384 : 0.9
+state 189 {0}
+	action East
+		189 : 0.1
+		207 : 0.9
+	action West
+		172 : 0.9
+		189 : 0.1
+	action North
+		189 : 0.1
+		190 : 0.9
+	action South
+		188 : 0.9
+		189 : 0.1
+state 190 {0}
+	action East
+		190 : 0.1
+		208 : 0.9
+	action West
+		173 : 0.9
+		190 : 0.1
+	action North
+		190 : 0.1
+		191 : 0.9
+	action South
+		189 : 0.9
+		190 : 0.1
+state 191 {0}
+	action East
+		191 : 0.1
+		209 : 0.9
+	action West
+		174 : 0.9
+		191 : 0.1
+	action North
+		191 : 0.1
+		192 : 0.9
+	action South
+		190 : 0.9
+		191 : 0.1
+state 192 {0}
+	action East
+		192 : 0.1
+		386 : 0.9
+	action West
+		175 : 0.9
+		192 : 0.1
+	action North
+		192 : 0.1
+		193 : 0.9
+	action South
+		191 : 0.9
+		192 : 0.1
+state 193 {0}
+	action East
+		193 : 0.1
+		387 : 0.9
+	action West
+		176 : 0.9
+		193 : 0.1
+	action North
+		193 : 0.1
+		388 : 0.9
+	action South
+		192 : 0.9
+		193 : 0.1
+state 194 {0}
+	action East
+		194 : 0.1
+		211 : 0.9
+	action West
+		177 : 0.9
+		194 : 0.1
+	action North
+		194 : 0.1
+		195 : 0.9
+	action South
+		194 : 0.1
+		388 : 0.9
+state 195 {0}
+	action East
+		195 : 0.1
+		212 : 0.9
+	action West
+		178 : 0.9
+		195 : 0.1
+	action North
+		195 : 1
+	action South
+		194 : 0.9
+		195 : 0.1
+state 196 {0}
+	action East
+		196 : 0.1
+		214 : 0.9
+	action West
+		196 : 0.1
+		383 : 0.9
+	action North
+		196 : 0.1
+		197 : 0.9
+	action South
+		196 : 0.1
+		385 : 0.9
+state 197 {0}
+	action East
+		197 : 0.1
+		215 : 0.9
+	action West
+		180 : 0.9
+		197 : 0.1
+	action North
+		197 : 0.1
+		198 : 0.9
+	action South
+		196 : 0.9
+		197 : 0.1
+state 198 {0}
+	action East
+		198 : 0.1
+		216 : 0.9
+	action West
+		181 : 0.9
+		198 : 0.1
+	action North
+		198 : 0.1
+		199 : 0.9
+	action South
+		197 : 0.9
+		198 : 0.1
+state 199 {0}
+	action East
+		199 : 0.1
+		217 : 0.9
+	action West
+		182 : 0.9
+		199 : 0.1
+	action North
+		199 : 0.1
+		200 : 0.9
+	action South
+		198 : 0.9
+		199 : 0.1
+state 200 {0}
+	action East
+		200 : 0.1
+		218 : 0.9
+	action West
+		183 : 0.9
+		200 : 0.1
+	action North
+		200 : 0.1
+		201 : 0.9
+	action South
+		199 : 0.9
+		200 : 0.1
+state 201 {0}
+	action East
+		201 : 0.1
+		219 : 0.9
+	action West
+		184 : 0.9
+		201 : 0.1
+	action North
+		201 : 0.1
+		202 : 0.9
+	action South
+		200 : 0.9
+		201 : 0.1
+state 202 {0}
+	action East
+		202 : 0.1
+		220 : 0.9
+	action West
+		185 : 0.9
+		202 : 0.1
+	action North
+		202 : 0.1
+		203 : 0.9
+	action South
+		201 : 0.9
+		202 : 0.1
+state 203 {0}
+	action East
+		203 : 0.1
+		221 : 0.9
+	action West
+		186 : 0.9
+		203 : 0.1
+	action North
+		203 : 0.1
+		204 : 0.9
+	action South
+		202 : 0.9
+		203 : 0.1
+state 204 {0}
+	action East
+		204 : 0.1
+		222 : 0.9
+	action West
+		187 : 0.9
+		204 : 0.1
+	action North
+		204 : 0.1
+		205 : 0.9
+	action South
+		203 : 0.9
+		204 : 0.1
+state 205 {0}
+	action East
+		205 : 0.1
+		223 : 0.9
+	action West
+		205 : 0.1
+		384 : 0.9
+	action North
+		205 : 0.1
+		206 : 0.9
+	action South
+		204 : 0.9
+		205 : 0.1
+state 206 {0}
+	action East
+		206 : 0.1
+		224 : 0.9
+	action West
+		188 : 0.9
+		206 : 0.1
+	action North
+		206 : 0.1
+		207 : 0.9
+	action South
+		205 : 0.9
+		206 : 0.1
+state 207 {0}
+	action East
+		207 : 0.1
+		225 : 0.9
+	action West
+		189 : 0.9
+		207 : 0.1
+	action North
+		207 : 0.1
+		208 : 0.9
+	action South
+		206 : 0.9
+		207 : 0.1
+state 208 {0}
+	action East
+		208 : 0.1
+		226 : 0.9
+	action West
+		190 : 0.9
+		208 : 0.1
+	action North
+		208 : 0.1
+		209 : 0.9
+	action South
+		207 : 0.9
+		208 : 0.1
+state 209 {0}
+	action East
+		209 : 0.1
+		227 : 0.9
+	action West
+		191 : 0.9
+		209 : 0.1
+	action North
+		209 : 0.1
+		386 : 0.9
+	action South
+		208 : 0.9
+		209 : 0.1
+state 210 {0}
+	action East
+		210 : 0.1
+		230 : 0.9
+	action West
+		210 : 0.1
+		388 : 0.9
+	action North
+		210 : 0.1
+		211 : 0.9
+	action South
+		210 : 0.1
+		387 : 0.9
+state 211 {0}
+	action East
+		211 : 0.1
+		231 : 0.9
+	action West
+		194 : 0.9
+		211 : 0.1
+	action North
+		211 : 0.1
+		212 : 0.9
+	action South
+		210 : 0.9
+		211 : 0.1
+state 212 {0}
+	action East
+		212 : 0.1
+		232 : 0.9
+	action West
+		195 : 0.9
+		212 : 0.1
+	action North
+		212 : 1
+	action South
+		211 : 0.9
+		212 : 0.1
+state 213 {0}
+	action East
+		213 : 0.1
+		233 : 0.9
+	action West
+		213 : 0.1
+		385 : 0.9
+	action North
+		213 : 0.1
+		214 : 0.9
+	action South
+		213 : 1
+state 214 {0}
+	action East
+		214 : 0.1
+		234 : 0.9
+	action West
+		196 : 0.9
+		214 : 0.1
+	action North
+		214 : 0.1
+		215 : 0.9
+	action South
+		213 : 0.9
+		214 : 0.1
+state 215 {0}
+	action East
+		215 : 0.1
+		389 : 0.9
+	action West
+		197 : 0.9
+		215 : 0.1
+	action North
+		215 : 0.1
+		216 : 0.9
+	action South
+		214 : 0.9
+		215 : 0.1
+state 216 {0}
+	action East
+		216 : 0.1
+		235 : 0.9
+	action West
+		198 : 0.9
+		216 : 0.1
+	action North
+		216 : 0.1
+		217 : 0.9
+	action South
+		215 : 0.9
+		216 : 0.1
+state 217 {0}
+	action East
+		217 : 0.1
+		236 : 0.9
+	action West
+		199 : 0.9
+		217 : 0.1
+	action North
+		217 : 0.1
+		218 : 0.9
+	action South
+		216 : 0.9
+		217 : 0.1
+state 218 {0}
+	action East
+		218 : 0.1
+		237 : 0.9
+	action West
+		200 : 0.9
+		218 : 0.1
+	action North
+		218 : 0.1
+		219 : 0.9
+	action South
+		217 : 0.9
+		218 : 0.1
+state 219 {0}
+	action East
+		219 : 0.1
+		238 : 0.9
+	action West
+		201 : 0.9
+		219 : 0.1
+	action North
+		219 : 0.1
+		220 : 0.9
+	action South
+		218 : 0.9
+		219 : 0.1
+state 220 {0}
+	action East
+		220 : 0.1
+		239 : 0.9
+	action West
+		202 : 0.9
+		220 : 0.1
+	action North
+		220 : 0.1
+		221 : 0.9
+	action South
+		219 : 0.9
+		220 : 0.1
+state 221 {0}
+	action East
+		221 : 0.1
+		240 : 0.9
+	action West
+		203 : 0.9
+		221 : 0.1
+	action North
+		221 : 0.1
+		222 : 0.9
+	action South
+		220 : 0.9
+		221 : 0.1
+state 222 {0}
+	action East
+		222 : 0.1
+		241 : 0.9
+	action West
+		204 : 0.9
+		222 : 0.1
+	action North
+		222 : 0.1
+		223 : 0.9
+	action South
+		221 : 0.9
+		222 : 0.1
+state 223 {0}
+	action East
+		223 : 0.1
+		242 : 0.9
+	action West
+		205 : 0.9
+		223 : 0.1
+	action North
+		223 : 0.1
+		224 : 0.9
+	action South
+		222 : 0.9
+		223 : 0.1
+state 224 {0}
+	action East
+		224 : 0.1
+		243 : 0.9
+	action West
+		206 : 0.9
+		224 : 0.1
+	action North
+		224 : 0.1
+		225 : 0.9
+	action South
+		223 : 0.9
+		224 : 0.1
+state 225 {0}
+	action East
+		225 : 0.1
+		244 : 0.9
+	action West
+		207 : 0.9
+		225 : 0.1
+	action North
+		225 : 0.1
+		226 : 0.9
+	action South
+		224 : 0.9
+		225 : 0.1
+state 226 {0}
+	action East
+		226 : 0.1
+		245 : 0.9
+	action West
+		208 : 0.9
+		226 : 0.1
+	action North
+		226 : 0.1
+		227 : 0.9
+	action South
+		225 : 0.9
+		226 : 0.1
+state 227 {0}
+	action East
+		227 : 0.1
+		246 : 0.9
+	action West
+		209 : 0.9
+		227 : 0.1
+	action North
+		227 : 0.1
+		228 : 0.9
+	action South
+		226 : 0.9
+		227 : 0.1
+state 228 {0}
+	action East
+		228 : 0.1
+		247 : 0.9
+	action West
+		228 : 0.1
+		386 : 0.9
+	action North
+		228 : 0.1
+		229 : 0.9
+	action South
+		227 : 0.9
+		228 : 0.1
+state 229 {0}
+	action East
+		229 : 0.1
+		248 : 0.9
+	action West
+		229 : 0.1
+		387 : 0.9
+	action North
+		229 : 0.1
+		230 : 0.9
+	action South
+		228 : 0.9
+		229 : 0.1
+state 230 {0}
+	action East
+		230 : 0.1
+		249 : 0.9
+	action West
+		210 : 0.9
+		230 : 0.1
+	action North
+		230 : 0.1
+		231 : 0.9
+	action South
+		229 : 0.9
+		230 : 0.1
+state 231 {0}
+	action East
+		231 : 0.1
+		250 : 0.9
+	action West
+		211 : 0.9
+		231 : 0.1
+	action North
+		231 : 0.1
+		232 : 0.9
+	action South
+		230 : 0.9
+		231 : 0.1
+state 232 {0}
+	action East
+		232 : 0.1
+		251 : 0.9
+	action West
+		212 : 0.9
+		232 : 0.1
+	action North
+		232 : 1
+	action South
+		231 : 0.9
+		232 : 0.1
+state 233 {0}
+	action East
+		233 : 0.1
+		252 : 0.9
+	action West
+		213 : 0.9
+		233 : 0.1
+	action North
+		233 : 0.1
+		234 : 0.9
+	action South
+		233 : 1
+state 234 {0}
+	action East
+		234 : 0.1
+		253 : 0.9
+	action West
+		214 : 0.9
+		234 : 0.1
+	action North
+		234 : 0.1
+		389 : 0.9
+	action South
+		233 : 0.9
+		234 : 0.1
+state 235 {0}
+	action East
+		235 : 0.1
+		255 : 0.9
+	action West
+		216 : 0.9
+		235 : 0.1
+	action North
+		235 : 0.1
+		236 : 0.9
+	action South
+		235 : 0.1
+		389 : 0.9
+state 236 {0}
+	action East
+		236 : 0.1
+		256 : 0.9
+	action West
+		217 : 0.9
+		236 : 0.1
+	action North
+		236 : 0.1
+		237 : 0.9
+	action South
+		235 : 0.9
+		236 : 0.1
+state 237 {0}
+	action East
+		237 : 0.1
+		257 : 0.9
+	action West
+		218 : 0.9
+		237 : 0.1
+	action North
+		237 : 0.1
+		238 : 0.9
+	action South
+		236 : 0.9
+		237 : 0.1
+state 238 {0}
+	action East
+		238 : 0.1
+		258 : 0.9
+	action West
+		219 : 0.9
+		238 : 0.1
+	action North
+		238 : 0.1
+		239 : 0.9
+	action South
+		237 : 0.9
+		238 : 0.1
+state 239 {0}
+	action East
+		239 : 0.1
+		259 : 0.9
+	action West
+		220 : 0.9
+		239 : 0.1
+	action North
+		239 : 0.1
+		240 : 0.9
+	action South
+		238 : 0.9
+		239 : 0.1
+state 240 {0}
+	action East
+		240 : 0.1
+		390 : 0.9
+	action West
+		221 : 0.9
+		240 : 0.1
+	action North
+		240 : 0.1
+		241 : 0.9
+	action South
+		239 : 0.9
+		240 : 0.1
+state 241 {0}
+	action East
+		241 : 0.1
+		260 : 0.9
+	action West
+		222 : 0.9
+		241 : 0.1
+	action North
+		241 : 0.1
+		242 : 0.9
+	action South
+		240 : 0.9
+		241 : 0.1
+state 242 {0}
+	action East
+		242 : 0.1
+		261 : 0.9
+	action West
+		223 : 0.9
+		242 : 0.1
+	action North
+		242 : 0.1
+		243 : 0.9
+	action South
+		241 : 0.9
+		242 : 0.1
+state 243 {0}
+	action East
+		243 : 0.1
+		262 : 0.9
+	action West
+		224 : 0.9
+		243 : 0.1
+	action North
+		243 : 0.1
+		244 : 0.9
+	action South
+		242 : 0.9
+		243 : 0.1
+state 244 {0}
+	action East
+		244 : 0.1
+		263 : 0.9
+	action West
+		225 : 0.9
+		244 : 0.1
+	action North
+		244 : 0.1
+		245 : 0.9
+	action South
+		243 : 0.9
+		244 : 0.1
+state 245 {0}
+	action East
+		245 : 0.1
+		264 : 0.9
+	action West
+		226 : 0.9
+		245 : 0.1
+	action North
+		245 : 0.1
+		246 : 0.9
+	action South
+		244 : 0.9
+		245 : 0.1
+state 246 {0}
+	action East
+		246 : 0.1
+		265 : 0.9
+	action West
+		227 : 0.9
+		246 : 0.1
+	action North
+		246 : 0.1
+		247 : 0.9
+	action South
+		245 : 0.9
+		246 : 0.1
+state 247 {0}
+	action East
+		247 : 0.1
+		391 : 0.9
+	action West
+		228 : 0.9
+		247 : 0.1
+	action North
+		247 : 0.1
+		248 : 0.9
+	action South
+		246 : 0.9
+		247 : 0.1
+state 248 {0}
+	action East
+		248 : 0.1
+		266 : 0.9
+	action West
+		229 : 0.9
+		248 : 0.1
+	action North
+		248 : 0.1
+		249 : 0.9
+	action South
+		247 : 0.9
+		248 : 0.1
+state 249 {0}
+	action East
+		249 : 0.1
+		267 : 0.9
+	action West
+		230 : 0.9
+		249 : 0.1
+	action North
+		249 : 0.1
+		250 : 0.9
+	action South
+		248 : 0.9
+		249 : 0.1
+state 250 {0}
+	action East
+		250 : 0.1
+		268 : 0.9
+	action West
+		231 : 0.9
+		250 : 0.1
+	action North
+		250 : 0.1
+		251 : 0.9
+	action South
+		249 : 0.9
+		250 : 0.1
+state 251 {0}
+	action East
+		251 : 0.1
+		269 : 0.9
+	action West
+		232 : 0.9
+		251 : 0.1
+	action North
+		251 : 1
+	action South
+		250 : 0.9
+		251 : 0.1
+state 252 {0}
+	action East
+		252 : 0.1
+		270 : 0.9
+	action West
+		233 : 0.9
+		252 : 0.1
+	action North
+		252 : 0.1
+		253 : 0.9
+	action South
+		252 : 1
+state 253 {0}
+	action East
+		253 : 0.1
+		271 : 0.9
+	action West
+		234 : 0.9
+		253 : 0.1
+	action North
+		253 : 0.1
+		254 : 0.9
+	action South
+		252 : 0.9
+		253 : 0.1
+state 254 {0}
+	action East
+		254 : 0.1
+		272 : 0.9
+	action West
+		254 : 0.1
+		389 : 0.9
+	action North
+		254 : 0.1
+		255 : 0.9
+	action South
+		253 : 0.9
+		254 : 0.1
+state 255 {0}
+	action East
+		255 : 0.1
+		273 : 0.9
+	action West
+		235 : 0.9
+		255 : 0.1
+	action North
+		255 : 0.1
+		256 : 0.9
+	action South
+		254 : 0.9
+		255 : 0.1
+state 256 {0}
+	action East
+		256 : 0.1
+		392 : 0.9
+	action West
+		236 : 0.9
+		256 : 0.1
+	action North
+		256 : 0.1
+		257 : 0.9
+	action South
+		255 : 0.9
+		256 : 0.1
+state 257 {0}
+	action East
+		257 : 0.1
+		274 : 0.9
+	action West
+		237 : 0.9
+		257 : 0.1
+	action North
+		257 : 0.1
+		258 : 0.9
+	action South
+		256 : 0.9
+		257 : 0.1
+state 258 {0}
+	action East
+		258 : 0.1
+		275 : 0.9
+	action West
+		238 : 0.9
+		258 : 0.1
+	action North
+		258 : 0.1
+		259 : 0.9
+	action South
+		257 : 0.9
+		258 : 0.1
+state 259 {0}
+	action East
+		259 : 0.1
+		276 : 0.9
+	action West
+		239 : 0.9
+		259 : 0.1
+	action North
+		259 : 0.1
+		390 : 0.9
+	action South
+		258 : 0.9
+		259 : 0.1
+state 260 {0}
+	action East
+		260 : 0.1
+		278 : 0.9
+	action West
+		241 : 0.9
+		260 : 0.1
+	action North
+		260 : 0.1
+		261 : 0.9
+	action South
+		260 : 0.1
+		390 : 0.9
+state 261 {0}
+	action East
+		261 : 0.1
+		279 : 0.9
+	action West
+		242 : 0.9
+		261 : 0.1
+	action North
+		261 : 0.1
+		262 : 0.9
+	action South
+		260 : 0.9
+		261 : 0.1
+state 262 {0}
+	action East
+		262 : 0.1
+		393 : 0.9
+	action West
+		243 : 0.9
+		262 : 0.1
+	action North
+		262 : 0.1
+		263 : 0.9
+	action South
+		261 : 0.9
+		262 : 0.1
+state 263 {0}
+	action East
+		263 : 0.1
+		394 : 0.9
+	action West
+		244 : 0.9
+		263 : 0.1
+	action North
+		263 : 0.1
+		264 : 0.9
+	action South
+		262 : 0.9
+		263 : 0.1
+state 264 {0}
+	action East
+		264 : 0.1
+		280 : 0.9
+	action West
+		245 : 0.9
+		264 : 0.1
+	action North
+		264 : 0.1
+		265 : 0.9
+	action South
+		263 : 0.9
+		264 : 0.1
+state 265 {0}
+	action East
+		265 : 0.1
+		281 : 0.9
+	action West
+		246 : 0.9
+		265 : 0.1
+	action North
+		265 : 0.1
+		391 : 0.9
+	action South
+		264 : 0.9
+		265 : 0.1
+state 266 {0}
+	action East
+		266 : 0.1
+		283 : 0.9
+	action West
+		248 : 0.9
+		266 : 0.1
+	action North
+		266 : 0.1
+		267 : 0.9
+	action South
+		266 : 0.1
+		391 : 0.9
+state 267 {0}
+	action East
+		267 : 0.1
+		284 : 0.9
+	action West
+		249 : 0.9
+		267 : 0.1
+	action North
+		267 : 0.1
+		268 : 0.9
+	action South
+		266 : 0.9
+		267 : 0.1
+state 268 {0}
+	action East
+		268 : 0.1
+		285 : 0.9
+	action West
+		250 : 0.9
+		268 : 0.1
+	action North
+		268 : 0.1
+		269 : 0.9
+	action South
+		267 : 0.9
+		268 : 0.1
+state 269 {0}
+	action East
+		269 : 0.1
+		286 : 0.9
+	action West
+		251 : 0.9
+		269 : 0.1
+	action North
+		269 : 1
+	action South
+		268 : 0.9
+		269 : 0.1
+state 270 {0}
+	action East
+		270 : 0.1
+		287 : 0.9
+	action West
+		252 : 0.9
+		270 : 0.1
+	action North
+		270 : 0.1
+		271 : 0.9
+	action South
+		270 : 1
+state 271 {0}
+	action East
+		271 : 0.1
+		288 : 0.9
+	action West
+		253 : 0.9
+		271 : 0.1
+	action North
+		271 : 0.1
+		272 : 0.9
+	action South
+		270 : 0.9
+		271 : 0.1
+state 272 {0}
+	action East
+		272 : 0.1
+		289 : 0.9
+	action West
+		254 : 0.9
+		272 : 0.1
+	action North
+		272 : 0.1
+		273 : 0.9
+	action South
+		271 : 0.9
+		272 : 0.1
+state 273 {0}
+	action East
+		273 : 0.1
+		290 : 0.9
+	action West
+		255 : 0.9
+		273 : 0.1
+	action North
+		273 : 0.1
+		392 : 0.9
+	action South
+		272 : 0.9
+		273 : 0.1
+state 274 {0}
+	action East
+		274 : 0.1
+		291 : 0.9
+	action West
+		257 : 0.9
+		274 : 0.1
+	action North
+		274 : 0.1
+		275 : 0.9
+	action South
+		274 : 0.1
+		392 : 0.9
+state 275 {0}
+	action East
+		275 : 0.1
+		395 : 0.9
+	action West
+		258 : 0.9
+		275 : 0.1
+	action North
+		275 : 0.1
+		276 : 0.9
+	action South
+		274 : 0.9
+		275 : 0.1
+state 276 {0}
+	action East
+		276 : 0.1
+		292 : 0.9
+	action West
+		259 : 0.9
+		276 : 0.1
+	action North
+		276 : 0.1
+		277 : 0.9
+	action South
+		275 : 0.9
+		276 : 0.1
+state 277 {0}
+	action East
+		277 : 0.1
+		293 : 0.9
+	action West
+		277 : 0.1
+		390 : 0.9
+	action North
+		277 : 0.1
+		278 : 0.9
+	action South
+		276 : 0.9
+		277 : 0.1
+state 278 {0}
+	action East
+		278 : 0.1
+		294 : 0.9
+	action West
+		260 : 0.9
+		278 : 0.1
+	action North
+		278 : 0.1
+		279 : 0.9
+	action South
+		277 : 0.9
+		278 : 0.1
+state 279 {0}
+	action East
+		279 : 0.1
+		295 : 0.9
+	action West
+		261 : 0.9
+		279 : 0.1
+	action North
+		279 : 0.1
+		393 : 0.9
+	action South
+		278 : 0.9
+		279 : 0.1
+state 280 {0}
+	action East
+		280 : 0.1
+		298 : 0.9
+	action West
+		264 : 0.9
+		280 : 0.1
+	action North
+		280 : 0.1
+		281 : 0.9
+	action South
+		280 : 0.1
+		394 : 0.9
+state 281 {0}
+	action East
+		281 : 0.1
+		299 : 0.9
+	action West
+		265 : 0.9
+		281 : 0.1
+	action North
+		281 : 0.1
+		282 : 0.9
+	action South
+		280 : 0.9
+		281 : 0.1
+state 282 {0}
+	action East
+		282 : 0.1
+		300 : 0.9
+	action West
+		282 : 0.1
+		391 : 0.9
+	action North
+		282 : 0.1
+		283 : 0.9
+	action South
+		281 : 0.9
+		282 : 0.1
+state 283 {0}
+	action East
+		283 : 0.1
+		301 : 0.9
+	action West
+		266 : 0.9
+		283 : 0.1
+	action North
+		283 : 0.1
+		284 : 0.9
+	action South
+		282 : 0.9
+		283 : 0.1
+state 284 {0}
+	action East
+		284 : 0.1
+		302 : 0.9
+	action West
+		267 : 0.9
+		284 : 0.1
+	action North
+		284 : 0.1
+		285 : 0.9
+	action South
+		283 : 0.9
+		284 : 0.1
+state 285 {0}
+	action East
+		285 : 0.1
+		303 : 0.9
+	action West
+		268 : 0.9
+		285 : 0.1
+	action North
+		285 : 0.1
+		286 : 0.9
+	action South
+		284 : 0.9
+		285 : 0.1
+state 286 {0}
+	action East
+		286 : 0.1
+		304 : 0.9
+	action West
+		269 : 0.9
+		286 : 0.1
+	action North
+		286 : 1
+	action South
+		285 : 0.9
+		286 : 0.1
+state 287 {0}
+	action East
+		287 : 0.1
+		305 : 0.9
+	action West
+		270 : 0.9
+		287 : 0.1
+	action North
+		287 : 0.1
+		288 : 0.9
+	action South
+		287 : 1
+state 288 {0}
+	action East
+		288 : 0.1
+		306 : 0.9
+	action West
+		271 : 0.9
+		288 : 0.1
+	action North
+		288 : 0.1
+		289 : 0.9
+	action South
+		287 : 0.9
+		288 : 0.1
+state 289 {0}
+	action East
+		289 : 0.1
+		307 : 0.9
+	action West
+		272 : 0.9
+		289 : 0.1
+	action North
+		289 : 0.1
+		290 : 0.9
+	action South
+		288 : 0.9
+		289 : 0.1
+state 290 {0}
+	action East
+		290 : 0.1
+		308 : 0.9
+	action West
+		273 : 0.9
+		290 : 0.1
+	action North
+		290 : 0.1
+		396 : 0.9
+	action South
+		289 : 0.9
+		290 : 0.1
+state 291 {0}
+	action East
+		291 : 0.1
+		310 : 0.9
+	action West
+		274 : 0.9
+		291 : 0.1
+	action North
+		291 : 0.1
+		395 : 0.9
+	action South
+		291 : 0.1
+		396 : 0.9
+state 292 {0}
+	action East
+		292 : 0.1
+		397 : 0.9
+	action West
+		276 : 0.9
+		292 : 0.1
+	action North
+		292 : 0.1
+		293 : 0.9
+	action South
+		292 : 0.1
+		395 : 0.9
+state 293 {0}
+	action East
+		293 : 0.1
+		312 : 0.9
+	action West
+		277 : 0.9
+		293 : 0.1
+	action North
+		293 : 0.1
+		294 : 0.9
+	action South
+		292 : 0.9
+		293 : 0.1
+state 294 {0}
+	action East
+		294 : 0.1
+		313 : 0.9
+	action West
+		278 : 0.9
+		294 : 0.1
+	action North
+		294 : 0.1
+		295 : 0.9
+	action South
+		293 : 0.9
+		294 : 0.1
+state 295 {0}
+	action East
+		295 : 0.1
+		314 : 0.9
+	action West
+		279 : 0.9
+		295 : 0.1
+	action North
+		295 : 0.1
+		296 : 0.9
+	action South
+		294 : 0.9
+		295 : 0.1
+state 296 {0}
+	action East
+		296 : 0.1
+		315 : 0.9
+	action West
+		296 : 0.1
+		393 : 0.9
+	action North
+		296 : 0.1
+		297 : 0.9
+	action South
+		295 : 0.9
+		296 : 0.1
+state 297 {0}
+	action East
+		297 : 0.1
+		316 : 0.9
+	action West
+		297 : 0.1
+		394 : 0.9
+	action North
+		297 : 0.1
+		298 : 0.9
+	action South
+		296 : 0.9
+		297 : 0.1
+state 298 {0}
+	action East
+		298 : 0.1
+		317 : 0.9
+	action West
+		280 : 0.9
+		298 : 0.1
+	action North
+		298 : 0.1
+		299 : 0.9
+	action South
+		297 : 0.9
+		298 : 0.1
+state 299 {0}
+	action East
+		299 : 0.1
+		318 : 0.9
+	action West
+		281 : 0.9
+		299 : 0.1
+	action North
+		299 : 0.1
+		300 : 0.9
+	action South
+		298 : 0.9
+		299 : 0.1
+state 300 {0}
+	action East
+		300 : 0.1
+		319 : 0.9
+	action West
+		282 : 0.9
+		300 : 0.1
+	action North
+		300 : 0.1
+		301 : 0.9
+	action South
+		299 : 0.9
+		300 : 0.1
+state 301 {0}
+	action East
+		301 : 0.1
+		320 : 0.9
+	action West
+		283 : 0.9
+		301 : 0.1
+	action North
+		301 : 0.1
+		302 : 0.9
+	action South
+		300 : 0.9
+		301 : 0.1
+state 302 {0}
+	action East
+		302 : 0.1
+		321 : 0.9
+	action West
+		284 : 0.9
+		302 : 0.1
+	action North
+		302 : 0.1
+		303 : 0.9
+	action South
+		301 : 0.9
+		302 : 0.1
+state 303 {0}
+	action East
+		303 : 0.1
+		322 : 0.9
+	action West
+		285 : 0.9
+		303 : 0.1
+	action North
+		303 : 0.1
+		304 : 0.9
+	action South
+		302 : 0.9
+		303 : 0.1
+state 304 {0}
+	action East
+		304 : 0.1
+		323 : 0.9
+	action West
+		286 : 0.9
+		304 : 0.1
+	action North
+		304 : 1
+	action South
+		303 : 0.9
+		304 : 0.1
+state 305 {0}
+	action East
+		305 : 0.1
+		324 : 0.9
+	action West
+		287 : 0.9
+		305 : 0.1
+	action North
+		305 : 0.1
+		306 : 0.9
+	action South
+		305 : 1
+state 306 {0}
+	action East
+		306 : 0.1
+		325 : 0.9
+	action West
+		288 : 0.9
+		306 : 0.1
+	action North
+		306 : 0.1
+		307 : 0.9
+	action South
+		305 : 0.9
+		306 : 0.1
+state 307 {0}
+	action East
+		307 : 0.1
+		326 : 0.9
+	action West
+		289 : 0.9
+		307 : 0.1
+	action North
+		307 : 0.1
+		308 : 0.9
+	action South
+		306 : 0.9
+		307 : 0.1
+state 308 {0}
+	action East
+		308 : 0.1
+		327 : 0.9
+	action West
+		290 : 0.9
+		308 : 0.1
+	action North
+		308 : 0.1
+		309 : 0.9
+	action South
+		307 : 0.9
+		308 : 0.1
+state 309 {0}
+	action East
+		309 : 0.1
+		328 : 0.9
+	action West
+		309 : 0.1
+		396 : 0.9
+	action North
+		309 : 0.1
+		310 : 0.9
+	action South
+		308 : 0.9
+		309 : 0.1
+state 310 {0}
+	action East
+		310 : 0.1
+		398 : 0.9
+	action West
+		291 : 0.9
+		310 : 0.1
+	action North
+		310 : 0.1
+		311 : 0.9
+	action South
+		309 : 0.9
+		310 : 0.1
+state 311 {0}
+	action East
+		311 : 0.1
+		329 : 0.9
+	action West
+		311 : 0.1
+		395 : 0.9
+	action North
+		311 : 0.1
+		397 : 0.9
+	action South
+		310 : 0.9
+		311 : 0.1
+state 312 {0}
+	action East
+		312 : 0.1
+		331 : 0.9
+	action West
+		293 : 0.9
+		312 : 0.1
+	action North
+		312 : 0.1
+		313 : 0.9
+	action South
+		312 : 0.1
+		397 : 0.9
+state 313 {0}
+	action East
+		313 : 0.1
+		332 : 0.9
+	action West
+		294 : 0.9
+		313 : 0.1
+	action North
+		313 : 0.1
+		314 : 0.9
+	action South
+		312 : 0.9
+		313 : 0.1
+state 314 {0}
+	action East
+		314 : 0.1
+		333 : 0.9
+	action West
+		295 : 0.9
+		314 : 0.1
+	action North
+		314 : 0.1
+		315 : 0.9
+	action South
+		313 : 0.9
+		314 : 0.1
+state 315 {0}
+	action East
+		315 : 0.1
+		334 : 0.9
+	action West
+		296 : 0.9
+		315 : 0.1
+	action North
+		315 : 0.1
+		316 : 0.9
+	action South
+		314 : 0.9
+		315 : 0.1
+state 316 {0}
+	action East
+		316 : 0.1
+		399 : 0.9
+	action West
+		297 : 0.9
+		316 : 0.1
+	action North
+		316 : 0.1
+		317 : 0.9
+	action South
+		315 : 0.9
+		316 : 0.1
+state 317 {0}
+	action East
+		317 : 0.1
+		335 : 0.9
+	action West
+		298 : 0.9
+		317 : 0.1
+	action North
+		317 : 0.1
+		318 : 0.9
+	action South
+		316 : 0.9
+		317 : 0.1
+state 318 {0}
+	action East
+		318 : 0.1
+		336 : 0.9
+	action West
+		299 : 0.9
+		318 : 0.1
+	action North
+		318 : 0.1
+		319 : 0.9
+	action South
+		317 : 0.9
+		318 : 0.1
+state 319 {0}
+	action East
+		319 : 0.1
+		337 : 0.9
+	action West
+		300 : 0.9
+		319 : 0.1
+	action North
+		319 : 0.1
+		320 : 0.9
+	action South
+		318 : 0.9
+		319 : 0.1
+state 320 {0}
+	action East
+		320 : 0.1
+		338 : 0.9
+	action West
+		301 : 0.9
+		320 : 0.1
+	action North
+		320 : 0.1
+		321 : 0.9
+	action South
+		319 : 0.9
+		320 : 0.1
+state 321 {0}
+	action East
+		321 : 0.1
+		339 : 0.9
+	action West
+		302 : 0.9
+		321 : 0.1
+	action North
+		321 : 0.1
+		322 : 0.9
+	action South
+		320 : 0.9
+		321 : 0.1
+state 322 {0}
+	action East
+		322 : 0.1
+		340 : 0.9
+	action West
+		303 : 0.9
+		322 : 0.1
+	action North
+		322 : 0.1
+		323 : 0.9
+	action South
+		321 : 0.9
+		322 : 0.1
+state 323 {0}
+	action East
+		323 : 0.1
+		341 : 0.9
+	action West
+		304 : 0.9
+		323 : 0.1
+	action North
+		323 : 1
+	action South
+		322 : 0.9
+		323 : 0.1
+state 324 {0}
+	action East
+		324 : 0.1
+		342 : 0.9
+	action West
+		305 : 0.9
+		324 : 0.1
+	action North
+		324 : 0.1
+		325 : 0.9
+	action South
+		324 : 1
+state 325 {0}
+	action East
+		325 : 0.1
+		343 : 0.9
+	action West
+		306 : 0.9
+		325 : 0.1
+	action North
+		325 : 0.1
+		326 : 0.9
+	action South
+		324 : 0.9
+		325 : 0.1
+state 326 {0}
+	action East
+		326 : 0.1
+		344 : 0.9
+	action West
+		307 : 0.9
+		326 : 0.1
+	action North
+		326 : 0.1
+		327 : 0.9
+	action South
+		325 : 0.9
+		326 : 0.1
+state 327 {0}
+	action East
+		327 : 0.1
+		400 : 0.9
+	action West
+		308 : 0.9
+		327 : 0.1
+	action North
+		327 : 0.1
+		328 : 0.9
+	action South
+		326 : 0.9
+		327 : 0.1
+state 328 {0}
+	action East
+		328 : 0.1
+		345 : 0.9
+	action West
+		309 : 0.9
+		328 : 0.1
+	action North
+		328 : 0.1
+		398 : 0.9
+	action South
+		327 : 0.9
+		328 : 0.1
+state 329 {0}
+	action East
+		329 : 0.1
+		347 : 0.9
+	action West
+		311 : 0.9
+		329 : 0.1
+	action North
+		329 : 0.1
+		330 : 0.9
+	action South
+		329 : 0.1
+		398 : 0.9
+state 330 {0}
+	action East
+		330 : 0.1
+		348 : 0.9
+	action West
+		330 : 0.1
+		397 : 0.9
+	action North
+		330 : 0.1
+		331 : 0.9
+	action South
+		329 : 0.9
+		330 : 0.1
+state 331 {0}
+	action East
+		331 : 0.1
+		349 : 0.9
+	action West
+		312 : 0.9
+		331 : 0.1
+	action North
+		331 : 0.1
+		332 : 0.9
+	action South
+		330 : 0.9
+		331 : 0.1
+state 332 {0}
+	action East
+		332 : 0.1
+		350 : 0.9
+	action West
+		313 : 0.9
+		332 : 0.1
+	action North
+		332 : 0.1
+		333 : 0.9
+	action South
+		331 : 0.9
+		332 : 0.1
+state 333 {0}
+	action East
+		333 : 0.1
+		351 : 0.9
+	action West
+		314 : 0.9
+		333 : 0.1
+	action North
+		333 : 0.1
+		334 : 0.9
+	action South
+		332 : 0.9
+		333 : 0.1
+state 334 {0}
+	action East
+		334 : 0.1
+		352 : 0.9
+	action West
+		315 : 0.9
+		334 : 0.1
+	action North
+		334 : 0.1
+		399 : 0.9
+	action South
+		333 : 0.9
+		334 : 0.1
+state 335 {0}
+	action East
+		335 : 0.1
+		354 : 0.9
+	action West
+		317 : 0.9
+		335 : 0.1
+	action North
+		335 : 0.1
+		336 : 0.9
+	action South
+		335 : 0.1
+		399 : 0.9
+state 336 {0}
+	action East
+		336 : 0.1
+		355 : 0.9
+	action West
+		318 : 0.9
+		336 : 0.1
+	action North
+		336 : 0.1
+		337 : 0.9
+	action South
+		335 : 0.9
+		336 : 0.1
+state 337 {0}
+	action East
+		337 : 0.1
+		356 : 0.9
+	action West
+		319 : 0.9
+		337 : 0.1
+	action North
+		337 : 0.1
+		338 : 0.9
+	action South
+		336 : 0.9
+		337 : 0.1
+state 338 {0}
+	action East
+		338 : 0.1
+		357 : 0.9
+	action West
+		320 : 0.9
+		338 : 0.1
+	action North
+		338 : 0.1
+		339 : 0.9
+	action South
+		337 : 0.9
+		338 : 0.1
+state 339 {0}
+	action East
+		339 : 0.1
+		358 : 0.9
+	action West
+		321 : 0.9
+		339 : 0.1
+	action North
+		339 : 0.1
+		340 : 0.9
+	action South
+		338 : 0.9
+		339 : 0.1
+state 340 {0}
+	action East
+		340 : 0.1
+		359 : 0.9
+	action West
+		322 : 0.9
+		340 : 0.1
+	action North
+		340 : 0.1
+		341 : 0.9
+	action South
+		339 : 0.9
+		340 : 0.1
+state 341 {0}
+	action East
+		341 : 0.1
+		360 : 0.9
+	action West
+		323 : 0.9
+		341 : 0.1
+	action North
+		341 : 1
+	action South
+		340 : 0.9
+		341 : 0.1
+state 342 {0}
+	action East
+		342 : 1
+	action West
+		324 : 0.9
+		342 : 0.1
+	action North
+		342 : 0.1
+		343 : 0.9
+	action South
+		342 : 1
+state 343 {0}
+	action East
+		343 : 1
+	action West
+		325 : 0.9
+		343 : 0.1
+	action North
+		343 : 0.1
+		344 : 0.9
+	action South
+		342 : 0.9
+		343 : 0.1
+state 344 {0}
+	action East
+		344 : 1
+	action West
+		326 : 0.9
+		344 : 0.1
+	action North
+		344 : 0.1
+		400 : 0.9
+	action South
+		343 : 0.9
+		344 : 0.1
+state 345 {0}
+	action East
+		345 : 1
+	action West
+		328 : 0.9
+		345 : 0.1
+	action North
+		345 : 0.1
+		346 : 0.9
+	action South
+		345 : 0.1
+		400 : 0.9
+state 346 {0}
+	action East
+		346 : 1
+	action West
+		346 : 0.1
+		398 : 0.9
+	action North
+		346 : 0.1
+		347 : 0.9
+	action South
+		345 : 0.9
+		346 : 0.1
+state 347 {0}
+	action East
+		347 : 1
+	action West
+		329 : 0.9
+		347 : 0.1
+	action North
+		347 : 0.1
+		348 : 0.9
+	action South
+		346 : 0.9
+		347 : 0.1
+state 348 {0}
+	action East
+		348 : 1
+	action West
+		330 : 0.9
+		348 : 0.1
+	action North
+		348 : 0.1
+		349 : 0.9
+	action South
+		347 : 0.9
+		348 : 0.1
+state 349 {0}
+	action East
+		349 : 1
+	action West
+		331 : 0.9
+		349 : 0.1
+	action North
+		349 : 0.1
+		350 : 0.9
+	action South
+		348 : 0.9
+		349 : 0.1
+state 350 {0}
+	action East
+		350 : 1
+	action West
+		332 : 0.9
+		350 : 0.1
+	action North
+		350 : 0.1
+		351 : 0.9
+	action South
+		349 : 0.9
+		350 : 0.1
+state 351 {0}
+	action East
+		351 : 1
+	action West
+		333 : 0.9
+		351 : 0.1
+	action North
+		351 : 0.1
+		352 : 0.9
+	action South
+		350 : 0.9
+		351 : 0.1
+state 352 {0}
+	action East
+		352 : 1
+	action West
+		334 : 0.9
+		352 : 0.1
+	action North
+		352 : 0.1
+		353 : 0.9
+	action South
+		351 : 0.9
+		352 : 0.1
+state 353 {0}
+	action East
+		353 : 1
+	action West
+		353 : 0.1
+		399 : 0.9
+	action North
+		353 : 0.1
+		354 : 0.9
+	action South
+		352 : 0.9
+		353 : 0.1
+state 354 {0}
+	action East
+		354 : 1
+	action West
+		335 : 0.9
+		354 : 0.1
+	action North
+		354 : 0.1
+		355 : 0.9
+	action South
+		353 : 0.9
+		354 : 0.1
+state 355 {0}
+	action East
+		355 : 1
+	action West
+		336 : 0.9
+		355 : 0.1
+	action North
+		355 : 0.1
+		356 : 0.9
+	action South
+		354 : 0.9
+		355 : 0.1
+state 356 {0}
+	action East
+		356 : 1
+	action West
+		337 : 0.9
+		356 : 0.1
+	action North
+		356 : 0.1
+		357 : 0.9
+	action South
+		355 : 0.9
+		356 : 0.1
+state 357 {0}
+	action East
+		357 : 1
+	action West
+		338 : 0.9
+		357 : 0.1
+	action North
+		357 : 0.1
+		358 : 0.9
+	action South
+		356 : 0.9
+		357 : 0.1
+state 358 {0}
+	action East
+		358 : 1
+	action West
+		339 : 0.9
+		358 : 0.1
+	action North
+		358 : 0.1
+		359 : 0.9
+	action South
+		357 : 0.9
+		358 : 0.1
+state 359 {0}
+	action East
+		359 : 1
+	action West
+		340 : 0.9
+		359 : 0.1
+	action North
+		359 : 0.1
+		360 : 0.9
+	action South
+		358 : 0.9
+		359 : 0.1
+state 360 {0}
+	action East
+		360 : 1
+	action West
+		341 : 0.9
+		360 : 0.1
+	action North
+		360 : 1
+	action South
+		359 : 0.9
+		360 : 0.1
+state 361 {1} bad
+	action loop
+		361 : 1
+state 362 {1} bad
+	action loop
+		362 : 1
+state 363 {1} bad
+	action loop
+		363 : 1
+state 364 {1} bad
+	action loop
+		364 : 1
+state 365 {1} bad
+	action loop
+		365 : 1
+state 366 {1} bad
+	action loop
+		366 : 1
+state 367 {1} bad
+	action loop
+		367 : 1
+state 368 {1} bad
+	action loop
+		368 : 1
+state 369 {1} bad
+	action loop
+		369 : 1
+state 370 {1} bad
+	action loop
+		370 : 1
+state 371 {1} bad
+	action loop
+		371 : 1
+state 372 {1} bad
+	action loop
+		372 : 1
+state 373 {1} bad
+	action loop
+		373 : 1
+state 374 {1} bad
+	action loop
+		374 : 1
+state 375 {1} bad
+	action loop
+		375 : 1
+state 376 {1} bad
+	action loop
+		376 : 1
+state 377 {1} bad
+	action loop
+		377 : 1
+state 378 {1} bad
+	action loop
+		378 : 1
+state 379 {1} bad
+	action loop
+		379 : 1
+state 380 {1} bad
+	action loop
+		380 : 1
+state 381 {1} bad
+	action loop
+		381 : 1
+state 382 {1} bad
+	action loop
+		382 : 1
+state 383 {1} bad
+	action loop
+		383 : 1
+state 384 {1} bad
+	action loop
+		384 : 1
+state 385 {1} bad
+	action loop
+		385 : 1
+state 386 {1} bad
+	action loop
+		386 : 1
+state 387 {1} bad
+	action loop
+		387 : 1
+state 388 {1} bad
+	action loop
+		388 : 1
+state 389 {1} bad
+	action loop
+		389 : 1
+state 390 {1} bad
+	action loop
+		390 : 1
+state 391 {1} bad
+	action loop
+		391 : 1
+state 392 {1} bad
+	action loop
+		392 : 1
+state 393 {1} bad
+	action loop
+		393 : 1
+state 394 {1} bad
+	action loop
+		394 : 1
+state 395 {1} bad
+	action loop
+		395 : 1
+state 396 {1} bad
+	action loop
+		396 : 1
+state 397 {1} bad
+	action loop
+		397 : 1
+state 398 {1} bad
+	action loop
+		398 : 1
+state 399 {1} bad
+	action loop
+		399 : 1
+state 400 {1} bad
+	action loop
+		400 : 1

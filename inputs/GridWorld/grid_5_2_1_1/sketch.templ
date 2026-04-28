@@ -1,0 +1,67 @@
+pomdp
+
+    // only the bad is observable which is in [(3, 4), (3, 0)]
+    
+    observables
+        o
+    endobservables
+
+    const double sl=0.1; // probability of staying in same place
+    const double init_prob = 1 / 23; // initial probability of being in any cell
+
+    module grid
+        
+        x : [0..5]; // x coordinate
+        y : [0..5]; // y coordinate
+        o : [0..2]; // observables
+        // 0 - initial observation
+        // 1 - in the grid
+        // 2 - bad
+
+        [INIT] o=0 -> init_prob : (o'=1) & (x'=0) & (y'=0) + 
+			init_prob : (o'=1) & (x'=0) & (y'=1) + 
+			init_prob : (o'=1) & (x'=0) & (y'=2) + 
+			init_prob : (o'=1) & (x'=0) & (y'=3) + 
+			init_prob : (o'=1) & (x'=0) & (y'=4) + 
+			init_prob : (o'=1) & (x'=1) & (y'=0) + 
+			init_prob : (o'=1) & (x'=1) & (y'=1) + 
+			init_prob : (o'=1) & (x'=1) & (y'=2) + 
+			init_prob : (o'=1) & (x'=1) & (y'=3) + 
+			init_prob : (o'=1) & (x'=1) & (y'=4) + 
+			init_prob : (o'=1) & (x'=2) & (y'=0) + 
+			init_prob : (o'=1) & (x'=2) & (y'=1) + 
+			init_prob : (o'=1) & (x'=2) & (y'=2) + 
+			init_prob : (o'=1) & (x'=2) & (y'=3) + 
+			init_prob : (o'=1) & (x'=2) & (y'=4) + 
+			init_prob : (o'=1) & (x'=3) & (y'=1) + 
+			init_prob : (o'=1) & (x'=3) & (y'=2) + 
+			init_prob : (o'=1) & (x'=3) & (y'=3) + 
+			init_prob : (o'=1) & (x'=4) & (y'=0) + 
+			init_prob : (o'=1) & (x'=4) & (y'=1) + 
+			init_prob : (o'=1) & (x'=4) & (y'=2) + 
+			init_prob : (o'=1) & (x'=4) & (y'=3) + 
+			init_prob : (o'=1) & (x'=4) & (y'=4);
+
+		[East] o=1 & o=1 & !(x=2 & y=4) & !(x=2 & y=0) -> (1-sl): (x'=min(x+1,4))&(y'=y)&(o'=o) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=2 & y=4 -> (1-sl): (x'=min(x+1,4))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[East] o=1 & x=2 & y=0 -> (1-sl): (x'=min(x+1,4))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+
+		[West] o=1 & o=1 & !(x=4 & y=4) & !(x=4 & y=0) -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=o) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=4 & y=4 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+		[West] o=1 & x=4 & y=0 -> (1-sl): (x'=max(x-1,0))&(y'=y)&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+
+		[North] o=1 & o=1 & !(x=3 & y=3) -> (1-sl): (x'=x)&(y'=min(y+1,4))&(o'=o) + sl: (x'=x)&(y'=y)&(o'=o);
+		[North] o=1 & x=3 & y=3 -> (1-sl): (x'=x)&(y'=min(y+1,4))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+
+		[South] o=1 & o=1 & !(x=3 & y=1) -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=o) + sl: (x'=x)&(y'=y)&(o'=o);
+		[South] o=1 & x=3 & y=1 -> (1-sl): (x'=x)&(y'=max(y-1,0))&(o'=2) + sl: (x'=x)&(y'=y)&(o'=o);
+
+
+    // reached bad state
+    [loop] o=2 -> true;
+
+    endmodule
+
+    // target observation
+    label "bad" = o=2;
+    

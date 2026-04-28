@@ -1,0 +1,9 @@
+aalpy==1.4.1
+igraph==0.11.8
+memory-profiler==0.61.0
+networkx==3.4.2
+numpy==2.2.4
+psutil==6.1.1
+pydot==3.0.1
+pyparsing==3.1.4
+texttable==1.7.0

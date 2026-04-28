@@ -1,0 +1,134 @@
+// Exported by storm
+// Original model type: POMDP
+@type: POMDP
+@parameters
+
+@reward_models
+
+@nr_states
+15
+@nr_choices
+48
+@model
+state 0 {5} init
+	action place
+		1 : 0.08333333333
+		2 : 0.08333333333
+		3 : 0.08333333333
+		4 : 0.08333333333
+		5 : 0.08333333333
+		6 : 0.08333333333
+		7 : 0.08333333333
+		8 : 0.08333333333
+		9 : 0.08333333333
+		10 : 0.08333333333
+		11 : 0.08333333333
+		12 : 0.08333333333
+state 1 {3}
+	action up
+		2 : 1
+	action right
+		1 : 1
+	action down
+		13 : 1
+	action left
+		1 : 1
+state 2 {3}
+	action up
+		3 : 1
+	action right
+		2 : 1
+	action down
+		1 : 1
+	action left
+		2 : 1
+state 3 {6}
+	action up
+		3 : 1
+	action right
+		4 : 1
+	action down
+		2 : 1
+	action left
+		3 : 1
+state 4 {0}
+	action up
+		4 : 1
+	action right
+		8 : 1
+	action down
+		4 : 1
+	action left
+		3 : 1
+state 5 {7} goal
+	action loop
+		5 : 1
+state 6 {3}
+	action up
+		7 : 1
+	action right
+		6 : 1
+	action down
+		5 : 1
+	action left
+		6 : 1
+state 7 {3}
+	action up
+		8 : 1
+	action right
+		7 : 1
+	action down
+		6 : 1
+	action left
+		7 : 1
+state 8 {2}
+	action up
+		8 : 1
+	action right
+		9 : 1
+	action down
+		7 : 1
+	action left
+		4 : 1
+state 9 {0}
+	action up
+		9 : 1
+	action right
+		12 : 1
+	action down
+		9 : 1
+	action left
+		8 : 1
+state 10 {3}
+	action up
+		11 : 1
+	action right
+		10 : 1
+	action down
+		14 : 1
+	action left
+		10 : 1
+state 11 {3}
+	action up
+		12 : 1
+	action right
+		11 : 1
+	action down
+		10 : 1
+	action left
+		11 : 1
+state 12 {1}
+	action up
+		12 : 1
+	action right
+		12 : 1
+	action down
+		11 : 1
+	action left
+		9 : 1
+state 13 {4} bad
+	action loop
+		13 : 1
+state 14 {4} bad
+	action loop
+		14 : 1
