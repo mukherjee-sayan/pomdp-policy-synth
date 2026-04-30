@@ -155,6 +155,13 @@ def run_cplus(alphabet: list, actions: dict, init_action: int,
               max_length: int,
               n_threads: int,
               filename: str):
+    
+    csvfile = None
+    if (d_storm_strat == None):
+        csvfile=open('./output/outputcplusDespot.csv', 'a')  # open output file
+    else:
+        csvfile=open('./output/outputcplusStorm.csv', 'a')
+    csvfile.write("\n"+filename.split('/')[-1]+','+str(max_length)+','+str(threshold)+',')  # write filename, max path length and threshold
         
     original_start_time = time.time()
 
@@ -365,7 +372,7 @@ def run_cplus(alphabet: list, actions: dict, init_action: int,
                             break
 
                 else:
-                    # binary search for finding the breakpoint in the counterexample
+                    #binary search for finding the breakpoint in the counterexample
                     while low <= high:
                         mid = (low+high)//2
                         
@@ -463,18 +470,22 @@ def run_cplus(alphabet: list, actions: dict, init_action: int,
     if print_level == 3:
         print_observation_table(observation_table, 'det')
     
+    print(f'------------------------------')
     print(f'L* finished')
     print(f'Final hypothesis saved to ./tmp/hypothesis.dot')
     post_process_dot('./tmp/hypothesis.dot', actions, observations)
     prune_dot_file('./tmp/hypothesis.dot', './tmp/counterexample_onpair.txt')
     print('Size of observation table:', len(observation_table.S), 'x', len(observation_table.E))
     print('Iterations:', iteration)
-    
+
     assert cplus_status != None
     if (cplus_status == 0):
         print(f'\nFAIL: CPlus could not manage to find a satisfying policy :( ')
+        csvfile.write("\n")
     else:
         print(f'\nSUCCESS: CPlus managed to find a satisfying policy !\n')
+        csvfile.write(f"{round(time.time() - original_start_time, 4)}, {str(len(observation_table.S))+'x'+str(len(observation_table.E))}, {hypothesis.size}, {iteration} \n")
+    csvfile.flush()
 
 
 def parse_storm_strat(storm_strat: str,

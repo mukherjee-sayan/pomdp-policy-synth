@@ -6,6 +6,10 @@ This repository implements the policy synthesis framework `cplus` proposed in th
 > Debraj Chakraborty, Anirban Majumdar, Prince Mathew, Sayan Mukherjee, and Jean-François Raskin\
 > to appear, in the proceedings of [CAV 2026](https://conferences.i-cav.org/2026/)
 
+
+> In this branch we provide the scripts (inside the `scripts/` folder) to regenerate the results reported in the paper. Once all the dependencies (mentioned below) are installed,
+`run-smoke.sh` will run a very small set of benchmarks, `run-repr.sh` a larger set, and `run-all.sh` will run the full set of benchmarks reported in the paper. The scripts *need* to be run from the outermost folder (where this README file resides) using the command `./scripts/<filename>`, for example `./scripts/run-smoke.sh`.
+
 This framework incorporates automata learning and model checking to synthesize formally verified policies for POMDPs. 
 We build upon the automata learning algorithm L*. 
 Some parts of our implementation have been inspired from the implementation of L* algorithm in [AALpy](https://github.com/DES-Lab/AALpy). 
